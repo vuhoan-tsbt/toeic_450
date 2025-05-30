@@ -24,8 +24,5 @@ public class AuthController {
     public APIResponse<AccessToken> authenticateUser(@Valid @RequestBody LoginRequest loginRequest) throws Exception {
         return APIResponse.okStatus(authService.signinAdmin(loginRequest));
     }
-    @GetMapping ("/get/{id}")
-    public APIResponse<?> getUser(@PathVariable Integer id) {
-        return APIResponse.okStatus(authService.getAdmin(id));
-    }
+
 }

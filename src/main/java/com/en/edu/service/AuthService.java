@@ -47,9 +47,4 @@ public class AuthService extends BaseService {
         SecurityContextHolder.getContext().setAuthentication(authentication);
         return jwtProvider.createAccessToken(authentication, true, true);
     }
-
-    public User getAdmin(Integer id) {
-        Optional<User> user = userRepository.findById(id);
-        return user.get();
-    }
 }

@@ -2,13 +2,16 @@ package com.en.edu.service;
 
 import com.en.edu.entity.User;
 import com.en.edu.repository.UserRepository;
+import com.en.edu.security.UserPrincipal;
 import com.en.edu.utils.RoleEnum;
 
 import lombok.extern.slf4j.Slf4j;
 import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.security.core.Authentication;
+import org.springframework.security.core.context.SecurityContextHolder;
+import org.springframework.security.core.userdetails.UserDetails;
 import org.springframework.stereotype.Service;
 
-import java.util.Optional;
 
 @Service
 @Slf4j
@@ -32,4 +35,19 @@ public class BaseService {
 //        }
 //        return Optional.empty();
 //    }
+
+    public Integer getCurrentUserId() {
+        Authentication authentication = SecurityContextHolder.getContext().getAuthentication();
+        if (authentication == null) {
+            return null;
+        }
+        Object principal = SecurityContextHolder.getContext().getAuthentication().getPrincipal();
+        Integer userId = null;
+        if (principal instanceof UserDetails) {
+            userId = ((UserPrincipal) principal).getUserId();
+        } else if (!principal.equals("anonymousUser")) {
+            userId = Integer.parseInt((String) principal);
+        }
+        return userId;
+    }
 }
