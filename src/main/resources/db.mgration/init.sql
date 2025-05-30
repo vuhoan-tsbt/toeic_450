@@ -39,6 +39,7 @@ CREATE TABLE `user` (
                         `status` varchar(255) DEFAULT NULL,
                         `type` int DEFAULT NULL,
                         `user_name` varchar(255) DEFAULT NULL,
+                        `reset_token` text,
                         PRIMARY KEY (`id`)
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
 

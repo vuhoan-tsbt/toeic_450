@@ -67,4 +67,7 @@ public class User extends BaseEntity {
 
     @Enumerated(value = EnumType.STRING)
     private UserEnum.Status status;
+
+    @Column(columnDefinition = "text")
+    private String resetToken;
 }
