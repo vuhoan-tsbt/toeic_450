@@ -5,8 +5,11 @@ import com.en.edu.repository.UserRepository;
 import com.en.edu.security.UserPrincipal;
 import com.en.edu.utils.RoleEnum;
 
+import com.en.edu.utils.constants.PageableConstants;
 import lombok.extern.slf4j.Slf4j;
 import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.data.domain.PageRequest;
+import org.springframework.data.domain.Sort;
 import org.springframework.security.core.Authentication;
 import org.springframework.security.core.context.SecurityContextHolder;
 import org.springframework.security.core.userdetails.UserDetails;
@@ -49,5 +52,17 @@ public class BaseService {
             userId = Integer.parseInt((String) principal);
         }
         return userId;
+    }
+
+    public PageRequest buildPageRequest(Integer page, Integer limit, Sort sort) {
+        page = page == null ? PageableConstants.DEFAULT_PAGE : page - PageableConstants.DEFAULT_PAGE_INIT;
+        limit = limit == null ? PageableConstants.DEFAULT_SIZE : limit;
+        return PageRequest.of(page, limit, sort);
+    }
+
+    public PageRequest buildPageRequest(Integer page, Integer limit) {
+        page = page == null ? PageableConstants.DEFAULT_PAGE : page - PageableConstants.DEFAULT_PAGE_INIT;
+        limit = limit == null ? PageableConstants.DEFAULT_SIZE : limit;
+        return PageRequest.of(page, limit);
     }
 }
