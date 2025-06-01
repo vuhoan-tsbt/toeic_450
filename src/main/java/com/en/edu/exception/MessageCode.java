@@ -2,6 +2,8 @@ package com.en.edu.exception;
 
 
 public enum MessageCode implements CodeEnum {
+
+    ERRORS_COMMON_001("ERRORS_COMMON_001", "Khoá học không tồn tại"),
     MSG_ERR_USER_AUTH_002("MSG_ERR_USER_AUTH_002", "ユーザーが存在しません。"),
     ERRORS_AUTH_USER_04("ERRORS_AUTH_USER_04", "Tài Khoản của bạn đã bị xóa"),
     ERRORS_AUTH_NOT_FOUND("ERRORS_AUTH_NOT_FOUND", "Tài Khoản của bạn không tồn tại");

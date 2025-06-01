@@ -39,10 +39,7 @@ public final class StringRanDom extends StringUtils {
     }
 
     public static boolean isNullOrEmpty(Object cs) {
-        if (cs == null){
-            return true;
-        }
-        return false;
+        return cs == null;
     }
 
     /**
