@@ -8,7 +8,7 @@ import org.springframework.data.jpa.repository.JpaRepository;
 import org.springframework.data.jpa.repository.Query;
 import org.springframework.stereotype.Repository;
 
-import java.util.Optional;
+
 
 @Repository
 public interface CourseRepository extends JpaRepository<CourseEntity, Integer> {
@@ -22,7 +22,8 @@ public interface CourseRepository extends JpaRepository<CourseEntity, Integer> {
             " ,ce.status) from  CourseEntity ce " +
             " where (:title is null or lower(ce.title) like lower(concat('%', :title, '%'))) " +
             " and (:status is null or ce.status = :status)" +
-            " and ce.isDeleted != 0")
+            " and ce.isDeleted = 0" +
+            " order by ce.id desc ")
     Page<CourseListDto> getListCourse(String title, String status, Pageable pageable);
 
 

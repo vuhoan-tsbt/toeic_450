@@ -1,9 +1,11 @@
 package com.en.edu.utils;
 
 
+import lombok.Getter;
 
 public class RoleEnum {
 
+    @Getter
     public enum Role {
         STUDENT("STUDENT","STUDENT"),
         TEACHER("TEACHER","TEACHER"),
@@ -18,12 +20,19 @@ public class RoleEnum {
             this.display = display;
         }
 
-        public String getCode() {
-            return code;
-        }
+    }
 
-        public String getDisplay() {
-            return display;
-        }
+    @Getter
+    public enum ContentType {
+        VIDEO,
+        TEXT,
+        QUIZ
+    }
+
+    @Getter
+    public enum QuestionType {
+        SINGLE,
+        MULTI,
+
     }
 }
