@@ -1,5 +1,6 @@
 package com.en.edu.service;
 
+import com.cloudinary.Cloudinary;
 import com.en.edu.entity.User;
 import com.en.edu.repository.UserRepository;
 import com.en.edu.security.UserPrincipal;
@@ -14,6 +15,11 @@ import org.springframework.security.core.Authentication;
 import org.springframework.security.core.context.SecurityContextHolder;
 import org.springframework.security.core.userdetails.UserDetails;
 import org.springframework.stereotype.Service;
+import org.springframework.web.multipart.MultipartFile;
+
+import java.io.File;
+import java.io.IOException;
+import java.util.Map;
 
 
 @Service
@@ -23,6 +29,9 @@ public class BaseService {
 
     @Autowired
     private  UserRepository userRepository;
+
+    @Autowired
+    private Cloudinary cloudinary;
 
 
 //    public Optional<User> getUserByEmail(String email) {
@@ -64,5 +73,13 @@ public class BaseService {
         page = page == null ? PageableConstants.DEFAULT_PAGE : page - PageableConstants.DEFAULT_PAGE_INIT;
         limit = limit == null ? PageableConstants.DEFAULT_SIZE : limit;
         return PageRequest.of(page, limit);
+    }
+
+    public String uploadFile(MultipartFile file) throws IOException {
+        File tempFile = File.createTempFile("temp", file.getOriginalFilename());
+        file.transferTo(tempFile);
+
+        Map uploadResult = cloudinary.uploader().upload(tempFile, Map.of());
+        return uploadResult.get("secure_url").toString();
     }
 }
