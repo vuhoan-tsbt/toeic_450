@@ -1,4 +1,4 @@
-package com.en.edu.model.request;
+package com.en.edu.model.response;
 
 
 import com.fasterxml.jackson.annotation.JsonProperty;

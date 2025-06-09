@@ -1,7 +1,7 @@
 package com.en.edu.exception;
 
 
-import com.en.edu.model.request.ApplicationErrorResponseDto;
+import com.en.edu.model.response.ApplicationErrorResponseDto;
 import com.en.edu.model.response.APINsbResponseError;
 import com.en.edu.utils.ErrorCodesUtil;
 import com.en.edu.utils.StringRanDom;
