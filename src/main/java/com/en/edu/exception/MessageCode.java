@@ -1,6 +1,9 @@
 package com.en.edu.exception;
 
 
+import lombok.Getter;
+
+@Getter
 public enum MessageCode implements CodeEnum {
 
     ERRORS_COMMON_001("ERRORS_COMMON_001", "Khoá học không tồn tại"),
@@ -10,14 +13,6 @@ public enum MessageCode implements CodeEnum {
     ERRORS_NAME_COURSE("ERRORS_NAME_COURSE", "Khóa học đã tồn tại, vui lòng chọn tên khác");
     private final String code;
     private final String display;
-
-    public String getCode() {
-        return code;
-    }
-
-    public String getDisplay() {
-        return display;
-    }
 
     MessageCode(String code, String display) {
         this.code = code;
