@@ -2,6 +2,7 @@ package com.en.edu.model.request;
 
 import com.en.edu.utils.RoleEnum;
 import lombok.Data;
+import org.springframework.web.multipart.MultipartFile;
 
 @Data
 public class LessonRequest {
@@ -10,7 +11,7 @@ public class LessonRequest {
 
     private RoleEnum.ContentType contentType;
 
-    private String videoUrl;
+    private String file;
 
     private String textContent;
     private Integer orderNumber;
