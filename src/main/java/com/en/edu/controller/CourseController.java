@@ -20,6 +20,8 @@ public class CourseController {
 
     private final String EDIT_COURSE_ENDPOINT = "/edit";
 
+    private final String DELETE_COURSE = "/delete";
+
     @Operation(summary = "get list course")
     @GetMapping(GET_COURSE_ENDPOINT)
     public APIResponse<?> getListCourse(@RequestParam(required = false) String title,
@@ -33,5 +35,11 @@ public class CourseController {
     @PostMapping(EDIT_COURSE_ENDPOINT)
     public APIResponse<?> editCourse(@RequestBody CourseRequest  courseRequest) {
         return APIResponse.okStatus(courseService.editCourse(courseRequest));
+    }
+
+    @Operation(summary = "delete course")
+    @DeleteMapping(DELETE_COURSE)
+    public APIResponse<?> deleteCourse(@RequestParam Integer id){
+        return APIResponse.okStatus(courseService.deleteCourse(id));
     }
 }

@@ -39,7 +39,7 @@ public class SectionService extends BaseService{
 
     @Transactional(rollbackFor = Exception.class)
     public ListIdResponse editSectionEndpoint(CreateAndUpdateSectionRequest editSectionRequests) {
-        CourseEntity course = courseRepository.findById(editSectionRequests.getCourseId()).orElseThrow(() ->
+        CourseEntity course = courseRepository.getByIdCourse(editSectionRequests.getCourseId()).orElseThrow(() ->
                 new ServiceApiException(MessageCode.ERRORS_COMMON_001.getCode(), MessageCode.ERRORS_COMMON_001.getDisplay()));
         ListIdResponse listIdResponse = new ListIdResponse();
         List<SectionEntity> sectionEntitiesInsert = new ArrayList<>();

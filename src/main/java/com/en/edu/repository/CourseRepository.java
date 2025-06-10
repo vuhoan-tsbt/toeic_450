@@ -8,12 +8,11 @@ import org.springframework.data.jpa.repository.JpaRepository;
 import org.springframework.data.jpa.repository.Query;
 import org.springframework.stereotype.Repository;
 
+import java.util.Optional;
 
 
 @Repository
 public interface CourseRepository extends JpaRepository<CourseEntity, Integer> {
-
-
 
     @Query("select new com.en.edu.model.dto.CourseListDto(ce.id " +
             " ,ce.title " +
@@ -26,5 +25,10 @@ public interface CourseRepository extends JpaRepository<CourseEntity, Integer> {
             " order by ce.id desc ")
     Page<CourseListDto> getListCourse(String title, String status, Pageable pageable);
 
+    @Query("select c from CourseEntity c where c.title =:title and c.isDeleted = 0")
+    CourseEntity getByTitle(String title);
+
+    @Query("select c from CourseEntity c where c.id =:id and c.isDeleted = 0")
+    Optional<CourseEntity> getByIdCourse(Integer id);
 
 }

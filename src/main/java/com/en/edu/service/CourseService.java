@@ -34,18 +34,32 @@ public class CourseService extends BaseService{
     public IdResponse editCourse(CourseRequest courseRequest) {
         CourseEntity courseEntity;
         if (StringRanDom.isNullOrEmpty(courseRequest.getId())) {
+            CourseEntity course = courseRepository.getByTitle(courseRequest.getTitle());
+            if (course != null) {
+                throw  new ServiceApiException(MessageCode.ERRORS_NAME_COURSE.getCode(), MessageCode.ERRORS_NAME_COURSE.getDisplay());
+            }
             courseEntity = new CourseEntity();
             courseEntity.setTitle(courseRequest.getTitle());
             courseEntity.setDescription(courseRequest.getDescription());
             courseEntity.setPrice(courseRequest.getPrice());
             courseEntity.setStatus(UserEnum.StatusCourse.ACTIVE);
         } else  {
-            courseEntity = courseRepository.findById(courseRequest.getId()).orElseThrow(() ->
+            courseEntity = courseRepository.getByIdCourse(courseRequest.getId()).orElseThrow(() ->
                     new ServiceApiException(MessageCode.ERRORS_COMMON_001.getCode(), MessageCode.ERRORS_COMMON_001.getDisplay()));
             courseEntity.setTitle(courseRequest.getTitle());
             courseEntity.setDescription(courseRequest.getDescription());
             courseEntity.setPrice(courseRequest.getPrice());
         }
+        courseRepository.save(courseEntity);
+
+        return new IdResponse(courseEntity.getId());
+    }
+
+    @Transactional(rollbackFor = Exception.class)
+    public IdResponse deleteCourse(Integer id) {
+        CourseEntity courseEntity = courseRepository.getByIdCourse(id).orElseThrow(() ->
+                new ServiceApiException(MessageCode.ERRORS_COMMON_001.getCode(), MessageCode.ERRORS_COMMON_001.getDisplay()));
+        courseEntity.setIsDeleted(1);
         courseRepository.save(courseEntity);
 
         return new IdResponse(courseEntity.getId());
