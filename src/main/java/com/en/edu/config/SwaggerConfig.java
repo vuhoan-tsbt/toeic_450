@@ -9,6 +9,7 @@ import org.springframework.context.annotation.Configuration;
 @Configuration
 public class SwaggerConfig {
 
+    // url: http://localhost:8086/swagger-ui/index.html
     @Bean
     public OpenAPI apiInfo() {
         return new OpenAPI()

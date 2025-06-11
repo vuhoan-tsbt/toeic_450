@@ -1,5 +1,6 @@
 package com.en.edu.utils;
 
+import org.springframework.util.ObjectUtils;
 import org.springframework.util.StringUtils;
 
 import java.util.Random;
@@ -39,7 +40,7 @@ public final class StringRanDom extends StringUtils {
     }
 
     public static boolean isNullOrEmpty(Object cs) {
-        return cs == null;
+        return ObjectUtils.isEmpty(cs);
     }
 
     /**
