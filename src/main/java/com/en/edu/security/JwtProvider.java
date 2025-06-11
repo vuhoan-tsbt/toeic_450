@@ -24,7 +24,7 @@ public class JwtProvider {
     private String jwtSecret;
     public boolean validateJwtToken(String authToken) throws ServletException {
         try {
-            if (Boolean.TRUE.equals(isTokenExpired(authToken))) {
+            if (isTokenExpired(authToken)) {
                 throw new ServletException(StudentException.ERROR_JWT_TOKEN_EXPIRED);
             }
             Jwts.parser().setSigningKey(this.jwtSecret).parseClaimsJws(authToken);
@@ -103,6 +103,7 @@ public class JwtProvider {
     private Map<String, Object> buildClaims(UserPrincipal principal, boolean isAdminApi) {
         Map<String, Object> claims = new HashMap<>();
         claims.put("userId", principal.getUserId());
+        claims.put("nameRole", principal.getRoles().getName());
         claims.put(Constants.JWT_CLAIM_KEY_IS_ADMIN_API, isAdminApi);
         return claims;
     }

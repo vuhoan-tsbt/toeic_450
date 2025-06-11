@@ -18,8 +18,9 @@ public interface LessonRepository extends JpaRepository<LessonEntity, Integer> {
             ", le.videoUrl" +
             ", le.textContent" +
             ", le.orderNumber) from LessonEntity le " +
-            "where (:title is null or lower(le.title) like lower(concat('%', :title, '%')))" +
-            "and (:contenType is null or le.contentType = :contenType)")
-    Page<LessonAdminDto> getListLesson(Pageable page, String title, RoleEnum.ContentType contentType);
+            "where (:title is null or lower(le.title) like lower(concat('%', :title, '%'))) "
+//            " and (:contenType is null or le.contentType = :contenType)"
+    )
+    Page<LessonAdminDto> getListLesson(Pageable page, String title);
 
 }

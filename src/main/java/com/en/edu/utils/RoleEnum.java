@@ -1,6 +1,7 @@
 package com.en.edu.utils;
 
 
+import lombok.AllArgsConstructor;
 import lombok.Getter;
 
 public class RoleEnum {
@@ -23,10 +24,13 @@ public class RoleEnum {
     }
 
     @Getter
+    @AllArgsConstructor
     public enum ContentType {
-        VIDEO,
-        TEXT,
-        QUIZ
+        VIDEO("VIDEO"),
+        TEXT("TEXT"),
+        QUIZ("QUIZ")
+        ;
+        private final String code;
     }
 
     @Getter

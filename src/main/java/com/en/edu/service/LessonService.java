@@ -8,12 +8,12 @@ import com.en.edu.model.PageInfo;
 import com.en.edu.model.dto.LessonAdminDto;
 import com.en.edu.model.request.LessonAdminRequest;
 import com.en.edu.model.request.LessonRequest;
+import com.en.edu.model.request.UpdateLessonRequest;
+import com.en.edu.model.response.IdResponse;
 import com.en.edu.model.response.ListIdResponse;
 import com.en.edu.repository.LessonRepository;
 import com.en.edu.repository.SectionRepository;
-import com.en.edu.utils.Constants;
 import com.en.edu.utils.PageUtils;
-import com.en.edu.utils.RoleEnum;
 import com.en.edu.utils.StringRanDom;
 import lombok.RequiredArgsConstructor;
 import lombok.SneakyThrows;
@@ -45,7 +45,7 @@ public class LessonService extends BaseService {
             lessonEntity.setOrderNumber(lessonRequest.getOrderNumber());
             lessonEntity.setContentType(lessonRequest.getContentType());
             if (lessonRequest.getFile() != null) {
-                lessonEntity.setVideoUrl(Constants.COURSE_FOLDER + lessonRequest.getFile());
+                lessonEntity.setVideoUrl(lessonRequest.getFile());
             }
             lessonEntities.add(lessonEntity);
         }
@@ -55,10 +55,21 @@ public class LessonService extends BaseService {
         return idsResponse;
     }
 
-    public PageInfo<LessonAdminDto> getListLesson(Integer page, Integer limit, String title, RoleEnum.ContentType contentType) {
+    public PageInfo<LessonAdminDto> getListLesson(Integer page, Integer limit, String title) {
         Pageable pageable = this.buildPageRequest(page, limit);
-        Page<LessonAdminDto> adminDtos = lessonRepository.getListLesson(pageable, StringRanDom.isNullOrEmpty(title) ? null : title.trim(), contentType);
+        Page<LessonAdminDto> adminDtos = lessonRepository.getListLesson(pageable, StringRanDom.isNullOrEmpty(title) ? null : title.trim());
         adminDtos.forEach(p -> p.setVideoUrl(this.getImageUrl(p.getVideoUrl())));
         return PageUtils.pagingResponse(adminDtos);
+    }
+
+    @SneakyThrows
+    @Transactional(rollbackFor = Exception.class)
+    public IdResponse updateLesson(Integer id, UpdateLessonRequest lessonRequest) {
+        LessonEntity lessonEntity = lessonRepository.findById(id).orElseThrow(() ->
+                new ServiceApiException(MessageCode.ERRORS_COMMON_001.getCode(), MessageCode.ERRORS_COMMON_001.getDisplay()));
+        lessonEntity.setTitle(lessonRequest.getTitle());
+        lessonEntity.setTextContent(lessonRequest.getTextContent());
+        lessonRepository.save(lessonEntity);
+        return new IdResponse(lessonEntity.getId());
     }
 }

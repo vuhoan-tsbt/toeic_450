@@ -1,12 +1,6 @@
 package com.en.edu.utils;
 
 
-
-import java.math.BigDecimal;
-import java.math.BigInteger;
-import java.nio.file.Paths;
-import java.util.regex.Pattern;
-
 public class Constants {
     private Constants() {
     }
@@ -26,7 +20,7 @@ public class Constants {
     public static final String PERCENT = "%";
     public static final String UNDERSCORE = "_";
     public static final String CONVERT_STRING = "\\";
-    public static final String COURSE_FOLDER = "/image/course/";
+    public static final String LESSON_FOLDER = "/image/lesson/";
 
     /**
      * LOG LEVEL
