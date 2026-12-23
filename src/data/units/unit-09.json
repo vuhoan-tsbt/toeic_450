@@ -1,0 +1,2297 @@
+{
+  "id": "unit-09",
+  "lessonNumber": 9,
+  "title": "LESSON 9 – PART 2: WHY – HOW + CAN/COULD",
+  "shortTitle": "Part 2: Câu hỏi Why, How & Đề nghị Can/Could",
+  "skill": "listening",
+  "part": "Part 2",
+  "pageRange": "111–119",
+  "description": "Chiến thuật nghe câu hỏi nguyên nhân (Why), phương thức/mức độ (How), lời đề nghị (Can/Could) cùng ETS Actual Test 3 & 4.",
+  "tracks": [
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39
+  ],
+  "theory": [
+    {
+      "id": "u09-th-1",
+      "title": "A. Câu hỏi WHY — Language Building (Track 30)",
+      "badge": "Từ vựng + Audio",
+      "blocks": [
+        {
+          "type": "tip",
+          "heading": "Lưu ý dạng WHY & WHY DON'T WE/YOU",
+          "items": [
+            "Why...? hỏi nguyên nhân -> trả lời bằng Because / Due to / To + Vo / For + N hoặc 1 mệnh đề nêu lý do trực tiếp (không cần 'because').",
+            "Why don't we / Why don't you...? là lời ĐỀ NGHỊ -> trả lời bằng đồng ý ('Sure, that sounds great') hoặc từ chối lịch sự ('Thanks, but I have other plans')."
+          ]
+        },
+        {
+          "type": "vocab-track",
+          "heading": "Mẫu câu trả lời WHY (Track 30)",
+          "track": 30,
+          "items": [
+            "Because of a schedule change",
+            "Because of wrong size",
+            "Because I will out of town",
+            "Because he was tired",
+            "Due to heavy traffic",
+            "Due to severe weather",
+            "To meet with the customer",
+            "To thank us for our hard work",
+            "In order to get a refund",
+            "In order to finish early",
+            "For a business trip",
+            "For a dentist appointment"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u09-th-2",
+      "title": "B. Câu hỏi HOW & CAN/COULD — Language Building (Track 33)",
+      "badge": "Từ vựng + Audio",
+      "blocks": [
+        {
+          "type": "list",
+          "heading": "Các biến thể của HOW",
+          "items": [
+            "How long (bao lâu) | How often (tần suất) | How much/many (giá tiền/số lượng) | How far (khoảng cách).",
+            "How do I get to...? (chỉ đường/phương tiện) | How was...? (đánh giá trải nghiệm).",
+            "Can / Could / Would / May...? -> câu yêu cầu/xin phép lịch sự (trả lời đồng ý, từ chối kèm lý do, hoặc đề xuất thay thế)."
+          ]
+        },
+        {
+          "type": "vocab-track",
+          "heading": "Mẫu câu trả lời HOW (Track 33)",
+          "track": 33,
+          "items": [
+            "In writing",
+            "In person",
+            "By bus",
+            "By plane",
+            "By credit card",
+            "By overnight delivery",
+            "Through fundraising event",
+            "Through an internet search",
+            "By weekly",
+            "For 2 days",
+            "Once in a while",
+            "More than 10 years",
+            "At least once a month",
+            "Within the next month",
+            "Usually just on Saturdays"
+          ]
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "u09-exam",
+      "title": "I. Examination — Khởi động Why & How",
+      "subtitle": "8 câu khởi động có đáp án tự động",
+      "kind": "part2",
+      "questions": [
+        {
+          "id": "u09-why-ex-q1-1",
+          "number": 1,
+          "prompt": "Why did Jackson call the hotel?",
+          "options": [
+            {
+              "label": "A",
+              "text": "It’s in the lobby"
+            },
+            {
+              "label": "B",
+              "text": "To cancel our reservation"
+            },
+            {
+              "label": "C",
+              "text": "I’ll call everyone else"
+            }
+          ],
+          "correctAnswer": "B"
+        },
+        {
+          "id": "u09-why-ex-q2-2",
+          "number": 2,
+          "prompt": "Why are you here so late?",
+          "options": [
+            {
+              "label": "A",
+              "text": "That’s the wrong date"
+            },
+            {
+              "label": "B",
+              "text": "I have to finish the budget"
+            },
+            {
+              "label": "C",
+              "text": "No, we haven’t lately"
+            }
+          ],
+          "correctAnswer": "B"
+        },
+        {
+          "id": "u09-why-ex-q3-3",
+          "number": 3,
+          "prompt": "Why didn’t you ride your bicycle to work?",
+          "options": [
+            {
+              "label": "A",
+              "text": "It’s supposed to rain"
+            },
+            {
+              "label": "B",
+              "text": "From a bike shop downtown"
+            },
+            {
+              "label": "C",
+              "text": "He didn’t write to me"
+            }
+          ],
+          "correctAnswer": "A"
+        },
+        {
+          "id": "u09-why-ex-q4-4",
+          "number": 4,
+          "prompt": "Why is the shopping center closed?",
+          "options": [
+            {
+              "label": "A",
+              "text": "The sale lasts all week"
+            },
+            {
+              "label": "B",
+              "text": "It’s being renovated"
+            },
+            {
+              "label": "C",
+              "text": "Mainly clothes and shoes"
+            }
+          ],
+          "correctAnswer": "B"
+        },
+        {
+          "id": "u09-how-ex-q1-1",
+          "number": 1,
+          "prompt": "How long has it been since I saw you last?",
+          "options": [
+            {
+              "label": "A",
+              "text": "I think this dress is too long"
+            },
+            {
+              "label": "B",
+              "text": "I used to sew quite a bit"
+            },
+            {
+              "label": "C",
+              "text": "Quite a few years"
+            }
+          ],
+          "correctAnswer": "A"
+        },
+        {
+          "id": "u09-how-ex-q2-2",
+          "number": 2,
+          "prompt": "How do you usually go to the shopping mall?",
+          "options": [
+            {
+              "label": "A",
+              "text": "By bus"
+            },
+            {
+              "label": "B",
+              "text": "Not often"
+            },
+            {
+              "label": "C",
+              "text": "On Saturday"
+            }
+          ],
+          "correctAnswer": "C"
+        },
+        {
+          "id": "u09-how-ex-q3-3",
+          "number": 3,
+          "prompt": "How many résumé have you received so far?",
+          "options": [
+            {
+              "label": "A",
+              "text": "It’s not far"
+            },
+            {
+              "label": "B",
+              "text": "In the newspaper"
+            },
+            {
+              "label": "C",
+              "text": "There have been several"
+            }
+          ],
+          "correctAnswer": "B"
+        },
+        {
+          "id": "u09-how-ex-q4-4",
+          "number": 4,
+          "prompt": "How do I get to the accounting office?",
+          "options": [
+            {
+              "label": "A",
+              "text": "They have a new manager"
+            },
+            {
+              "label": "B",
+              "text": "Take the stairs to the third floor"
+            },
+            {
+              "label": "C",
+              "text": "Can you help me count these?"
+            }
+          ],
+          "correctAnswer": "B"
+        }
+      ]
+    },
+    {
+      "id": "u09-why-tt",
+      "title": "WHY — Test Tactic (Track 31)",
+      "subtitle": "4 câu hỏi nghe Part 2",
+      "kind": "part2",
+      "track": 31,
+      "instructions": "Nghe audio và chọn đáp án phản hồi phù hợp nhất (A, B hoặc C). Transcript sẽ hiện sau khi nộp bài.",
+      "questions": [
+        {
+          "id": "u09-why-tt-q1",
+          "number": 1,
+          "prompt": "Why are the technicians here?",
+          "options": [
+            {
+              "label": "A",
+              "text": "They should be here soon"
+            },
+            {
+              "label": "B",
+              "text": "No, at the escalator"
+            },
+            {
+              "label": "C",
+              "text": "To set up a new computer lab"
+            }
+          ],
+          "correctAnswer": "C",
+          "hideOptionsDuringTest": true,
+          "transcript": "Q: Why are the technicians here?\n(A) They should be here soon\n(B) No, at the escalator\n(C) To set up a new computer lab"
+        },
+        {
+          "id": "u09-why-tt-q2",
+          "number": 2,
+          "prompt": "Why isn’t the printer working?",
+          "options": [
+            {
+              "label": "A",
+              "text": "It’s out of ink"
+            },
+            {
+              "label": "B",
+              "text": "Print your name here"
+            },
+            {
+              "label": "A",
+              "text": "lot of work"
+            }
+          ],
+          "correctAnswer": "A",
+          "hideOptionsDuringTest": true,
+          "transcript": "Q: Why isn’t the printer working?\n(A) It’s out of ink\n(B) Print your name here\n(A) lot of work"
+        },
+        {
+          "id": "u09-why-tt-q3",
+          "number": 3,
+          "prompt": "Why was the schedule changed?",
+          "options": [
+            {
+              "label": "A",
+              "text": "Because Mr. Wang couldn’t be here then"
+            },
+            {
+              "label": "B",
+              "text": "I will schedule an appointment"
+            },
+            {
+              "label": "C",
+              "text": "Sorry, I don’t have any"
+            }
+          ],
+          "correctAnswer": "A",
+          "hideOptionsDuringTest": true,
+          "transcript": "Q: Why was the schedule changed?\n(A) Because Mr. Wang couldn’t be here then\n(B) I will schedule an appointment\n(C) Sorry, I don’t have any"
+        },
+        {
+          "id": "u09-why-tt-q4",
+          "number": 4,
+          "prompt": "Why did you work so late last night?",
+          "options": [
+            {
+              "label": "A",
+              "text": "In 1 hour"
+            },
+            {
+              "label": "B",
+              "text": "We had a long meeting"
+            },
+            {
+              "label": "C",
+              "text": "Until next week"
+            }
+          ],
+          "correctAnswer": "B",
+          "hideOptionsDuringTest": true,
+          "transcript": "Q: Why did you work so late last night?\n(A) In 1 hour\n(B) We had a long meeting\n(C) Until next week"
+        }
+      ]
+    },
+    {
+      "id": "u09-why-mt",
+      "title": "WHY — Mini Test (Track 32)",
+      "subtitle": "10 câu hỏi nghe Part 2",
+      "kind": "part2",
+      "track": 32,
+      "instructions": "Nghe audio và chọn đáp án phản hồi phù hợp nhất (A, B hoặc C). Transcript sẽ hiện sau khi nộp bài.",
+      "questions": [
+        {
+          "id": "u09-why-mt-q1",
+          "number": 1,
+          "prompt": "Why has the traffic stopped moving?",
+          "options": [
+            {
+              "label": "A",
+              "text": "Maybe there’s some road construction."
+            },
+            {
+              "label": "B",
+              "text": "Yes. I’d love to see a movie."
+            },
+            {
+              "label": "C",
+              "text": "No thanks, I can take the train."
+            }
+          ],
+          "correctAnswer": "A",
+          "hideOptionsDuringTest": true,
+          "transcript": "Q: Why has the traffic stopped moving?\n(A) Maybe there’s some road construction.\n(B) Yes. I’d love to see a movie.\n(C) No thanks, I can take the train."
+        },
+        {
+          "id": "u09-why-mt-q2",
+          "number": 2,
+          "prompt": "Why’s the store closed so early today?",
+          "options": [
+            {
+              "label": "A",
+              "text": "No, it isn’t very close."
+            },
+            {
+              "label": "B",
+              "text": "Yes, I got up at six today."
+            },
+            {
+              "label": "C",
+              "text": "It’s a national holiday."
+            }
+          ],
+          "correctAnswer": "C",
+          "hideOptionsDuringTest": true,
+          "transcript": "Q: Why’s the store closed so early today?\n(A) No, it isn’t very close.\n(B) Yes, I got up at six today.\n(C) It’s a national holiday."
+        },
+        {
+          "id": "u09-why-mt-q3",
+          "number": 3,
+          "prompt": "Why is Mr. Suzuki moving to South America?",
+          "options": [
+            {
+              "label": "A",
+              "text": "I didn’t know you were moving."
+            },
+            {
+              "label": "B",
+              "text": "She’s transferring to a new office."
+            },
+            {
+              "label": "C",
+              "text": "The plane arrives at nine."
+            }
+          ],
+          "correctAnswer": "B",
+          "hideOptionsDuringTest": true,
+          "transcript": "Q: Why is Mr. Suzuki moving to South America?\n(A) I didn’t know you were moving.\n(B) She’s transferring to a new office.\n(C) The plane arrives at nine."
+        },
+        {
+          "id": "u09-why-mt-q4",
+          "number": 4,
+          "prompt": "Why did you work so late last night?",
+          "options": [
+            {
+              "label": "A",
+              "text": "In one hour."
+            },
+            {
+              "label": "B",
+              "text": "We had a long meeting."
+            },
+            {
+              "label": "C",
+              "text": "Until next week."
+            }
+          ],
+          "correctAnswer": "B",
+          "hideOptionsDuringTest": true,
+          "transcript": "Q: Why did you work so late last night?\n(A) In one hour.\n(B) We had a long meeting.\n(C) Until next week."
+        },
+        {
+          "id": "u09-why-mt-q5",
+          "number": 5,
+          "prompt": "Why did Mrs. Chang leave early?",
+          "options": [
+            {
+              "label": "A",
+              "text": "She had a doctor appointment."
+            },
+            {
+              "label": "B",
+              "text": "About thirty minutes ago."
+            },
+            {
+              "label": "C",
+              "text": "She’s usually on time."
+            }
+          ],
+          "correctAnswer": "A",
+          "hideOptionsDuringTest": true,
+          "transcript": "Q: Why did Mrs. Chang leave early?\n(A) She had a doctor appointment.\n(B) About thirty minutes ago.\n(C) She’s usually on time."
+        },
+        {
+          "id": "u09-why-mt-q6",
+          "number": 6,
+          "prompt": "Why don’t you join us for dinner tonight?",
+          "options": [
+            {
+              "label": "A",
+              "text": "No, they haven’t yet."
+            },
+            {
+              "label": "B",
+              "text": "Thanks, but I have other plans."
+            },
+            {
+              "label": "C",
+              "text": "To attach some new parts."
+            }
+          ],
+          "correctAnswer": "B",
+          "hideOptionsDuringTest": true,
+          "transcript": "Q: Why don’t you join us for dinner tonight?\n(A) No, they haven’t yet.\n(B) Thanks, but I have other plans.\n(C) To attach some new parts."
+        },
+        {
+          "id": "u09-why-mt-q7",
+          "number": 7,
+          "prompt": "Why don’t you come to the beach with us?",
+          "options": [
+            {
+              "label": "A",
+              "text": "I don’t eat peaches."
+            },
+            {
+              "label": "B",
+              "text": "Yes, he arrives today."
+            },
+            {
+              "label": "C",
+              "text": "Sure. When are you leaving?"
+            }
+          ],
+          "correctAnswer": "C",
+          "hideOptionsDuringTest": true,
+          "transcript": "Q: Why don’t you come to the beach with us?\n(A) I don’t eat peaches.\n(B) Yes, he arrives today.\n(C) Sure. When are you leaving?"
+        },
+        {
+          "id": "u09-why-mt-q8",
+          "number": 8,
+          "prompt": "Why was the schedule changed?",
+          "options": [
+            {
+              "label": "A",
+              "text": "Because Mr. Wayne couldn’t be here then."
+            },
+            {
+              "label": "B",
+              "text": "I’ll schedule an appointment."
+            },
+            {
+              "label": "C",
+              "text": "Sorry, I don’t have any."
+            }
+          ],
+          "correctAnswer": "A",
+          "hideOptionsDuringTest": true,
+          "transcript": "Q: Why was the schedule changed?\n(A) Because Mr. Wayne couldn’t be here then.\n(B) I’ll schedule an appointment.\n(C) Sorry, I don’t have any."
+        },
+        {
+          "id": "u09-why-mt-q9",
+          "number": 9,
+          "prompt": "Why are there so many cars in the road today?",
+          "options": [
+            {
+              "label": "A",
+              "text": "It needs a lighter road."
+            },
+            {
+              "label": "B",
+              "text": "There’s a special event later."
+            },
+            {
+              "label": "C",
+              "text": "I’ll drive myself, thanks."
+            }
+          ],
+          "correctAnswer": "B",
+          "hideOptionsDuringTest": true,
+          "transcript": "Q: Why are there so many cars in the road today?\n(A) It needs a lighter road.\n(B) There’s a special event later.\n(C) I’ll drive myself, thanks."
+        },
+        {
+          "id": "u09-why-mt-q10",
+          "number": 10,
+          "prompt": "Why don’t you take a few days off and get some rest?",
+          "options": [
+            {
+              "label": "A",
+              "text": "I went to the beach."
+            },
+            {
+              "label": "B",
+              "text": "No, now’s not a good time."
+            },
+            {
+              "label": "C",
+              "text": "The others are cheaper."
+            }
+          ],
+          "correctAnswer": "B",
+          "hideOptionsDuringTest": true,
+          "transcript": "Q: Why don’t you take a few days off and get some rest?\n(A) I went to the beach.\n(B) No, now’s not a good time.\n(C) The others are cheaper."
+        }
+      ]
+    },
+    {
+      "id": "u09-how-tt",
+      "title": "HOW — Test Tactic (Track 34)",
+      "subtitle": "4 câu hỏi nghe Part 2",
+      "kind": "part2",
+      "track": 34,
+      "instructions": "Nghe audio và chọn đáp án phản hồi phù hợp nhất (A, B hoặc C). Transcript sẽ hiện sau khi nộp bài.",
+      "questions": [
+        {
+          "id": "u09-how-tt-q1",
+          "number": 1,
+          "prompt": "How much is this umbrella?",
+          "options": [
+            {
+              "label": "A",
+              "text": "It’s going to rain"
+            },
+            {
+              "label": "B",
+              "text": "15 euros"
+            },
+            {
+              "label": "C",
+              "text": "It won’t take long"
+            }
+          ],
+          "correctAnswer": "B",
+          "hideOptionsDuringTest": true,
+          "transcript": "Q: How much is this umbrella?\n(A) It’s going to rain\n(B) 15 euros\n(C) It won’t take long"
+        },
+        {
+          "id": "u09-how-tt-q2",
+          "number": 2,
+          "prompt": "How did you find your new job?",
+          "options": [
+            {
+              "label": "A",
+              "text": "Yes, they are hiring now"
+            },
+            {
+              "label": "B",
+              "text": "I went to the recruiting agency"
+            },
+            {
+              "label": "C",
+              "text": "About 6 months ago"
+            }
+          ],
+          "correctAnswer": "B",
+          "hideOptionsDuringTest": true,
+          "transcript": "Q: How did you find your new job?\n(A) Yes, they are hiring now\n(B) I went to the recruiting agency\n(C) About 6 months ago"
+        },
+        {
+          "id": "u09-how-tt-q3",
+          "number": 3,
+          "prompt": "How will you get to the restaurant tonight?",
+          "options": [
+            {
+              "label": "A",
+              "text": "I will take the bus"
+            },
+            {
+              "label": "B",
+              "text": "No later than 7 o’clock"
+            },
+            {
+              "label": "C",
+              "text": "I think I will rest a while"
+            }
+          ],
+          "correctAnswer": "A",
+          "hideOptionsDuringTest": true,
+          "transcript": "Q: How will you get to the restaurant tonight?\n(A) I will take the bus\n(B) No later than 7 o’clock\n(C) I think I will rest a while"
+        },
+        {
+          "id": "u09-how-tt-q4",
+          "number": 4,
+          "prompt": "How was your stay at the hotel?",
+          "options": [
+            {
+              "label": "A",
+              "text": "I am sorry, I can’t"
+            },
+            {
+              "label": "B",
+              "text": "Near Ford avenue"
+            },
+            {
+              "label": "C",
+              "text": "I enjoyed it"
+            }
+          ],
+          "correctAnswer": "C",
+          "hideOptionsDuringTest": true,
+          "transcript": "Q: How was your stay at the hotel?\n(A) I am sorry, I can’t\n(B) Near Ford avenue\n(C) I enjoyed it"
+        }
+      ]
+    },
+    {
+      "id": "u09-how-mt",
+      "title": "HOW — Mini Test (Track 35)",
+      "subtitle": "10 câu hỏi nghe Part 2",
+      "kind": "part2",
+      "track": 35,
+      "instructions": "Nghe audio và chọn đáp án phản hồi phù hợp nhất (A, B hoặc C). Transcript sẽ hiện sau khi nộp bài.",
+      "questions": [
+        {
+          "id": "u09-how-mt-q1",
+          "number": 1,
+          "prompt": "How will you get to the restaurant tonight?",
+          "options": [
+            {
+              "label": "A",
+              "text": "I’ll take the bus."
+            },
+            {
+              "label": "B",
+              "text": "No later than seven o’clock."
+            },
+            {
+              "label": "C",
+              "text": "I think I’ll rest a while."
+            }
+          ],
+          "correctAnswer": "A",
+          "hideOptionsDuringTest": true,
+          "transcript": "Q: How will you get to the restaurant tonight?\n(A) I’ll take the bus.\n(B) No later than seven o’clock.\n(C) I think I’ll rest a while."
+        },
+        {
+          "id": "u09-how-mt-q2",
+          "number": 2,
+          "prompt": "How long will it be before we get to the theater?",
+          "options": [
+            {
+              "label": "A",
+              "text": "It’s three meters along."
+            },
+            {
+              "label": "B",
+              "text": "About 15 minutes or so."
+            },
+            {
+              "label": "C",
+              "text": "No, not by bus."
+            }
+          ],
+          "correctAnswer": "B",
+          "hideOptionsDuringTest": true,
+          "transcript": "Q: How long will it be before we get to the theater?\n(A) It’s three meters along.\n(B) About 15 minutes or so.\n(C) No, not by bus."
+        },
+        {
+          "id": "u09-how-mt-q3",
+          "number": 3,
+          "prompt": "How late is the gymnasium open?",
+          "options": [
+            {
+              "label": "A",
+              "text": "I’m not late."
+            },
+            {
+              "label": "B",
+              "text": "It closes at eight."
+            },
+            {
+              "label": "C",
+              "text": "No, that’s OK."
+            }
+          ],
+          "correctAnswer": "B",
+          "hideOptionsDuringTest": true,
+          "transcript": "Q: How late is the gymnasium open?\n(A) I’m not late.\n(B) It closes at eight.\n(C) No, that’s OK."
+        },
+        {
+          "id": "u09-how-mt-q4",
+          "number": 4,
+          "prompt": "How should we celebrate Jennifer’s retirement?",
+          "options": [
+            {
+              "label": "A",
+              "text": "More than twenty years."
+            },
+            {
+              "label": "B",
+              "text": "Let’s throw her a party."
+            },
+            {
+              "label": "C",
+              "text": "She’s very tired."
+            }
+          ],
+          "correctAnswer": "B",
+          "hideOptionsDuringTest": true,
+          "transcript": "Q: How should we celebrate Jennifer’s retirement?\n(A) More than twenty years.\n(B) Let’s throw her a party.\n(C) She’s very tired."
+        },
+        {
+          "id": "u09-how-mt-q5",
+          "number": 5,
+          "prompt": "How much does a museum ticket cost?",
+          "options": [
+            {
+              "label": "A",
+              "text": "It’s ten euros."
+            },
+            {
+              "label": "B",
+              "text": "It’s not far."
+            },
+            {
+              "label": "C",
+              "text": "By one o’clock."
+            }
+          ],
+          "correctAnswer": "A",
+          "hideOptionsDuringTest": true,
+          "transcript": "Q: How much does a museum ticket cost?\n(A) It’s ten euros.\n(B) It’s not far.\n(C) By one o’clock."
+        },
+        {
+          "id": "u09-how-mt-q6",
+          "number": 6,
+          "prompt": "How long can you park here?",
+          "options": [
+            {
+              "label": "A",
+              "text": "I walk there every day."
+            },
+            {
+              "label": "B",
+              "text": "Only for an hour."
+            },
+            {
+              "label": "C",
+              "text": "In the park."
+            }
+          ],
+          "correctAnswer": "B",
+          "hideOptionsDuringTest": true,
+          "transcript": "Q: How long can you park here?\n(A) I walk there every day.\n(B) Only for an hour.\n(C) In the park."
+        },
+        {
+          "id": "u09-how-mt-q7",
+          "number": 7,
+          "prompt": "How did you learn of this position at Norman Press?",
+          "options": [
+            {
+              "label": "A",
+              "text": "I read about it in the newspaper."
+            },
+            {
+              "label": "B",
+              "text": "I’m still learning how."
+            },
+            {
+              "label": "C",
+              "text": "It opens at 9:00 A.M."
+            }
+          ],
+          "correctAnswer": "A",
+          "hideOptionsDuringTest": true,
+          "transcript": "Q: How did you learn of this position at Norman Press?\n(A) I read about it in the newspaper.\n(B) I’m still learning how.\n(C) It opens at 9:00 A.M."
+        },
+        {
+          "id": "u09-how-mt-q8",
+          "number": 8,
+          "prompt": "How big is the meeting room?",
+          "options": [
+            {
+              "label": "A",
+              "text": "Big enough for thirty people."
+            },
+            {
+              "label": "B",
+              "text": "On the tenth floor."
+            },
+            {
+              "label": "C",
+              "text": "Yes, it should be."
+            }
+          ],
+          "correctAnswer": "A",
+          "hideOptionsDuringTest": true,
+          "transcript": "Q: How big is the meeting room?\n(A) Big enough for thirty people.\n(B) On the tenth floor.\n(C) Yes, it should be."
+        },
+        {
+          "id": "u09-how-mt-q9",
+          "number": 9,
+          "prompt": "How much is it going to cost?",
+          "options": [
+            {
+              "label": "A",
+              "text": "Yes, it was."
+            },
+            {
+              "label": "B",
+              "text": "$75."
+            },
+            {
+              "label": "C",
+              "text": "By cash."
+            }
+          ],
+          "correctAnswer": "B",
+          "hideOptionsDuringTest": true,
+          "transcript": "Q: How much is it going to cost?\n(A) Yes, it was.\n(B) $75.\n(C) By cash."
+        },
+        {
+          "id": "u09-how-mt-q10",
+          "number": 10,
+          "prompt": "How far is the hotel from the train station?",
+          "options": [
+            {
+              "label": "A",
+              "text": "About ten minutes ago."
+            },
+            {
+              "label": "B",
+              "text": "The hotel is fairly small."
+            },
+            {
+              "label": "C",
+              "text": "Only a few minutes away."
+            }
+          ],
+          "correctAnswer": "C",
+          "hideOptionsDuringTest": true,
+          "transcript": "Q: How far is the hotel from the train station?\n(A) About ten minutes ago.\n(B) The hotel is fairly small.\n(C) Only a few minutes away."
+        }
+      ]
+    },
+    {
+      "id": "u09-can-tt",
+      "title": "CAN/COULD — Test Tactic (Track 36)",
+      "subtitle": "4 câu hỏi nghe Part 2",
+      "kind": "part2",
+      "track": 36,
+      "instructions": "Nghe audio và chọn đáp án phản hồi phù hợp nhất (A, B hoặc C). Transcript sẽ hiện sau khi nộp bài.",
+      "questions": [
+        {
+          "id": "u09-can-tt-q1",
+          "number": 1,
+          "prompt": "May I leave the meeting early?",
+          "options": [
+            {
+              "label": "A",
+              "text": "That is fine"
+            },
+            {
+              "label": "B",
+              "text": "I am meeting him next Tuesday"
+            },
+            {
+              "label": "C",
+              "text": "In the lunch room"
+            }
+          ],
+          "correctAnswer": "A",
+          "hideOptionsDuringTest": true,
+          "transcript": "Q: May I leave the meeting early?\n(A) That is fine\n(B) I am meeting him next Tuesday\n(C) In the lunch room"
+        },
+        {
+          "id": "u09-can-tt-q2",
+          "number": 2,
+          "prompt": "Could I look at the new catalog?",
+          "options": [
+            {
+              "label": "A",
+              "text": "Yes, I knew that"
+            },
+            {
+              "label": "B",
+              "text": "Because I bought some furniture"
+            },
+            {
+              "label": "C",
+              "text": "Yes, it is on my desk"
+            }
+          ],
+          "correctAnswer": "C",
+          "hideOptionsDuringTest": true,
+          "transcript": "Q: Could I look at the new catalog?\n(A) Yes, I knew that\n(B) Because I bought some furniture\n(C) Yes, it is on my desk"
+        },
+        {
+          "id": "u09-can-tt-q3",
+          "number": 3,
+          "prompt": "Why don’t we have pizza for dinner?",
+          "options": [
+            {
+              "label": "A",
+              "text": "Yes, it is peaceful tonight"
+            },
+            {
+              "label": "B",
+              "text": "Oke. That sounds good"
+            },
+            {
+              "label": "C",
+              "text": "She is in the kitchen"
+            }
+          ],
+          "correctAnswer": "B",
+          "hideOptionsDuringTest": true,
+          "transcript": "Q: Why don’t we have pizza for dinner?\n(A) Yes, it is peaceful tonight\n(B) Oke. That sounds good\n(C) She is in the kitchen"
+        },
+        {
+          "id": "u09-can-tt-q4",
+          "number": 4,
+          "prompt": "Would you like to go hiking this weekend?",
+          "options": [
+            {
+              "label": "A",
+              "text": "That would be great"
+            },
+            {
+              "label": "B",
+              "text": "About twice a month"
+            },
+            {
+              "label": "C",
+              "text": "I met him at 9 o’clock"
+            }
+          ],
+          "correctAnswer": "A",
+          "hideOptionsDuringTest": true,
+          "transcript": "Q: Would you like to go hiking this weekend?\n(A) That would be great\n(B) About twice a month\n(C) I met him at 9 o’clock"
+        }
+      ]
+    },
+    {
+      "id": "u09-can-mt",
+      "title": "CAN/COULD — Mini Test (Track 37)",
+      "subtitle": "8 câu hỏi nghe Part 2",
+      "kind": "part2",
+      "track": 37,
+      "instructions": "Nghe audio và chọn đáp án phản hồi phù hợp nhất (A, B hoặc C). Transcript sẽ hiện sau khi nộp bài.",
+      "questions": [
+        {
+          "id": "u09-can-mt-q1",
+          "number": 1,
+          "prompt": "Would you like to address our annual convention next September?",
+          "options": [
+            {
+              "label": "A",
+              "text": "Let me check my schedule."
+            },
+            {
+              "label": "B",
+              "text": "Here’s his extension."
+            },
+            {
+              "label": "C",
+              "text": "It’s a user’s manual."
+            }
+          ],
+          "correctAnswer": "A",
+          "hideOptionsDuringTest": true,
+          "transcript": "Q: Would you like to address our annual convention next September?\n(A) Let me check my schedule.\n(B) Here’s his extension.\n(C) It’s a user’s manual."
+        },
+        {
+          "id": "u09-can-mt-q2",
+          "number": 2,
+          "prompt": "Can you send me a copy of the revised contract?",
+          "options": [
+            {
+              "label": "A",
+              "text": "Yes, it’s a compact car."
+            },
+            {
+              "label": "B",
+              "text": "He can contact us."
+            },
+            {
+              "label": "C",
+              "text": "Yes, I’ll mail it today."
+            }
+          ],
+          "correctAnswer": "C",
+          "hideOptionsDuringTest": true,
+          "transcript": "Q: Can you send me a copy of the revised contract?\n(A) Yes, it’s a compact car.\n(B) He can contact us.\n(C) Yes, I’ll mail it today."
+        },
+        {
+          "id": "u09-can-mt-q3",
+          "number": 3,
+          "prompt": "Would you like to go hiking this weekend?",
+          "options": [
+            {
+              "label": "A",
+              "text": "That would be great."
+            },
+            {
+              "label": "B",
+              "text": "About twice a month."
+            },
+            {
+              "label": "C",
+              "text": "I met him at nine o’clock."
+            }
+          ],
+          "correctAnswer": "A",
+          "hideOptionsDuringTest": true,
+          "transcript": "Q: Would you like to go hiking this weekend?\n(A) That would be great.\n(B) About twice a month.\n(C) I met him at nine o’clock."
+        },
+        {
+          "id": "u09-can-mt-q4",
+          "number": 4,
+          "prompt": "Can you give me change for ten dollars?",
+          "options": [
+            {
+              "label": "A",
+              "text": "Sure, do you want coins?"
+            },
+            {
+              "label": "B",
+              "text": "It’s changed a little."
+            },
+            {
+              "label": "C",
+              "text": "It often breaks down."
+            }
+          ],
+          "correctAnswer": "A",
+          "hideOptionsDuringTest": true,
+          "transcript": "Q: Can you give me change for ten dollars?\n(A) Sure, do you want coins?\n(B) It’s changed a little.\n(C) It often breaks down."
+        },
+        {
+          "id": "u09-can-mt-q5",
+          "number": 5,
+          "prompt": "5 – Could you order these supplies today?",
+          "options": [
+            {
+              "label": "A",
+              "text": "I was surprised, too"
+            },
+            {
+              "label": "B",
+              "text": "I’ll do it right away"
+            },
+            {
+              "label": "C",
+              "text": "In the cabinet"
+            }
+          ],
+          "correctAnswer": "B",
+          "hideOptionsDuringTest": true,
+          "transcript": "Q: 5 – Could you order these supplies today?\n(A) I was surprised, too\n(B) I’ll do it right away\n(C) In the cabinet"
+        },
+        {
+          "id": "u09-can-mt-q6",
+          "number": 6,
+          "prompt": "May I ask you a question?",
+          "options": [
+            {
+              "label": "A",
+              "text": "No, I never have."
+            },
+            {
+              "label": "B",
+              "text": "Last June."
+            },
+            {
+              "label": "C",
+              "text": "Yes, how can I help you?"
+            }
+          ],
+          "correctAnswer": "C",
+          "hideOptionsDuringTest": true,
+          "transcript": "Q: May I ask you a question?\n(A) No, I never have.\n(B) Last June.\n(C) Yes, how can I help you?"
+        },
+        {
+          "id": "u09-can-mt-q7",
+          "number": 7,
+          "prompt": "Would you like me to fill out this form for you?",
+          "options": [
+            {
+              "label": "A",
+              "text": "Yes, please do."
+            },
+            {
+              "label": "B",
+              "text": "No, it’s warm enough."
+            },
+            {
+              "label": "C",
+              "text": "It’s a full pot."
+            }
+          ],
+          "correctAnswer": "A",
+          "hideOptionsDuringTest": true,
+          "transcript": "Q: Would you like me to fill out this form for you?\n(A) Yes, please do.\n(B) No, it’s warm enough.\n(C) It’s a full pot."
+        },
+        {
+          "id": "u09-can-mt-q8",
+          "number": 8,
+          "prompt": "Would you like another cup of coffee?",
+          "options": [
+            {
+              "label": "A",
+              "text": "It’s one dollar per cup."
+            },
+            {
+              "label": "B",
+              "text": "I’ve been coughing all day."
+            },
+            {
+              "label": "C",
+              "text": "Thank you; it’s delicious."
+            }
+          ],
+          "correctAnswer": "C",
+          "hideOptionsDuringTest": true,
+          "transcript": "Q: Would you like another cup of coffee?\n(A) It’s one dollar per cup.\n(B) I’ve been coughing all day.\n(C) Thank you; it’s delicious."
+        }
+      ]
+    },
+    {
+      "id": "u09-ets-3",
+      "title": "ETS Actual Test 3 (Track 38)",
+      "subtitle": "25 câu Part 2 · Đáp án chuẩn + Tapescript",
+      "kind": "part2",
+      "track": 38,
+      "instructions": "Nghe audio và chọn đáp án phản hồi phù hợp nhất (A, B hoặc C). Transcript sẽ hiện sau khi nộp bài.",
+      "questions": [
+        {
+          "id": "u09-ets-3-q7",
+          "number": 7,
+          "prompt": "How many clients will be visiting?",
+          "options": [
+            {
+              "label": "A",
+              "text": "Yes, they are"
+            },
+            {
+              "label": "B",
+              "text": "At 2 o’clock"
+            },
+            {
+              "label": "C",
+              "text": "About a dozen"
+            }
+          ],
+          "correctAnswer": "C",
+          "hideOptionsDuringTest": true,
+          "transcript": "Q: How many clients will be visiting?\n(A) Yes, they are\n(B) At 2 o’clock\n(C) About a dozen"
+        },
+        {
+          "id": "u09-ets-3-q8",
+          "number": 8,
+          "prompt": "Why did Louis just decide to retire this year?",
+          "options": [
+            {
+              "label": "A",
+              "text": "Because she needs new tires"
+            },
+            {
+              "label": "B",
+              "text": "These are very good reasons"
+            },
+            {
+              "label": "C",
+              "text": "I have no idea"
+            }
+          ],
+          "correctAnswer": "C",
+          "hideOptionsDuringTest": true,
+          "transcript": "Q: Why did Louis just decide to retire this year?\n(A) Because she needs new tires\n(B) These are very good reasons\n(C) I have no idea"
+        },
+        {
+          "id": "u09-ets-3-q9",
+          "number": 9,
+          "prompt": "How often do you visit your family?",
+          "options": [
+            {
+              "label": "A",
+              "text": "My brother does"
+            },
+            {
+              "label": "B",
+              "text": "Not too far from here"
+            },
+            {
+              "label": "C",
+              "text": "Twice a year"
+            }
+          ],
+          "correctAnswer": "C",
+          "hideOptionsDuringTest": true,
+          "transcript": "Q: How often do you visit your family?\n(A) My brother does\n(B) Not too far from here\n(C) Twice a year"
+        },
+        {
+          "id": "u09-ets-3-q10",
+          "number": 10,
+          "prompt": "Why were you late for the meeting?",
+          "options": [
+            {
+              "label": "A",
+              "text": "My car broke down"
+            },
+            {
+              "label": "B",
+              "text": "It was nice to meet you too"
+            },
+            {
+              "label": "C",
+              "text": "Yes, she asked him yesterday"
+            }
+          ],
+          "correctAnswer": "A",
+          "hideOptionsDuringTest": true,
+          "transcript": "Q: Why were you late for the meeting?\n(A) My car broke down\n(B) It was nice to meet you too\n(C) Yes, she asked him yesterday"
+        },
+        {
+          "id": "u09-ets-3-q11",
+          "number": 11,
+          "prompt": "How long can you park here?",
+          "options": [
+            {
+              "label": "A",
+              "text": "I walk there everyday."
+            },
+            {
+              "label": "B",
+              "text": "Only for an hour"
+            },
+            {
+              "label": "C",
+              "text": "In the park"
+            }
+          ],
+          "correctAnswer": "B",
+          "hideOptionsDuringTest": true,
+          "transcript": "Q: How long can you park here?\n(A) I walk there everyday.\n(B) Only for an hour\n(C) In the park"
+        },
+        {
+          "id": "u09-ets-3-q12",
+          "number": 12,
+          "prompt": "Why was the festival date changed?",
+          "options": [
+            {
+              "label": "A",
+              "text": "There are predicting rain"
+            },
+            {
+              "label": "B",
+              "text": "You can keep the change"
+            },
+            {
+              "label": "C",
+              "text": "Oke, I will revise the calendar"
+            }
+          ],
+          "correctAnswer": "A",
+          "hideOptionsDuringTest": true,
+          "transcript": "Q: Why was the festival date changed?\n(A) There are predicting rain\n(B) You can keep the change\n(C) Oke, I will revise the calendar"
+        },
+        {
+          "id": "u09-ets-3-q13",
+          "number": 13,
+          "prompt": "John, how do you get to work?",
+          "options": [
+            {
+              "label": "A",
+              "text": "An assistant manager"
+            },
+            {
+              "label": "B",
+              "text": "In the waiting room"
+            },
+            {
+              "label": "C",
+              "text": "I take the bus"
+            }
+          ],
+          "correctAnswer": "C",
+          "hideOptionsDuringTest": true,
+          "transcript": "Q: John, how do you get to work?\n(A) An assistant manager\n(B) In the waiting room\n(C) I take the bus"
+        },
+        {
+          "id": "u09-ets-3-q14",
+          "number": 14,
+          "prompt": "Why is Felipe sitting in the lobby?",
+          "options": [
+            {
+              "label": "A",
+              "text": "He is meeting me there"
+            },
+            {
+              "label": "B",
+              "text": "I rather stand"
+            },
+            {
+              "label": "C",
+              "text": "At 10 o’clock"
+            }
+          ],
+          "correctAnswer": "A",
+          "hideOptionsDuringTest": true,
+          "transcript": "Q: Why is Felipe sitting in the lobby?\n(A) He is meeting me there\n(B) I rather stand\n(C) At 10 o’clock"
+        },
+        {
+          "id": "u09-ets-3-q15",
+          "number": 15,
+          "prompt": "How far is the hotel from the train station?",
+          "options": [
+            {
+              "label": "A",
+              "text": "About 10 minutes ago"
+            },
+            {
+              "label": "B",
+              "text": "The hotel is very small"
+            },
+            {
+              "label": "C",
+              "text": "Only a few minutes away"
+            }
+          ],
+          "correctAnswer": "C",
+          "hideOptionsDuringTest": true,
+          "transcript": "Q: How far is the hotel from the train station?\n(A) About 10 minutes ago\n(B) The hotel is very small\n(C) Only a few minutes away"
+        },
+        {
+          "id": "u09-ets-3-q16",
+          "number": 16,
+          "prompt": "Why wasn’t the mail delivered",
+          "options": [
+            {
+              "label": "A",
+              "text": "Because it’s a holiday"
+            },
+            {
+              "label": "B",
+              "text": "20 stamps please"
+            },
+            {
+              "label": "C",
+              "text": "At any time"
+            }
+          ],
+          "correctAnswer": "A",
+          "hideOptionsDuringTest": true,
+          "transcript": "Q: Why wasn’t the mail delivered\n(A) Because it’s a holiday\n(B) 20 stamps please\n(C) At any time"
+        },
+        {
+          "id": "u09-ets-3-q17",
+          "number": 17,
+          "prompt": "How did the package get here from Miami",
+          "options": [
+            {
+              "label": "A",
+              "text": "The trains are crowded"
+            },
+            {
+              "label": "B",
+              "text": "Tomorrow afternoon"
+            },
+            {
+              "label": "C",
+              "text": "By plane"
+            }
+          ],
+          "correctAnswer": "C",
+          "hideOptionsDuringTest": true,
+          "transcript": "Q: How did the package get here from Miami\n(A) The trains are crowded\n(B) Tomorrow afternoon\n(C) By plane"
+        },
+        {
+          "id": "u09-ets-3-q18",
+          "number": 18,
+          "prompt": "Why is the legal department having a party?",
+          "options": [
+            {
+              "label": "A",
+              "text": "To welcome some new employees"
+            },
+            {
+              "label": "B",
+              "text": "Yes, I finished that part"
+            },
+            {
+              "label": "C",
+              "text": "I am sorry but I can’t make it"
+            }
+          ],
+          "correctAnswer": "A",
+          "hideOptionsDuringTest": true,
+          "transcript": "Q: Why is the legal department having a party?\n(A) To welcome some new employees\n(B) Yes, I finished that part\n(C) I am sorry but I can’t make it"
+        },
+        {
+          "id": "u09-ets-3-q19",
+          "number": 19,
+          "prompt": "How do I log in to my email account?",
+          "options": [
+            {
+              "label": "A",
+              "text": "You will have to assign a new password"
+            },
+            {
+              "label": "B",
+              "text": "He doesn’t work in accounting"
+            },
+            {
+              "label": "C",
+              "text": "No, it is only temporary"
+            }
+          ],
+          "correctAnswer": "A",
+          "hideOptionsDuringTest": true,
+          "transcript": "Q: How do I log in to my email account?\n(A) You will have to assign a new password\n(B) He doesn’t work in accounting\n(C) No, it is only temporary"
+        },
+        {
+          "id": "u09-ets-3-q20",
+          "number": 20,
+          "prompt": "Why is the store close so early today",
+          "options": [
+            {
+              "label": "A",
+              "text": "No, it isn’t very close"
+            },
+            {
+              "label": "B",
+              "text": "I got up at 6 today"
+            },
+            {
+              "label": "C",
+              "text": "It is a national holiday"
+            }
+          ],
+          "correctAnswer": "C",
+          "hideOptionsDuringTest": true,
+          "transcript": "Q: Why is the store close so early today\n(A) No, it isn’t very close\n(B) I got up at 6 today\n(C) It is a national holiday"
+        },
+        {
+          "id": "u09-ets-3-q21",
+          "number": 21,
+          "prompt": "How did you find out about that movie?",
+          "options": [
+            {
+              "label": "A",
+              "text": "To the cinema"
+            },
+            {
+              "label": "B",
+              "text": "We have a good view"
+            },
+            {
+              "label": "C",
+              "text": "Mark mentioned it"
+            }
+          ],
+          "correctAnswer": "C",
+          "hideOptionsDuringTest": true,
+          "transcript": "Q: How did you find out about that movie?\n(A) To the cinema\n(B) We have a good view\n(C) Mark mentioned it"
+        },
+        {
+          "id": "u09-ets-3-q22",
+          "number": 22,
+          "prompt": "Why is there an extra chair in your office?",
+          "options": [
+            {
+              "label": "A",
+              "text": "Yes, you can"
+            },
+            {
+              "label": "B",
+              "text": "We need it for a meeting"
+            },
+            {
+              "label": "C",
+              "text": "From 8 to 11"
+            }
+          ],
+          "correctAnswer": "B",
+          "hideOptionsDuringTest": true,
+          "transcript": "Q: Why is there an extra chair in your office?\n(A) Yes, you can\n(B) We need it for a meeting\n(C) From 8 to 11"
+        },
+        {
+          "id": "u09-ets-3-q23",
+          "number": 23,
+          "prompt": "How can we increase our sales?",
+          "options": [
+            {
+              "label": "A",
+              "text": "Your total is 57 $"
+            },
+            {
+              "label": "B",
+              "text": "Let’s ask the marketing department"
+            },
+            {
+              "label": "C",
+              "text": "No, that’s not included"
+            }
+          ],
+          "correctAnswer": "B",
+          "hideOptionsDuringTest": true,
+          "transcript": "Q: How can we increase our sales?\n(A) Your total is 57 $\n(B) Let’s ask the marketing department\n(C) No, that’s not included"
+        },
+        {
+          "id": "u09-ets-3-q24",
+          "number": 24,
+          "prompt": "Why has the copy machine been removed?",
+          "options": [
+            {
+              "label": "A",
+              "text": "It’s being replaced"
+            },
+            {
+              "label": "B",
+              "text": "Ten copies, please"
+            },
+            {
+              "label": "C",
+              "text": "To the factory"
+            }
+          ],
+          "correctAnswer": "A",
+          "hideOptionsDuringTest": true,
+          "transcript": "Q: Why has the copy machine been removed?\n(A) It’s being replaced\n(B) Ten copies, please\n(C) To the factory"
+        },
+        {
+          "id": "u09-ets-3-q25",
+          "number": 25,
+          "prompt": "How should we transport these crates?",
+          "options": [
+            {
+              "label": "A",
+              "text": "At the warehouse"
+            },
+            {
+              "label": "B",
+              "text": "By truck"
+            },
+            {
+              "label": "C",
+              "text": "It’s on Thursday"
+            }
+          ],
+          "correctAnswer": "B",
+          "hideOptionsDuringTest": true,
+          "transcript": "Q: How should we transport these crates?\n(A) At the warehouse\n(B) By truck\n(C) It’s on Thursday"
+        },
+        {
+          "id": "u09-ets-3-q26",
+          "number": 26,
+          "prompt": "Why do you have an appointment with Seiji?",
+          "options": [
+            {
+              "label": "A",
+              "text": "Next Monday afternoon"
+            },
+            {
+              "label": "B",
+              "text": "It wasn’t difficult"
+            },
+            {
+              "label": "C",
+              "text": "To discuss the new project"
+            }
+          ],
+          "correctAnswer": "C",
+          "hideOptionsDuringTest": true,
+          "transcript": "Q: Why do you have an appointment with Seiji?\n(A) Next Monday afternoon\n(B) It wasn’t difficult\n(C) To discuss the new project"
+        },
+        {
+          "id": "u09-ets-3-q27",
+          "number": 27,
+          "prompt": "How would you like your order shipped?",
+          "options": [
+            {
+              "label": "A",
+              "text": "So would I"
+            },
+            {
+              "label": "B",
+              "text": "Yes, please"
+            },
+            {
+              "label": "C",
+              "text": "By regular mail"
+            }
+          ],
+          "correctAnswer": "C",
+          "hideOptionsDuringTest": true,
+          "transcript": "Q: How would you like your order shipped?\n(A) So would I\n(B) Yes, please\n(C) By regular mail"
+        },
+        {
+          "id": "u09-ets-3-q28",
+          "number": 28,
+          "prompt": "Why do you need to reset your appointment?",
+          "options": [
+            {
+              "label": "A",
+              "text": "Something came up unexpectedly"
+            },
+            {
+              "label": "B",
+              "text": "I am not disappointed"
+            },
+            {
+              "label": "C",
+              "text": "One Friday morning"
+            }
+          ],
+          "correctAnswer": "A",
+          "hideOptionsDuringTest": true,
+          "transcript": "Q: Why do you need to reset your appointment?\n(A) Something came up unexpectedly\n(B) I am not disappointed\n(C) One Friday morning"
+        },
+        {
+          "id": "u09-ets-3-q29",
+          "number": 29,
+          "prompt": "How would you get to the hotel from here?",
+          "options": [
+            {
+              "label": "A",
+              "text": "I will take a taxi"
+            },
+            {
+              "label": "B",
+              "text": "In the lobby"
+            },
+            {
+              "label": "C",
+              "text": "She left yesterday"
+            }
+          ],
+          "correctAnswer": "A",
+          "hideOptionsDuringTest": true,
+          "transcript": "Q: How would you get to the hotel from here?\n(A) I will take a taxi\n(B) In the lobby\n(C) She left yesterday"
+        },
+        {
+          "id": "u09-ets-3-q30",
+          "number": 30,
+          "prompt": "Why does Ms.Yamada want access to laboratory?",
+          "options": [
+            {
+              "label": "A",
+              "text": "Yes, I went that yesterday"
+            },
+            {
+              "label": "B",
+              "text": "On her way to the office"
+            },
+            {
+              "label": "C",
+              "text": "To conduct a research project"
+            }
+          ],
+          "correctAnswer": "C",
+          "hideOptionsDuringTest": true,
+          "transcript": "Q: Why does Ms.Yamada want access to laboratory?\n(A) Yes, I went that yesterday\n(B) On her way to the office\n(C) To conduct a research project"
+        },
+        {
+          "id": "u09-ets-3-q31",
+          "number": 31,
+          "prompt": "How soon can we announce the staff promotions?",
+          "options": [
+            {
+              "label": "A",
+              "text": "There is enough room"
+            },
+            {
+              "label": "B",
+              "text": "Oh, that is a wonderful use"
+            },
+            {
+              "label": "C",
+              "text": "After the next meeting"
+            }
+          ],
+          "correctAnswer": "C",
+          "hideOptionsDuringTest": true,
+          "transcript": "Q: How soon can we announce the staff promotions?\n(A) There is enough room\n(B) Oh, that is a wonderful use\n(C) After the next meeting"
+        }
+      ]
+    },
+    {
+      "id": "u09-ets-4",
+      "title": "ETS Actual Test 4 (Track 39)",
+      "subtitle": "25 câu Part 2 · Đáp án chuẩn + Tapescript",
+      "kind": "part2",
+      "track": 39,
+      "instructions": "Nghe audio và chọn đáp án phản hồi phù hợp nhất (A, B hoặc C). Transcript sẽ hiện sau khi nộp bài.",
+      "questions": [
+        {
+          "id": "u09-ets-4-q7",
+          "number": 7,
+          "prompt": "How about stopping for a break?",
+          "options": [
+            {
+              "label": "A",
+              "text": "Yes, it is on the top"
+            },
+            {
+              "label": "B",
+              "text": "Let’s finish this section first"
+            },
+            {
+              "label": "C",
+              "text": "We are able to repair it"
+            }
+          ],
+          "correctAnswer": "B",
+          "hideOptionsDuringTest": true,
+          "transcript": "Q: How about stopping for a break?\n(A) Yes, it is on the top\n(B) Let’s finish this section first\n(C) We are able to repair it"
+        },
+        {
+          "id": "u09-ets-4-q8",
+          "number": 8,
+          "prompt": "Can you call me back before 5 pm?",
+          "options": [
+            {
+              "label": "A",
+              "text": "Yes, no problem"
+            },
+            {
+              "label": "B",
+              "text": "They are only 4"
+            },
+            {
+              "label": "C",
+              "text": "It is in the back"
+            }
+          ],
+          "correctAnswer": "A",
+          "hideOptionsDuringTest": true,
+          "transcript": "Q: Can you call me back before 5 pm?\n(A) Yes, no problem\n(B) They are only 4\n(C) It is in the back"
+        },
+        {
+          "id": "u09-ets-4-q9",
+          "number": 9,
+          "prompt": "Can you find a new one?",
+          "options": [
+            {
+              "label": "A",
+              "text": "It was finished early"
+            }
+          ],
+          "correctAnswer": "",
+          "hideOptionsDuringTest": true,
+          "transcript": "Q: Can you find a new one?\n(A) It was finished early"
+        },
+        {
+          "id": "u09-ets-4-q10",
+          "number": 10,
+          "prompt": "Would you like another cup of coffee?",
+          "options": [
+            {
+              "label": "A",
+              "text": "It is 1$ per cup"
+            },
+            {
+              "label": "B",
+              "text": "I have been coughing all day"
+            },
+            {
+              "label": "C",
+              "text": "Thank you, it is delicious"
+            }
+          ],
+          "correctAnswer": "C",
+          "hideOptionsDuringTest": true,
+          "transcript": "Q: Would you like another cup of coffee?\n(A) It is 1$ per cup\n(B) I have been coughing all day\n(C) Thank you, it is delicious"
+        },
+        {
+          "id": "u09-ets-4-q11",
+          "number": 11,
+          "prompt": "Could you give me a ride to the airport?",
+          "options": [
+            {
+              "label": "A",
+              "text": "No, I didn’t give him any"
+            }
+          ],
+          "correctAnswer": "",
+          "hideOptionsDuringTest": true,
+          "transcript": "Q: Could you give me a ride to the airport?\n(A) No, I didn’t give him any"
+        },
+        {
+          "id": "u09-ets-4-q12",
+          "number": 12,
+          "prompt": "Sure, what time is your flight?",
+          "options": [
+            {
+              "label": "A",
+              "text": "About 20 minutes"
+            },
+            {
+              "label": "B",
+              "text": "There are some mails for you"
+            },
+            {
+              "label": "C",
+              "text": "Could you please"
+            }
+          ],
+          "correctAnswer": "",
+          "hideOptionsDuringTest": true,
+          "transcript": "Q: Sure, what time is your flight?\n(A) About 20 minutes\n(B) There are some mails for you\n(C) Could you please"
+        },
+        {
+          "id": "u09-ets-4-q13",
+          "number": 13,
+          "prompt": "Who is it from",
+          "options": [
+            {
+              "label": "A",
+              "text": "They are busy"
+            },
+            {
+              "label": "B",
+              "text": "Can you take my place at the press conference"
+            },
+            {
+              "label": "C",
+              "text": "Yes, I can"
+            }
+          ],
+          "correctAnswer": "C",
+          "hideOptionsDuringTest": true,
+          "transcript": "Q: Who is it from\n(A) They are busy\n(B) Can you take my place at the press conference\n(C) Yes, I can"
+        },
+        {
+          "id": "u09-ets-4-q14",
+          "number": 14,
+          "prompt": "In tomorrow newspaper",
+          "options": [
+            {
+              "label": "A",
+              "text": "I will find a place for us to sit"
+            }
+          ],
+          "correctAnswer": "",
+          "hideOptionsDuringTest": true,
+          "transcript": "Q: In tomorrow newspaper\n(A) I will find a place for us to sit"
+        },
+        {
+          "id": "u09-ets-4-q15",
+          "number": 15,
+          "prompt": "Why don’t you go to the beach with us?",
+          "options": [
+            {
+              "label": "A",
+              "text": "I don’t eat peaches"
+            },
+            {
+              "label": "B",
+              "text": "Yes, he arrived today"
+            },
+            {
+              "label": "C",
+              "text": "Sure, when are you leaving"
+            }
+          ],
+          "correctAnswer": "C",
+          "hideOptionsDuringTest": true,
+          "transcript": "Q: Why don’t you go to the beach with us?\n(A) I don’t eat peaches\n(B) Yes, he arrived today\n(C) Sure, when are you leaving"
+        },
+        {
+          "id": "u09-ets-4-q16",
+          "number": 16,
+          "prompt": "We are running out of paper soon",
+          "options": [
+            {
+              "label": "A",
+              "text": "I just ordered more"
+            },
+            {
+              "label": "B",
+              "text": "I am going with you"
+            },
+            {
+              "label": "A",
+              "text": "box of office supplies"
+            }
+          ],
+          "correctAnswer": "A",
+          "hideOptionsDuringTest": true,
+          "transcript": "Q: We are running out of paper soon\n(A) I just ordered more\n(B) I am going with you\n(A) box of office supplies"
+        },
+        {
+          "id": "u09-ets-4-q17",
+          "number": 17,
+          "prompt": "May I ask you a question?",
+          "options": [
+            {
+              "label": "A",
+              "text": "No, I never have"
+            },
+            {
+              "label": "B",
+              "text": "Last June"
+            }
+          ],
+          "correctAnswer": "",
+          "hideOptionsDuringTest": true,
+          "transcript": "Q: May I ask you a question?\n(A) No, I never have\n(B) Last June"
+        },
+        {
+          "id": "u09-ets-4-q18",
+          "number": 18,
+          "prompt": "Yes, how can I help you?",
+          "options": [
+            {
+              "label": "A",
+              "text": "My computer won’t start!"
+            },
+            {
+              "label": "B",
+              "text": "We began at 6:30"
+            },
+            {
+              "label": "C",
+              "text": "Yes, I want to be early"
+            }
+          ],
+          "correctAnswer": "",
+          "hideOptionsDuringTest": true,
+          "transcript": "Q: Yes, how can I help you?\n(A) My computer won’t start!\n(B) We began at 6:30\n(C) Yes, I want to be early"
+        },
+        {
+          "id": "u09-ets-4-q19",
+          "number": 19,
+          "prompt": "How about walking to the station?",
+          "options": [
+            {
+              "label": "A",
+              "text": "That’s a good idea"
+            },
+            {
+              "label": "B",
+              "text": "During my work hours"
+            },
+            {
+              "label": "C",
+              "text": "Because it is summer"
+            }
+          ],
+          "correctAnswer": "A",
+          "hideOptionsDuringTest": true,
+          "transcript": "Q: How about walking to the station?\n(A) That’s a good idea\n(B) During my work hours\n(C) Because it is summer"
+        },
+        {
+          "id": "u09-ets-4-q20",
+          "number": 20,
+          "prompt": "Do you mind if I use your phone?",
+          "options": [
+            {
+              "label": "A",
+              "text": "Not at all"
+            },
+            {
+              "label": "B",
+              "text": "Yes, the meeting was called off"
+            },
+            {
+              "label": "C",
+              "text": "I will keep that in mind"
+            }
+          ],
+          "correctAnswer": "A",
+          "hideOptionsDuringTest": true,
+          "transcript": "Q: Do you mind if I use your phone?\n(A) Not at all\n(B) Yes, the meeting was called off\n(C) I will keep that in mind"
+        },
+        {
+          "id": "u09-ets-4-q21",
+          "number": 21,
+          "prompt": "I haven’t heard from Nancy in weeks!",
+          "options": [
+            {
+              "label": "A",
+              "text": "It has been fixed"
+            },
+            {
+              "label": "B",
+              "text": "Neither of I"
+            },
+            {
+              "label": "C",
+              "text": "They heard the recording"
+            }
+          ],
+          "correctAnswer": "B",
+          "hideOptionsDuringTest": true,
+          "transcript": "Q: I haven’t heard from Nancy in weeks!\n(A) It has been fixed\n(B) Neither of I\n(C) They heard the recording"
+        },
+        {
+          "id": "u09-ets-4-q22",
+          "number": 22,
+          "prompt": "Why don’t you join us for dinner tonight?",
+          "options": [
+            {
+              "label": "A",
+              "text": "No, they haven’t yet"
+            },
+            {
+              "label": "B",
+              "text": "Thanks, but I have other plans"
+            },
+            {
+              "label": "C",
+              "text": "To attach some new parts"
+            }
+          ],
+          "correctAnswer": "B",
+          "hideOptionsDuringTest": true,
+          "transcript": "Q: Why don’t you join us for dinner tonight?\n(A) No, they haven’t yet\n(B) Thanks, but I have other plans\n(C) To attach some new parts"
+        },
+        {
+          "id": "u09-ets-4-q23",
+          "number": 23,
+          "prompt": "I can help you call clients if you like!",
+          "options": [
+            {
+              "label": "A",
+              "text": "Oh, I hope she is alright"
+            },
+            {
+              "label": "B",
+              "text": "Yes, I gave one to every client"
+            },
+            {
+              "label": "C",
+              "text": "Thanks, that would help me a lot"
+            }
+          ],
+          "correctAnswer": "C",
+          "hideOptionsDuringTest": true,
+          "transcript": "Q: I can help you call clients if you like!\n(A) Oh, I hope she is alright\n(B) Yes, I gave one to every client\n(C) Thanks, that would help me a lot"
+        },
+        {
+          "id": "u09-ets-4-q24",
+          "number": 24,
+          "prompt": "I am looking for an inexpensive DVD player",
+          "options": [
+            {
+              "label": "A",
+              "text": "As likely as possible"
+            },
+            {
+              "label": "B",
+              "text": "He plays as well"
+            },
+            {
+              "label": "C",
+              "text": "Let’s see what is available"
+            }
+          ],
+          "correctAnswer": "C",
+          "hideOptionsDuringTest": true,
+          "transcript": "Q: I am looking for an inexpensive DVD player\n(A) As likely as possible\n(B) He plays as well\n(C) Let’s see what is available"
+        },
+        {
+          "id": "u09-ets-4-q25",
+          "number": 25,
+          "prompt": "Would you like me to pick you up after work?",
+          "options": [
+            {
+              "label": "A",
+              "text": "It’s too heavy"
+            },
+            {
+              "label": "B",
+              "text": "You can pick whatever you like"
+            },
+            {
+              "label": "C",
+              "text": "No, I will be working late tonight"
+            }
+          ],
+          "correctAnswer": "C",
+          "hideOptionsDuringTest": true,
+          "transcript": "Q: Would you like me to pick you up after work?\n(A) It’s too heavy\n(B) You can pick whatever you like\n(C) No, I will be working late tonight"
+        },
+        {
+          "id": "u09-ets-4-q26",
+          "number": 26,
+          "prompt": "I wonder if the client has arrived to the airport",
+          "options": [
+            {
+              "label": "A",
+              "text": "Let me check"
+            },
+            {
+              "label": "B",
+              "text": "Yes, that is wonderful"
+            },
+            {
+              "label": "C",
+              "text": "No, the hotel is nearby"
+            }
+          ],
+          "correctAnswer": "A",
+          "hideOptionsDuringTest": true,
+          "transcript": "Q: I wonder if the client has arrived to the airport\n(A) Let me check\n(B) Yes, that is wonderful\n(C) No, the hotel is nearby"
+        },
+        {
+          "id": "u09-ets-4-q27",
+          "number": 27,
+          "prompt": "Why don’t you give Mary your phone number",
+          "options": [
+            {
+              "label": "A",
+              "text": "Because she does"
+            },
+            {
+              "label": "B",
+              "text": "She has a phone"
+            },
+            {
+              "label": "C",
+              "text": "She already has it"
+            }
+          ],
+          "correctAnswer": "C",
+          "hideOptionsDuringTest": true,
+          "transcript": "Q: Why don’t you give Mary your phone number\n(A) Because she does\n(B) She has a phone\n(C) She already has it"
+        },
+        {
+          "id": "u09-ets-4-q28",
+          "number": 28,
+          "prompt": "We need a bigger hall for the banquet",
+          "options": [
+            {
+              "label": "A",
+              "text": "There is a big hole in the ground"
+            },
+            {
+              "label": "B",
+              "text": "No, we have to import more"
+            },
+            {
+              "label": "C",
+              "text": "Mike is looking into it"
+            }
+          ],
+          "correctAnswer": "C",
+          "hideOptionsDuringTest": true,
+          "transcript": "Q: We need a bigger hall for the banquet\n(A) There is a big hole in the ground\n(B) No, we have to import more\n(C) Mike is looking into it"
+        },
+        {
+          "id": "u09-ets-4-q29",
+          "number": 29,
+          "prompt": "Sure, do you want coins?",
+          "options": [
+            {
+              "label": "A",
+              "text": "It changes a little"
+            },
+            {
+              "label": "B",
+              "text": "It often breaks down"
+            },
+            {
+              "label": "C",
+              "text": "We will be having our photos taken at 4 pm"
+            }
+          ],
+          "correctAnswer": "",
+          "hideOptionsDuringTest": true,
+          "transcript": "Q: Sure, do you want coins?\n(A) It changes a little\n(B) It often breaks down\n(C) We will be having our photos taken at 4 pm"
+        },
+        {
+          "id": "u09-ets-4-q30",
+          "number": 30,
+          "prompt": "Yes, I have",
+          "options": [
+            {
+              "label": "A",
+              "text": "I arrived late"
+            },
+            {
+              "label": "B",
+              "text": "I can’t be there then"
+            }
+          ],
+          "correctAnswer": "B",
+          "hideOptionsDuringTest": true,
+          "transcript": "Q: Yes, I have\n(A) I arrived late\n(B) I can’t be there then"
+        },
+        {
+          "id": "u09-ets-4-q31",
+          "number": 31,
+          "prompt": "Would you mind holding my back?",
+          "options": [
+            {
+              "label": "A",
+              "text": "Over there by the station"
+            },
+            {
+              "label": "B",
+              "text": "Sure, no problem"
+            },
+            {
+              "label": "C",
+              "text": "I will call you back soon"
+            }
+          ],
+          "correctAnswer": "B",
+          "hideOptionsDuringTest": true,
+          "transcript": "Q: Would you mind holding my back?\n(A) Over there by the station\n(B) Sure, no problem\n(C) I will call you back soon"
+        }
+      ]
+    }
+  ],
+  "theoryCount": 2,
+  "exerciseSetCount": 9,
+  "totalQuestions": 98
+}

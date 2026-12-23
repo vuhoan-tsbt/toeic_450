@@ -1,0 +1,925 @@
+{
+  "id": "unit-10",
+  "lessonNumber": 10,
+  "title": "LESSON 10 – PART 6: GIỚI THIỆU CHUNG VÀ LUYỆN TẬP",
+  "shortTitle": "Part 6: Chiến thuật điền đoạn văn & 2 đề ETS",
+  "skill": "reading",
+  "part": "Part 6",
+  "pageRange": "120–129",
+  "description": "Cấu trúc, các thể loại văn bản trong Part 6, kỹ thuật chọn câu điền vào đoạn văn và thực hành 2 bộ đề ETS 2020 (32 câu).",
+  "tracks": [],
+  "theory": [
+    {
+      "id": "u10-th-1",
+      "title": "1. Cấu trúc & Các dạng văn bản trong Part 6",
+      "badge": "Lý thuyết",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Part 6 gồm 4 đoạn văn (16 câu, Q131–146), mỗi đoạn có 4 chỗ trống: khoảng 70–80% kiểm tra từ vựng & ngữ cảnh, kết hợp ngữ pháp (từ loại, thì động từ, liên từ) và 1 câu điền cả câu hoàn chỉnh."
+        },
+        {
+          "type": "list",
+          "heading": "Các loại hình văn bản thường gặp",
+          "items": [
+            "Notices / Announcements (Thông báo): sự kiện, thay đổi chính sách, lịch trình.",
+            "Letters / E-mails (Thư từ công việc): phản hồi khách hàng, thông báo nội bộ.",
+            "Instructions / Memos (Hướng dẫn & Ghi nhớ nội bộ).",
+            "Articles / Advertisements (Bài báo ngắn & Quảng cáo sản phẩm/dịch vụ)."
+          ]
+        },
+        {
+          "type": "tip",
+          "heading": "Chiến thuật tối ưu thời gian Part 6 (tối đa 8 phút)",
+          "items": [
+            "Đọc câu trước và câu sau chỗ trống để nắm mạch liên kết (đặc biệt với câu điền nguyên câu và liên từ nối).",
+            "Câu nào quá khó hãy loại trừ nhanh các phương án sai rõ rệt rồi chọn phương án hợp lý nhất, không dừng quá lâu làm mất thời gian của Part 7."
+          ]
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "u10-ets1-p6",
+      "title": "ETS 2020 – Đề 1: Part 6 (Q131–146)",
+      "subtitle": "4 đoạn văn · 16 câu hỏi điền từ",
+      "kind": "part6",
+      "instructions": "Đọc kỹ ngữ cảnh đoạn văn bên trái và chọn đáp án phù hợp cho các câu hỏi bên phải.",
+      "passages": [
+        {
+          "id": "u10-ets1-p6-p1",
+          "title": "Đoạn văn 1 (Questions 131–134)",
+          "questionRange": "Q131–134",
+          "content": "Lakeview Railway Onboard Bicycle Policy \nWould you like to use your bicycle to explore the Lakeview Corridor Scenic Area? Our \ntrains have the (131)— you need to safely transport your bike. When booking your ticket, \njust remember that reservations - (132) for both you and your bicycle. Reserve your \nbicycle spot (133)—. There are a limited number of storage racks on each train. You are \nresponsible for stowing your bike securely. (134) . Lakeview Railway does not take \nresponsibility for bicycles lost or damaged aboard our trains.",
+          "images": []
+        },
+        {
+          "id": "u10-ets1-p6-p2",
+          "title": "Đoạn văn 2 (Questions 135–138)",
+          "questionRange": "Q135–138",
+          "content": "Corelli’s Bakery \n15 Middlemass Street \nYoungstown, Ohio 44515 \nDear Valued Customer: \nFor the last three years we have charged the same wholesale prices for our baked goods, \nincluding cakes, pies, cookies, and brownies. We regret that sharply rising prices for our \nraw ingredients, such as sugar and fruit, have forced us to raise our prices by 5 percent —\n(135)— August 1. We have made every attempt to avoid this price increase. - (136)- , we \nrefuse to compromise on the quality of our products. Using the best ingredients available \nwill allow us to provide the delicious desserts your restaurant guests have come to expect. \n—(137)-—. We appreciate your -(138)- and look forward to continuing to serve you. \nSincerely, \nTony Corelli, Owner",
+          "images": []
+        },
+        {
+          "id": "u10-ets1-p6-p3",
+          "title": "Đoạn văn 3 (Questions 139–142)",
+          "questionRange": "Q139–142",
+          "content": "To: Noora Abadi \nFrom: Alexis Palmer \nSubject: Informational interview \nDate: 4 February \nDear Ms. Abadi: \nThank you for taking the time to meet with me yesterday about careers in the aerospace \nindustry. Your -139— were helpful and have inspired me to seek additional work \nexperience in the field before I apply to graduate school. \nI will consult the Web sites you recommended for job opportunities. As you also \nsuggested, I will —140 — a membership in the Eastern Aeronautics Professional \nAssociation. - 141 -. I appreciate the information you shared about the organization’s \nconference at the end of the month. \nThank you again for your -142- assistance. \nSincerely, \nAlexis Palmer",
+          "images": []
+        },
+        {
+          "id": "u10-ets1-p6-p4",
+          "title": "Đoạn văn 4 (Questions 143–146)",
+          "questionRange": "Q143–146",
+          "content": "15 October \nGPO Box 985 \nCANBERRA ACT 6512 \nDear Ms. Wilson, \nOn behalf of the Australia Wildlife Park Association, thank you for your donation of 40 \nAUD to our national park. ——143——. Individual contributions have helped it stay \nopen to visitors for more than 50 years. Our goal is to keep the park system running \neffectively for future —144- to enjoy. \nEnclosed please find a copy of our brochure, which lists various programmes --145- to \nbenefit both park visitors and our wildlife habitats. Please consider -146- one of these \nprogrammes in the future. The money would be used wisely and would be deeply \nappreciated. \nSincerely, \nAkosua Masika, Membership Chair",
+          "images": []
+        }
+      ],
+      "questions": [
+        {
+          "id": "u10-ets1-p6-p1-q131-1",
+          "number": 131,
+          "prompt": "Chọn đáp án phù hợp nhất điền vào chỗ trống (131)",
+          "options": [
+            {
+              "label": "A",
+              "text": "stock"
+            },
+            {
+              "label": "B",
+              "text": "equipment"
+            },
+            {
+              "label": "C",
+              "text": "property"
+            },
+            {
+              "label": "D",
+              "text": "revenue"
+            }
+          ],
+          "correctAnswer": "B",
+          "passageId": "u10-ets1-p6-p1"
+        },
+        {
+          "id": "u10-ets1-p6-p1-q132-2",
+          "number": 132,
+          "prompt": "Chọn đáp án phù hợp nhất điền vào chỗ trống (132)",
+          "options": [
+            {
+              "label": "A",
+              "text": "require"
+            },
+            {
+              "label": "B",
+              "text": "requiring common."
+            },
+            {
+              "label": "C",
+              "text": "are required"
+            },
+            {
+              "label": "D",
+              "text": "were required"
+            }
+          ],
+          "correctAnswer": "C",
+          "passageId": "u10-ets1-p6-p1"
+        },
+        {
+          "id": "u10-ets1-p6-p1-q133-3",
+          "number": 133,
+          "prompt": "Chọn đáp án phù hợp nhất điền vào chỗ trống (133)",
+          "options": [
+            {
+              "label": "A",
+              "text": "early"
+            },
+            {
+              "label": "B",
+              "text": "again"
+            },
+            {
+              "label": "C",
+              "text": "more"
+            },
+            {
+              "label": "D",
+              "text": "instead"
+            }
+          ],
+          "correctAnswer": "A",
+          "passageId": "u10-ets1-p6-p1"
+        },
+        {
+          "id": "u10-ets1-p6-p1-q134-4",
+          "number": 134,
+          "prompt": "Chọn đáp án phù hợp nhất điền vào chỗ trống (134)",
+          "options": [
+            {
+              "label": "A",
+              "text": "Folding bicycles have become more"
+            },
+            {
+              "label": "B",
+              "text": "Additional service fees may apply."
+            },
+            {
+              "label": "C",
+              "text": "You can obtain route maps at most stations."
+            },
+            {
+              "label": "D",
+              "text": "You must also supply your own bike lock."
+            }
+          ],
+          "correctAnswer": "D",
+          "passageId": "u10-ets1-p6-p1"
+        },
+        {
+          "id": "u10-ets1-p6-p2-q135-1",
+          "number": 135,
+          "prompt": "Chọn đáp án phù hợp nhất điền vào chỗ trống (135)",
+          "options": [
+            {
+              "label": "A",
+              "text": "actual"
+            },
+            {
+              "label": "B",
+              "text": "future"
+            },
+            {
+              "label": "C",
+              "text": "practical"
+            },
+            {
+              "label": "D",
+              "text": "effective"
+            }
+          ],
+          "correctAnswer": "D",
+          "passageId": "u10-ets1-p6-p2"
+        },
+        {
+          "id": "u10-ets1-p6-p2-q136-2",
+          "number": 136,
+          "prompt": "Chọn đáp án phù hợp nhất điền vào chỗ trống (136)",
+          "options": [
+            {
+              "label": "A",
+              "text": "Similarly"
+            },
+            {
+              "label": "B",
+              "text": "Therefore"
+            },
+            {
+              "label": "C",
+              "text": "However"
+            },
+            {
+              "label": "D",
+              "text": "Accordingly"
+            }
+          ],
+          "correctAnswer": "C",
+          "passageId": "u10-ets1-p6-p2"
+        },
+        {
+          "id": "u10-ets1-p6-p2-q137-3",
+          "number": 137,
+          "prompt": "Chọn đáp án phù hợp nhất điền vào chỗ trống (137)",
+          "options": [
+            {
+              "label": "A",
+              "text": "We believe you will see that our products are still a great value."
+            },
+            {
+              "label": "B",
+              "text": "Our efforts to stay profitable have not been successful."
+            },
+            {
+              "label": "C",
+              "text": "We hope our competitors will raise their prices too."
+            },
+            {
+              "label": "D",
+              "text": "Our products are healthier than traditional baked goods."
+            }
+          ],
+          "correctAnswer": "A",
+          "passageId": "u10-ets1-p6-p2"
+        },
+        {
+          "id": "u10-ets1-p6-p2-q138-4",
+          "number": 138,
+          "prompt": "Chọn đáp án phù hợp nhất điền vào chỗ trống (138)",
+          "options": [
+            {
+              "label": "A",
+              "text": "supportive"
+            },
+            {
+              "label": "B",
+              "text": "support"
+            },
+            {
+              "label": "C",
+              "text": "supporter"
+            },
+            {
+              "label": "D",
+              "text": "supports"
+            }
+          ],
+          "correctAnswer": "B",
+          "passageId": "u10-ets1-p6-p2"
+        },
+        {
+          "id": "u10-ets1-p6-p3-q139-1",
+          "number": 139,
+          "prompt": "Chọn đáp án phù hợp nhất điền vào chỗ trống (139)",
+          "options": [
+            {
+              "label": "A",
+              "text": "insights"
+            },
+            {
+              "label": "B",
+              "text": "surveys"
+            },
+            {
+              "label": "C",
+              "text": "improvements"
+            },
+            {
+              "label": "D",
+              "text": "revisions"
+            }
+          ],
+          "correctAnswer": "A",
+          "passageId": "u10-ets1-p6-p3"
+        },
+        {
+          "id": "u10-ets1-p6-p3-q140-2",
+          "number": 140,
+          "prompt": "Chọn đáp án phù hợp nhất điền vào chỗ trống (140)",
+          "options": [
+            {
+              "label": "A",
+              "text": "resolve"
+            },
+            {
+              "label": "B",
+              "text": "predict"
+            },
+            {
+              "label": "C",
+              "text": "consider"
+            },
+            {
+              "label": "D",
+              "text": "advertise"
+            }
+          ],
+          "correctAnswer": "C",
+          "passageId": "u10-ets1-p6-p3"
+        },
+        {
+          "id": "u10-ets1-p6-p3-q141-3",
+          "number": 141,
+          "prompt": "Chọn đáp án phù hợp nhất điền vào chỗ trống (141)",
+          "options": [
+            {
+              "label": "A",
+              "text": "I look forward to networking with other professionals in the field."
+            },
+            {
+              "label": "B",
+              "text": "My membership will expire at the end of the year."
+            },
+            {
+              "label": "C",
+              "text": "I will be giving a presentation at the conference."
+            },
+            {
+              "label": "D",
+              "text": "I would like to apply for the position soon."
+            }
+          ],
+          "correctAnswer": "A",
+          "passageId": "u10-ets1-p6-p3"
+        },
+        {
+          "id": "u10-ets1-p6-p3-q142-4",
+          "number": 142,
+          "prompt": "Chọn đáp án phù hợp nhất điền vào chỗ trống (142)",
+          "options": [
+            {
+              "label": "A",
+              "text": "generosity"
+            },
+            {
+              "label": "B",
+              "text": "generous"
+            },
+            {
+              "label": "C",
+              "text": "generously"
+            },
+            {
+              "label": "D",
+              "text": "generousness"
+            }
+          ],
+          "correctAnswer": "B",
+          "passageId": "u10-ets1-p6-p3"
+        },
+        {
+          "id": "u10-ets1-p6-p4-q143-1",
+          "number": 143,
+          "prompt": "Chọn đáp án phù hợp nhất điền vào chỗ trống (143)",
+          "options": [
+            {
+              "label": "A",
+              "text": "The association grants scholarships for those studying zoology."
+            },
+            {
+              "label": "B",
+              "text": "Supporters like you help preserve the park for public use."
+            },
+            {
+              "label": "C",
+              "text": "We hope you enjoyed your visit to the park today."
+            },
+            {
+              "label": "D",
+              "text": "Interested parties can volunteer to clean wildlife habitats."
+            }
+          ],
+          "correctAnswer": "B",
+          "passageId": "u10-ets1-p6-p4"
+        },
+        {
+          "id": "u10-ets1-p6-p4-q144-2",
+          "number": 144,
+          "prompt": "Chọn đáp án phù hợp nhất điền vào chỗ trống (144)",
+          "options": [
+            {
+              "label": "A",
+              "text": "generations"
+            },
+            {
+              "label": "B",
+              "text": "lifestyles"
+            },
+            {
+              "label": "C",
+              "text": "committees"
+            },
+            {
+              "label": "D",
+              "text": "planners"
+            }
+          ],
+          "correctAnswer": "A",
+          "passageId": "u10-ets1-p6-p4"
+        },
+        {
+          "id": "u10-ets1-p6-p4-q145-3",
+          "number": 145,
+          "prompt": "Chọn đáp án phù hợp nhất điền vào chỗ trống (145)",
+          "options": [
+            {
+              "label": "A",
+              "text": "designer"
+            },
+            {
+              "label": "B",
+              "text": "designs"
+            },
+            {
+              "label": "C",
+              "text": "designing"
+            },
+            {
+              "label": "D",
+              "text": "designed"
+            }
+          ],
+          "correctAnswer": "D",
+          "passageId": "u10-ets1-p6-p4"
+        },
+        {
+          "id": "u10-ets1-p6-p4-q146-4",
+          "number": 146,
+          "prompt": "Chọn đáp án phù hợp nhất điền vào chỗ trống (146)",
+          "options": [
+            {
+              "label": "A",
+              "text": "researching"
+            },
+            {
+              "label": "B",
+              "text": "organizing"
+            },
+            {
+              "label": "C",
+              "text": "leading"
+            },
+            {
+              "label": "D",
+              "text": "funding"
+            }
+          ],
+          "correctAnswer": "D",
+          "passageId": "u10-ets1-p6-p4"
+        }
+      ]
+    },
+    {
+      "id": "u10-ets2-p6",
+      "title": "ETS 2020 – Đề 2: Part 6 (Q131–146)",
+      "subtitle": "4 đoạn văn · 16 câu hỏi điền từ",
+      "kind": "part6",
+      "instructions": "Đọc kỹ ngữ cảnh đoạn văn bên trái và chọn đáp án phù hợp cho các câu hỏi bên phải.",
+      "passages": [
+        {
+          "id": "u10-ets2-p6-p1",
+          "title": "Đoạn văn 1 (Questions 131–134)",
+          "questionRange": "Q131–134",
+          "content": "TOKYO (2 June) - Toda Entertainment announced this morning that it will be revealing \nits latest video game later this week. A preview of the game _____ (131) a presentation \nfrom the developers will be broadcast on the company’s Web site on Friday at 4:00 P.M. \nJapan Standard Time. Until now, no details have been revealed about the game. Many \nconsumers are already _____ (132) that it will be a sequel to the company's popular \nTodashi Adventure series. The first game in that series, released two years ago, was a \n_____ (133) success for the company, selling over 400,000 copies in Japan. _____ (134).",
+          "images": []
+        },
+        {
+          "id": "u10-ets2-p6-p2",
+          "title": "Đoạn văn 2 (Questions 135–138)",
+          "questionRange": "Q135–138",
+          "content": "July 11 \nDear Mr. Wong: \nIt was good to speak with you today about the opening in the accounts receivable \ndepartment at Riedeberg Realty. _____ (135). My prior experience has prepared me \nparticularly well for this _____ (136). Strong writing skills, assertiveness, and accuracy \n_____ (137) in my last two jobs. I am also able to work effectively with coworkers, \nespecially in a fast-paced environment. \nI appreciate the time you took to _____ (138) me. I look forward to hearing from you \nwhen you make your final hiring decision. \nSincerely, \nJon Troughman",
+          "images": []
+        },
+        {
+          "id": "u10-ets2-p6-p3",
+          "title": "Đoạn văn 3 (Questions 139–142)",
+          "questionRange": "Q139–142",
+          "content": "Protection & Conservation \nThe Garner Museum of Art (GMA) ensures the preservation of its collection by carefully \n_____ (139) the lighting of its galleries. Certain artifacts-many of which are thousands of \nyears old-are particularly sensitive to light. _____ (140), the museum does not showcase \nany of its pieces in areas with windows. \nNor does it keep artwork in areas with certain kinds of _____ (141), potentially harmful \nbulbs. _____ (142). By taking such measures, the GMA hopes that its collection will be \nenjoyed for generations to come.",
+          "images": []
+        },
+        {
+          "id": "u10-ets2-p6-p4",
+          "title": "Đoạn văn 4 (Questions 143–146)",
+          "questionRange": "Q143–146",
+          "content": "To: All Managers \nFrom: Bert Pizarro \nDate: October 10 \nSubject: Staff banquet \nDear Managers, \nDecember is quickly approaching, and the Human Resources team is working out the details \nfor this year's staff banquet. As you know, this _____ (143) event is an opportunity for us to \nthank our entire staff for their service and to reflect on the past twelve months. In addition, it \nwill provide everyone with the opportunity _____ (144) time with their colleagues in a relaxed \nsocial setting. \nWe know that the distance to last year’s banquet in Riverdale made it difficult for several \nemployees to attend the event. To make it easier for everyone to participate in this celebration, \nwe are looking for a _____ (145) that is closer to our office building. _____ (146). \nWe plan to send out further details soon. \nKind regards, \nBert Pizarro \nHuman Resources Manager",
+          "images": []
+        }
+      ],
+      "questions": [
+        {
+          "id": "u10-ets2-p6-p1-q131-1",
+          "number": 131,
+          "prompt": "Chọn đáp án phù hợp nhất điền vào chỗ trống (131)",
+          "options": [
+            {
+              "label": "A",
+              "text": "but"
+            },
+            {
+              "label": "B",
+              "text": "even though"
+            },
+            {
+              "label": "C",
+              "text": "how"
+            },
+            {
+              "label": "D",
+              "text": "as well as"
+            }
+          ],
+          "correctAnswer": "C",
+          "passageId": "u10-ets2-p6-p1"
+        },
+        {
+          "id": "u10-ets2-p6-p1-q133-2",
+          "number": 133,
+          "prompt": "Chọn đáp án phù hợp nhất điền vào chỗ trống (133)",
+          "options": [
+            {
+              "label": "A",
+              "text": "remarkable"
+            },
+            {
+              "label": "B",
+              "text": "remarkably"
+            },
+            {
+              "label": "C",
+              "text": "remarking"
+            },
+            {
+              "label": "D",
+              "text": "remark"
+            }
+          ],
+          "correctAnswer": "C",
+          "passageId": "u10-ets2-p6-p1"
+        },
+        {
+          "id": "u10-ets2-p6-p1-q132-3",
+          "number": 132,
+          "prompt": "Chọn đáp án phù hợp nhất điền vào chỗ trống (132)",
+          "options": [
+            {
+              "label": "A",
+              "text": "confirming"
+            },
+            {
+              "label": "B",
+              "text": "speculating"
+            },
+            {
+              "label": "C",
+              "text": "requesting"
+            },
+            {
+              "label": "D",
+              "text": "analyzing"
+            }
+          ],
+          "correctAnswer": "D",
+          "passageId": "u10-ets2-p6-p1"
+        },
+        {
+          "id": "u10-ets2-p6-p1-q134-4",
+          "number": 134,
+          "prompt": "Chọn đáp án phù hợp nhất điền vào chỗ trống (134)",
+          "options": [
+            {
+              "label": "A",
+              "text": "The company was not able to meet this goal."
+            },
+            {
+              "label": "B",
+              "text": "Toda Entertainment will announce its new CEO next week."
+            },
+            {
+              "label": "C",
+              "text": "Its worldwide sales were double that number."
+            },
+            {
+              "label": "D",
+              "text": "Consumers can now purchase it for the first time."
+            }
+          ],
+          "correctAnswer": "D",
+          "passageId": "u10-ets2-p6-p1"
+        },
+        {
+          "id": "u10-ets2-p6-p2-q135-1",
+          "number": 135,
+          "prompt": "Chọn đáp án phù hợp nhất điền vào chỗ trống (135)",
+          "options": [
+            {
+              "label": "A",
+              "text": "The job seems like an ideal match for my skills and interests."
+            },
+            {
+              "label": "B",
+              "text": "The company had an outstanding reputation nationally."
+            },
+            {
+              "label": "C",
+              "text": "Note that I have applied for a number of other jobs as well."
+            },
+            {
+              "label": "D",
+              "text": "Please contact me to discuss additional scheduling options."
+            }
+          ],
+          "correctAnswer": "C",
+          "passageId": "u10-ets2-p6-p2"
+        },
+        {
+          "id": "u10-ets2-p6-p2-q137-2",
+          "number": 137,
+          "prompt": "Chọn đáp án phù hợp nhất điền vào chỗ trống (137)",
+          "options": [
+            {
+              "label": "A",
+              "text": "all requiring"
+            },
+            {
+              "label": "B",
+              "text": "had all required"
+            },
+            {
+              "label": "C",
+              "text": "all requirements"
+            },
+            {
+              "label": "D",
+              "text": "were all required"
+            }
+          ],
+          "correctAnswer": "C",
+          "passageId": "u10-ets2-p6-p2"
+        },
+        {
+          "id": "u10-ets2-p6-p2-q136-3",
+          "number": 136,
+          "prompt": "Chọn đáp án phù hợp nhất điền vào chỗ trống (136)",
+          "options": [
+            {
+              "label": "A",
+              "text": "event"
+            },
+            {
+              "label": "B",
+              "text": "incident"
+            },
+            {
+              "label": "C",
+              "text": "position"
+            },
+            {
+              "label": "D",
+              "text": "exception"
+            }
+          ],
+          "correctAnswer": "D",
+          "passageId": "u10-ets2-p6-p2"
+        },
+        {
+          "id": "u10-ets2-p6-p2-q138-4",
+          "number": 138,
+          "prompt": "Chọn đáp án phù hợp nhất điền vào chỗ trống (138)",
+          "options": [
+            {
+              "label": "A",
+              "text": "train"
+            },
+            {
+              "label": "B",
+              "text": "recommend"
+            },
+            {
+              "label": "C",
+              "text": "entertain"
+            },
+            {
+              "label": "D",
+              "text": "interview"
+            }
+          ],
+          "correctAnswer": "B",
+          "passageId": "u10-ets2-p6-p2"
+        },
+        {
+          "id": "u10-ets2-p6-p3-q139-1",
+          "number": 139,
+          "prompt": "Chọn đáp án phù hợp nhất điền vào chỗ trống (139)",
+          "options": [
+            {
+              "label": "A",
+              "text": "monitoring"
+            },
+            {
+              "label": "B",
+              "text": "acquiring"
+            },
+            {
+              "label": "C",
+              "text": "performing"
+            },
+            {
+              "label": "D",
+              "text": "guarding"
+            }
+          ],
+          "correctAnswer": "B",
+          "passageId": "u10-ets2-p6-p3"
+        },
+        {
+          "id": "u10-ets2-p6-p3-q141-2",
+          "number": 141,
+          "prompt": "Chọn đáp án phù hợp nhất điền vào chỗ trống (141)",
+          "options": [
+            {
+              "label": "A",
+              "text": "bright"
+            },
+            {
+              "label": "B",
+              "text": "brightly"
+            },
+            {
+              "label": "C",
+              "text": "brighten"
+            },
+            {
+              "label": "D",
+              "text": "brightness"
+            }
+          ],
+          "correctAnswer": "D",
+          "passageId": "u10-ets2-p6-p3"
+        },
+        {
+          "id": "u10-ets2-p6-p3-q140-3",
+          "number": 140,
+          "prompt": "Chọn đáp án phù hợp nhất điền vào chỗ trống (140)",
+          "options": [
+            {
+              "label": "A",
+              "text": "After all"
+            },
+            {
+              "label": "B",
+              "text": "For instance"
+            },
+            {
+              "label": "C",
+              "text": "On the contrary"
+            },
+            {
+              "label": "D",
+              "text": "For this reason"
+            }
+          ],
+          "correctAnswer": "D",
+          "passageId": "u10-ets2-p6-p3"
+        },
+        {
+          "id": "u10-ets2-p6-p3-q142-4",
+          "number": 142,
+          "prompt": "Chọn đáp án phù hợp nhất điền vào chỗ trống (142)",
+          "options": [
+            {
+              "label": "A",
+              "text": "Therefore, the museum will place some of its older pieces on loan."
+            },
+            {
+              "label": "B",
+              "text": "Also, flash photography is not permitted."
+            },
+            {
+              "label": "C",
+              "text": "Only a few staff members possess these specialized skills."
+            },
+            {
+              "label": "D",
+              "text": "Unfortunately, it can be difficult to determine an object’s age."
+            }
+          ],
+          "correctAnswer": "A",
+          "passageId": "u10-ets2-p6-p3"
+        },
+        {
+          "id": "u10-ets2-p6-p4-q143-1",
+          "number": 143,
+          "prompt": "Chọn đáp án phù hợp nhất điền vào chỗ trống (143)",
+          "options": [
+            {
+              "label": "A",
+              "text": "initial"
+            },
+            {
+              "label": "B",
+              "text": "annual"
+            },
+            {
+              "label": "C",
+              "text": "favoring"
+            },
+            {
+              "label": "D",
+              "text": "hiring"
+            }
+          ],
+          "correctAnswer": "A",
+          "passageId": "u10-ets2-p6-p4"
+        },
+        {
+          "id": "u10-ets2-p6-p4-q145-2",
+          "number": 145,
+          "prompt": "Chọn đáp án phù hợp nhất điền vào chỗ trống (145)",
+          "options": [
+            {
+              "label": "A",
+              "text": "result"
+            },
+            {
+              "label": "B",
+              "text": "transport"
+            },
+            {
+              "label": "C",
+              "text": "capacity"
+            },
+            {
+              "label": "D",
+              "text": "venue"
+            }
+          ],
+          "correctAnswer": "C",
+          "passageId": "u10-ets2-p6-p4"
+        },
+        {
+          "id": "u10-ets2-p6-p4-q144-3",
+          "number": 144,
+          "prompt": "Chọn đáp án phù hợp nhất điền vào chỗ trống (144)",
+          "options": [
+            {
+              "label": "A",
+              "text": "to spend"
+            },
+            {
+              "label": "B",
+              "text": "having spent"
+            },
+            {
+              "label": "C",
+              "text": "spending"
+            },
+            {
+              "label": "D",
+              "text": "will spend"
+            }
+          ],
+          "correctAnswer": "B",
+          "passageId": "u10-ets2-p6-p4"
+        },
+        {
+          "id": "u10-ets2-p6-p4-q146-4",
+          "number": 146,
+          "prompt": "Chọn đáp án phù hợp nhất điền vào chỗ trống (146)",
+          "options": [
+            {
+              "label": "A",
+              "text": "Driving directions are attached."
+            },
+            {
+              "label": "B",
+              "text": "We apologize for the confusion."
+            },
+            {
+              "label": "C",
+              "text": "Please reply with any suggestions."
+            },
+            {
+              "label": "D",
+              "text": "Remember to confirm your attendance."
+            }
+          ],
+          "correctAnswer": "D",
+          "passageId": "u10-ets2-p6-p4"
+        }
+      ]
+    }
+  ],
+  "theoryCount": 1,
+  "exerciseSetCount": 2,
+  "totalQuestions": 32
+}

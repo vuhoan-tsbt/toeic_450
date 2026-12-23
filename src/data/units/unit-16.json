@@ -1,0 +1,969 @@
+{
+  "id": "unit-16",
+  "lessonNumber": 16,
+  "title": "LESSON 16 – KIỂM TRA GIỮA KHÓA (MIDTERM TEST)",
+  "shortTitle": "Kiểm tra giữa khóa (Tổng hợp Unit 1–15)",
+  "skill": "review",
+  "part": "Midterm",
+  "pageRange": "201",
+  "description": "Bài kiểm tra giữa khóa tổng hợp trọng tâm Listening (Part 1–2–3) và Reading (Từ loại, Động từ, Đại từ, Liên từ, Part 5) tự động chấm điểm.",
+  "tracks": [
+    8,
+    38,
+    65,
+    66
+  ],
+  "theory": [
+    {
+      "id": "u16-th-1",
+      "title": "Hướng dẫn làm bài Kiểm tra Giữa khóa",
+      "badge": "Đánh giá năng lực",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Trong sách gốc, trang 201 là mốc Kiểm tra Giữa khóa sau khi hoàn thành nửa chặng đường (Lesson 1–15). Ứng dụng đã tổng hợp sẵn 2 đề kiểm tra tiêu chuẩn (Listening 15 câu + Reading 20 câu) giúp bạn tự đánh giá mức độ nắm vững kiến thức trước khi bước vào giai đoạn luyện đề chuyên sâu (Unit 17–24)."
+        },
+        {
+          "type": "list",
+          "heading": "Thang đánh giá gợi ý",
+          "items": [
+            "≥ 80%: Rất vững nền tảng — sẵn sàng tăng tốc mục tiêu 550–650+.",
+            "60% – 79%: Đạt mục tiêu TOEIC 450 — ôn lại các câu sai ở phần ngữ pháp/Part 2.",
+            "< 60%: Nên xem lại phần Lý thuyết ở Unit 2, Unit 6, Unit 8 và luyện lại Audio Part 2."
+          ]
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "u16-mid-listening",
+      "title": "Đề Giữa khóa — Phần 1: Listening (Part 1, 2, 3)",
+      "subtitle": "15 câu tổng hợp có đáp án chuẩn",
+      "kind": "part3",
+      "tracks": [
+        8,
+        38,
+        65,
+        66
+      ],
+      "instructions": "Mở Track tương ứng với từng phần và hoàn thành 15 câu nghe tổng hợp.",
+      "questions": [
+        {
+          "id": "u16-mid-p1-1",
+          "number": 1,
+          "prompt": "Actual Test 1 — Câu 1",
+          "image": "/images/p032_img1.jpg",
+          "options": [
+            {
+              "label": "A",
+              "text": "He is parking a truck"
+            },
+            {
+              "label": "B",
+              "text": "He is lifting some furniture"
+            },
+            {
+              "label": "C",
+              "text": "He is starting an engine"
+            },
+            {
+              "label": "D",
+              "text": "He is driving a car"
+            }
+          ],
+          "correctAnswer": "B",
+          "hideOptionsDuringTest": true,
+          "transcript": "(A) He is parking a truck\n(B) He is lifting some furniture\n(C) He is starting an engine\n(D) He is driving a car",
+          "track": 8,
+          "groupLabel": "Phần 1: Listening Part 1 (Track 8)"
+        },
+        {
+          "id": "u16-mid-p1-2",
+          "number": 2,
+          "prompt": "Actual Test 1 — Câu 2",
+          "image": "/images/p032_img1.jpg",
+          "options": [
+            {
+              "label": "A",
+              "text": "Some curtains have been closed"
+            },
+            {
+              "label": "B",
+              "text": "Some jackets have been laid on a chair"
+            },
+            {
+              "label": "C",
+              "text": "Some people are gathered around a desk"
+            },
+            {
+              "label": "D",
+              "text": "Someone is turning on a lamp"
+            }
+          ],
+          "correctAnswer": "C",
+          "hideOptionsDuringTest": true,
+          "transcript": "(A) Some curtains have been closed\n(B) Some jackets have been laid on a chair\n(C) Some people are gathered around a desk\n(D) Someone is turning on a lamp",
+          "track": 8,
+          "groupLabel": "Phần 1: Listening Part 1 (Track 8)"
+        },
+        {
+          "id": "u16-mid-p1-3",
+          "number": 3,
+          "prompt": "Actual Test 1 — Câu 3",
+          "image": "/images/p033_img1.jpg",
+          "options": [
+            {
+              "label": "A",
+              "text": "One of the women is reaching into her bag"
+            },
+            {
+              "label": "B",
+              "text": "The women are waiting in a line"
+            },
+            {
+              "label": "C",
+              "text": "The man is leading a tour group"
+            },
+            {
+              "label": "D",
+              "text": "The man is opening a cash register"
+            }
+          ],
+          "correctAnswer": "B",
+          "hideOptionsDuringTest": true,
+          "transcript": "(A) One of the women is reaching into her bag\n(B) The women are waiting in a line\n(C) The man is leading a tour group\n(D) The man is opening a cash register",
+          "track": 8,
+          "groupLabel": "Phần 1: Listening Part 1 (Track 8)"
+        },
+        {
+          "id": "u16-mid-p2-1",
+          "number": 4,
+          "prompt": "How many clients will be visiting?",
+          "groupLabel": "Phần 2: Listening Part 2 (Track 38 — Câu 1–6)",
+          "track": 38,
+          "options": [
+            {
+              "label": "A",
+              "text": "Yes, they are"
+            },
+            {
+              "label": "B",
+              "text": "At 2 o’clock"
+            },
+            {
+              "label": "C",
+              "text": "About a dozen"
+            }
+          ],
+          "correctAnswer": "C",
+          "hideOptionsDuringTest": true,
+          "transcript": "Q: How many clients will be visiting?\n(A) Yes, they are\n(B) At 2 o’clock\n(C) About a dozen"
+        },
+        {
+          "id": "u16-mid-p2-2",
+          "number": 5,
+          "prompt": "Why did Louis just decide to retire this year?",
+          "groupLabel": "Phần 2: Listening Part 2 (Track 38 — Câu 1–6)",
+          "track": 38,
+          "options": [
+            {
+              "label": "A",
+              "text": "Because she needs new tires"
+            },
+            {
+              "label": "B",
+              "text": "These are very good reasons"
+            },
+            {
+              "label": "C",
+              "text": "I have no idea"
+            }
+          ],
+          "correctAnswer": "C",
+          "hideOptionsDuringTest": true,
+          "transcript": "Q: Why did Louis just decide to retire this year?\n(A) Because she needs new tires\n(B) These are very good reasons\n(C) I have no idea"
+        },
+        {
+          "id": "u16-mid-p2-3",
+          "number": 6,
+          "prompt": "How often do you visit your family?",
+          "groupLabel": "Phần 2: Listening Part 2 (Track 38 — Câu 1–6)",
+          "track": 38,
+          "options": [
+            {
+              "label": "A",
+              "text": "My brother does"
+            },
+            {
+              "label": "B",
+              "text": "Not too far from here"
+            },
+            {
+              "label": "C",
+              "text": "Twice a year"
+            }
+          ],
+          "correctAnswer": "C",
+          "hideOptionsDuringTest": true,
+          "transcript": "Q: How often do you visit your family?\n(A) My brother does\n(B) Not too far from here\n(C) Twice a year"
+        },
+        {
+          "id": "u16-mid-p2-4",
+          "number": 7,
+          "prompt": "Why were you late for the meeting?",
+          "groupLabel": "Phần 2: Listening Part 2 (Track 38 — Câu 1–6)",
+          "track": 38,
+          "options": [
+            {
+              "label": "A",
+              "text": "My car broke down"
+            },
+            {
+              "label": "B",
+              "text": "It was nice to meet you too"
+            },
+            {
+              "label": "C",
+              "text": "Yes, she asked him yesterday"
+            }
+          ],
+          "correctAnswer": "A",
+          "hideOptionsDuringTest": true,
+          "transcript": "Q: Why were you late for the meeting?\n(A) My car broke down\n(B) It was nice to meet you too\n(C) Yes, she asked him yesterday"
+        },
+        {
+          "id": "u16-mid-p2-5",
+          "number": 8,
+          "prompt": "How long can you park here?",
+          "groupLabel": "Phần 2: Listening Part 2 (Track 38 — Câu 1–6)",
+          "track": 38,
+          "options": [
+            {
+              "label": "A",
+              "text": "I walk there everyday."
+            },
+            {
+              "label": "B",
+              "text": "Only for an hour"
+            },
+            {
+              "label": "C",
+              "text": "In the park"
+            }
+          ],
+          "correctAnswer": "B",
+          "hideOptionsDuringTest": true,
+          "transcript": "Q: How long can you park here?\n(A) I walk there everyday.\n(B) Only for an hour\n(C) In the park"
+        },
+        {
+          "id": "u16-mid-p2-6",
+          "number": 9,
+          "prompt": "Why was the festival date changed?",
+          "groupLabel": "Phần 2: Listening Part 2 (Track 38 — Câu 1–6)",
+          "track": 38,
+          "options": [
+            {
+              "label": "A",
+              "text": "There are predicting rain"
+            },
+            {
+              "label": "B",
+              "text": "You can keep the change"
+            },
+            {
+              "label": "C",
+              "text": "Oke, I will revise the calendar"
+            }
+          ],
+          "correctAnswer": "A",
+          "hideOptionsDuringTest": true,
+          "transcript": "Q: Why was the festival date changed?\n(A) There are predicting rain\n(B) You can keep the change\n(C) Oke, I will revise the calendar"
+        },
+        {
+          "id": "u16-mid-p3-1",
+          "number": 10,
+          "prompt": "What are the speakers discussing?",
+          "options": [
+            {
+              "label": "A",
+              "text": "A recent vacation"
+            },
+            {
+              "label": "B",
+              "text": "An art class"
+            },
+            {
+              "label": "C",
+              "text": "Plans for the weekend"
+            },
+            {
+              "label": "D",
+              "text": "Their work schedules"
+            }
+          ],
+          "correctAnswer": "C",
+          "track": 65,
+          "groupLabel": "Phần 3: Listening Part 3 (Track 65)"
+        },
+        {
+          "id": "u16-mid-p3-2",
+          "number": 11,
+          "prompt": "Who is visiting Kyoko?",
+          "options": [
+            {
+              "label": "A",
+              "text": "Her sister"
+            },
+            {
+              "label": "B",
+              "text": "Her daughter"
+            },
+            {
+              "label": "C",
+              "text": "Her mother"
+            },
+            {
+              "label": "D",
+              "text": "Her aunt"
+            }
+          ],
+          "correctAnswer": "A",
+          "track": 65,
+          "groupLabel": "Phần 3: Listening Part 3 (Track 65)"
+        },
+        {
+          "id": "u16-mid-p3-3",
+          "number": 12,
+          "prompt": "What did Ann do last week?",
+          "options": [
+            {
+              "label": "A",
+              "text": "She visited a museum"
+            },
+            {
+              "label": "B",
+              "text": "She worked overtime"
+            },
+            {
+              "label": "C",
+              "text": "She saw a play"
+            },
+            {
+              "label": "D",
+              "text": "She went biking"
+            }
+          ],
+          "correctAnswer": "A",
+          "track": 65,
+          "groupLabel": "Phần 3: Listening Part 3 (Track 65)"
+        },
+        {
+          "id": "u16-mid-p3-4",
+          "number": 13,
+          "prompt": "What does the woman ask for?",
+          "options": [
+            {
+              "label": "A",
+              "text": "A ride home"
+            },
+            {
+              "label": "B",
+              "text": "A bus schedule"
+            },
+            {
+              "label": "C",
+              "text": "An umbrella"
+            },
+            {
+              "label": "D",
+              "text": "Advice about a car"
+            }
+          ],
+          "correctAnswer": "A",
+          "track": 66,
+          "groupLabel": "Phần 3: Listening Part 3 (Track 66)"
+        },
+        {
+          "id": "u16-mid-p3-5",
+          "number": 14,
+          "prompt": "Where does the man need to go at three o’clock?",
+          "options": [
+            {
+              "label": "A",
+              "text": "To the bus stop"
+            },
+            {
+              "label": "B",
+              "text": "To the train station"
+            },
+            {
+              "label": "C",
+              "text": "To the auto shop"
+            },
+            {
+              "label": "D",
+              "text": "To the dentist’s office"
+            }
+          ],
+          "correctAnswer": "D",
+          "track": 66,
+          "groupLabel": "Phần 3: Listening Part 3 (Track 66)"
+        },
+        {
+          "id": "u16-mid-p3-6",
+          "number": 15,
+          "prompt": "What does the man say about the weather?",
+          "options": [
+            {
+              "label": "A",
+              "text": "It is cold"
+            },
+            {
+              "label": "B",
+              "text": "It is raining"
+            },
+            {
+              "label": "C",
+              "text": "It is windy"
+            },
+            {
+              "label": "D",
+              "text": "It is sunny"
+            }
+          ],
+          "correctAnswer": "D",
+          "track": 66,
+          "groupLabel": "Phần 3: Listening Part 3 (Track 66)"
+        }
+      ]
+    },
+    {
+      "id": "u16-mid-reading",
+      "title": "Đề Giữa khóa — Phần 2: Reading (Ngữ pháp & Part 5)",
+      "subtitle": "20 câu tổng hợp có đáp án & giải thích",
+      "kind": "part5",
+      "instructions": "Hoàn thành 20 câu ngữ pháp tổng hợp trong vòng 10 phút rồi bấm Nộp bài.",
+      "questions": [
+        {
+          "id": "u16-mid-r-1",
+          "number": 1,
+          "prompt": "The _________ of a discount department store was delayed by the protests of several members of the community.",
+          "options": [
+            {
+              "label": "A",
+              "text": "construct"
+            },
+            {
+              "label": "B",
+              "text": "constructive"
+            },
+            {
+              "label": "C",
+              "text": "construction"
+            },
+            {
+              "label": "D",
+              "text": "constructed"
+            }
+          ],
+          "correctAnswer": "C",
+          "explanation": "KEY: C. \n\nVì trước chỗ trống là một mạo từ, sau đó lại chỉ có một giớitừ nên buộc phải điền một danh từ vào chỗ trống. \n\nDịch: Việc thi côngmột cửa hàng bộ phận giảm giá đã bị trì hoãn bởi hoạt động biểu tìnhcủa một vài thành viên trong cộng đồng",
+          "groupLabel": "Từ loại (Unit 2)"
+        },
+        {
+          "id": "u16-mid-r-2",
+          "number": 2,
+          "prompt": "Sales __________ are encouraged to familiarize themselves with the location of various merchandise in the department store.",
+          "options": [
+            {
+              "label": "A",
+              "text": "representational"
+            },
+            {
+              "label": "B",
+              "text": "represent"
+            },
+            {
+              "label": "C",
+              "text": "representative"
+            },
+            {
+              "label": "D",
+              "text": "representatives"
+            }
+          ],
+          "correctAnswer": "D",
+          "explanation": "KEY D.\nPhân tích: N --------- V, như vậy chúng ta thấy vị trí trước 1 động từ sẽ có liên quan đến chủ ngữ trong câu, mà to be là \"are\" chia số nhiều nên chủ ngữ của câu phải số nhiều nên vị trí cần 1N số nhiều.\n(A) representational (ADJ)\n(B) represent (v)\n(C) represents (v)\n(D) representatives (n) người đại diện.\nLưu ý: Có từ representative mặc dù nó có hậu tố tive thuộc ADJ nhưng nó 1 danh từ đặc biệt cần lưu ý.\nTạm dịch: Những người đại diện bán hàng được khuyên là nên tự họ làm quen vơi những khu vực hàng hóa đa dạng ở cửa hàng bách hóa.\nCụm: Sales representatives (phr) những người đại diện bán hàng.",
+          "groupLabel": "Từ loại (Unit 2)"
+        },
+        {
+          "id": "u16-mid-r-3",
+          "number": 3,
+          "prompt": "If you need to hire ….. help for your growing business, our experts can assist with the hiring process from start to finish",
+          "options": [
+            {
+              "label": "A",
+              "text": "additions"
+            },
+            {
+              "label": "B",
+              "text": "additionally"
+            },
+            {
+              "label": "C",
+              "text": "additional"
+            },
+            {
+              "label": "D",
+              "text": "additions"
+            }
+          ],
+          "correctAnswer": "C",
+          "explanation": "Key C.\n\nTa có cấu trúc N1/cụm N1+ for /of+ N2/cụm N. Nên trước danh từ ta cần 1 ADJ. \n\nDịch: Nếu như bạn cần thêm bất kì sự giúp đỡ nào cho việc phát triển doanh nghiệp, chuyên gia của chúng tôi có thể hỗ trợ về quy trình tuyển dụng từ a đến z",
+          "groupLabel": "Từ loại (Unit 2)"
+        },
+        {
+          "id": "u16-mid-r-4",
+          "number": 4,
+          "prompt": "Amateur theatrical performances by locals and some appearances by renowned poets were …. reviewed by journalists in the Eberfein County Daily.",
+          "options": [
+            {
+              "label": "A",
+              "text": "positive"
+            },
+            {
+              "label": "B",
+              "text": "positively"
+            },
+            {
+              "label": "C",
+              "text": "positivity"
+            },
+            {
+              "label": "D",
+              "text": "positiveness"
+            }
+          ],
+          "correctAnswer": "B",
+          "explanation": "KEY B.\n\nPhân tích: To be + --------- + Ved, vị trí cần 1 ADV để bổ nghĩa cho động từ \"reviewed\" nên chọn B.\nTạm dịch: Buổi biễu diễn nghiệp dư của dân địa phương và một sự xuất hiện của nhà thơ nổi tiếng đã được đánh giá tích cực bới các nhà báo ở Eberfein Country Daily.",
+          "groupLabel": "Từ loại (Unit 2)"
+        },
+        {
+          "id": "u16-mid-r-5",
+          "number": 5,
+          "prompt": "The __________ of our factory equipment is vital for the high quality of our manufactured goods.",
+          "options": [
+            {
+              "label": "A",
+              "text": "relied"
+            },
+            {
+              "label": "B",
+              "text": "reliable"
+            },
+            {
+              "label": "C",
+              "text": "reliably"
+            },
+            {
+              "label": "D",
+              "text": "reliability"
+            }
+          ],
+          "correctAnswer": "D",
+          "explanation": "",
+          "groupLabel": "Từ loại (Unit 2)"
+        },
+        {
+          "id": "u16-mid-r-6",
+          "number": 6,
+          "prompt": "Applicants for the managerial position........................... to possess high levels of motivation along with basic computer skills.",
+          "options": [
+            {
+              "label": "A",
+              "text": "are required"
+            },
+            {
+              "label": "B",
+              "text": "require"
+            },
+            {
+              "label": "C",
+              "text": "requires"
+            },
+            {
+              "label": "D",
+              "text": "has required"
+            }
+          ],
+          "correctAnswer": "A",
+          "explanation": "* MẸO LÀM NHANH:\n- Nếu phía sau chỗ trống có danh từ/cụm N/tân ngữ (KHÁC GIỚI TỪ) ==> Chủ động (12 THÌ)\n- Sau chỗ trống là “by” hoặc “to Vo” (NÓI CHUNG LÀ GIỚI TỪ) là dấu hiệu của Bị động (luôn có V3/Ved)\n==> CHÚ Ý VÀ LOẠI BỎ các đáp án nhiễu có dạng: Ving, to Vo ==> Loại do ko nằm trong 12 thì.\n==> Nhìn đằng sau chỗ trống là “ To V”\n==> Chia bị động\n==> Đáp án A",
+          "groupLabel": "Động từ & Đại từ (Unit 6)"
+        },
+        {
+          "id": "u16-mid-r-7",
+          "number": 7,
+          "prompt": "The NYSO will make musical history next week on October 10, 2007. An official announcement ------ by Maria Simpson, the former music director, yesterday.",
+          "options": [
+            {
+              "label": "A",
+              "text": "made"
+            },
+            {
+              "label": "B",
+              "text": "will be made"
+            },
+            {
+              "label": "C",
+              "text": "was made"
+            },
+            {
+              "label": "D",
+              "text": "had made"
+            }
+          ],
+          "correctAnswer": "C",
+          "explanation": "* MẸO LÀM NHANH:\n- Nếu phía sau chỗ trống có danh từ/cụm N/tân ngữ (KHÁC GIỚI TỪ) ==> Chủ động (12 THÌ)\n- Sau chỗ trống là “by” hoặc “to Vo” (NÓI CHUNG LÀ GIỚI TỪ) là dấu hiệu của Bị động (luôn có V3/Ved)\n==> CHÚ Ý VÀ LOẠI BỎ các đáp án nhiễu có dạng: Ving, to Vo ==> Loại do ko nằm trong 12 thì.\n==> Nhìn đằng sau chỗ trống là “ GIỚI TỪ (by)”\n==> Chia bị động\n==> yesterday ==> QKĐ ==>Bị động của thi QKĐ\n==> Đáp án C",
+          "groupLabel": "Động từ & Đại từ (Unit 6)"
+        },
+        {
+          "id": "u16-mid-r-8",
+          "number": 8,
+          "prompt": "Employment application forms completed applicants must be ……….. to Mr. Keith by Friday at noon.",
+          "options": [
+            {
+              "label": "A",
+              "text": "submitting"
+            },
+            {
+              "label": "B",
+              "text": "submitted"
+            },
+            {
+              "label": "C",
+              "text": "submit"
+            },
+            {
+              "label": "D",
+              "text": "submission"
+            }
+          ],
+          "correctAnswer": "A",
+          "explanation": "* MẸO LÀM NHANH:\n- Nếu phía sau chỗ trống có danh từ/cụm N/tân ngữ (KHÁC GIỚI TỪ) ==> Chủ động (12 THÌ)\n- Sau chỗ trống là “by” hoặc “to Vo” (NÓI CHUNG LÀ GIỚI TỪ) là dấu hiệu của Bị động (luôn có V3/Ved)\n==> CHÚ Ý VÀ LOẠI BỎ các đáp án nhiễu có dạng: Ving, to Vo ==> Loại do ko nằm trong 12 thì.\n==> Nhìn đằng sau chỗ trống là “ GIỚI TỪ (to)”\n==> Chia bị động\n==> Đáp án B\n4. ………. please find the documents that contain confidential data on the visibility of operations.\n(A) Enclosed\n(B) Enclose\n(C) Enclosure\n(D) Enclosing\n* NOTE:\n- Một số động từ THƯỜNG không sử dụng bị động: receive, undergo, open, meet, specialize, result, inquire, consist, operate, dine,….\n- Enclosed = Attacted : Đứng đầu câu luôn chia BỊ ĐỘNG\n==> Đáp án A",
+          "groupLabel": "Động từ & Đại từ (Unit 6)"
+        },
+        {
+          "id": "u16-mid-r-9",
+          "number": 9,
+          "prompt": "Ms. Kim asks that the marketing team e-mail the final draft to ------- before 5 p.m.",
+          "options": [
+            {
+              "label": "A",
+              "text": "her"
+            },
+            {
+              "label": "B",
+              "text": "she"
+            },
+            {
+              "label": "C",
+              "text": "hers"
+            },
+            {
+              "label": "D",
+              "text": "herself"
+            }
+          ],
+          "correctAnswer": "A",
+          "explanation": "C1:\n==> NHÌN ĐẰNG SAU KHÔNG CÓ DANH TỪ\n==> Loại TTSH\n==> Her vừa là TÂN NGỮ vừa là TTSH\n==> Loại trường hợp TTSH\n==> NHÌN ĐẰNG SAU KHÔNG CÓ ĐỘNG TỪ\n==> Loại CHỦ NGỮ\n==> Loại B\n==> ĐTSH = TTSH + N\n==> THAY THẾ CHO DANH TỪ NÀO ĐÓ ĐÃ NHẮC ĐẾN PHÍA TRƯỚC\n==> ĐTSH = TTSH + N = Her + the final draft\n==> Loại C vì k hợp nghĩa\n==> Đại từ phản thân (herself/himself/ myself.....) đứng làm tân ngữ khi cả chủ từ tác động lên hành động lẫn tân ngữ cùng 1 người\n==> ở đây người gửi mail là the marketing team chứ không phải \" her\" nên ko chọn D\n==> Cần 1 TÂN NGỮ\n==> Đáp án A\nC2:\n==> MẸO LÀM NHANH THƯỜNG ĐÚNG 80 90%: Trong đáp án mà băn khoăn giữa TÂN NGỮ và ĐTPT (sau khi đã loại được TTSH và CHỦ NGỮ rồi)\n==> Xem trong câu có bao nhiêu N chỉ người\n==> Nếu trong câu có 2 N chỉ người ==> Chọn TÂN NGỮ\n==> Nếu trong câu có 1 N chỉ người ==> Chọn ngay ĐTPT\n==> Trong câu này ta băn khoăn giữa 2 đáp án (A: Tân ngữ) và (D: Đại từ phản thân)\n==> Mà trong câu có 2 N chỉ người (the marketing team) và (Mr. Kim)\n==> Chọn ngay TÂN NGỮ\n==> Đáp án A",
+          "groupLabel": "Động từ & Đại từ (Unit 6)"
+        },
+        {
+          "id": "u16-mid-r-10",
+          "number": 10,
+          "prompt": "As demand for ----- -- wheat-based products falls, local producers earn less and the total income of the country declines.",
+          "options": [
+            {
+              "label": "A",
+              "text": "they"
+            },
+            {
+              "label": "B",
+              "text": "their"
+            },
+            {
+              "label": "C",
+              "text": "themselves"
+            },
+            {
+              "label": "D",
+              "text": "theirs"
+            }
+          ],
+          "correctAnswer": "B",
+          "explanation": "==> MẸO LÀM NHANH: TTSH + N ==> NHÌN ĐẰNG SAU CHỖ TRỐNG LÀ N/CỤM N (wheat-based products) ==> CHỌN TTSH\n==> Đáp án B",
+          "groupLabel": "Động từ & Đại từ (Unit 6)"
+        },
+        {
+          "id": "u16-mid-r-11",
+          "number": 11,
+          "prompt": "You are to submit ___ your medical records and registration form to the admisnistrative office.",
+          "options": [
+            {
+              "label": "A",
+              "text": "as well as"
+            },
+            {
+              "label": "B",
+              "text": "as soon as"
+            },
+            {
+              "label": "C",
+              "text": "either"
+            },
+            {
+              "label": "D",
+              "text": "both"
+            }
+          ],
+          "correctAnswer": "D",
+          "explanation": "",
+          "groupLabel": "Liên từ (Unit 8)"
+        },
+        {
+          "id": "u16-mid-r-12",
+          "number": 12,
+          "prompt": "Ms. Fenwick not only composed the report ___ produced the visual aids which were so useful during the meeting.",
+          "options": [
+            {
+              "label": "A",
+              "text": "But"
+            },
+            {
+              "label": "B",
+              "text": "However"
+            },
+            {
+              "label": "C",
+              "text": "Also"
+            },
+            {
+              "label": "D",
+              "text": "And"
+            }
+          ],
+          "correctAnswer": "A",
+          "explanation": "KEY A.\nPhân tích: chúng ta thấy câu phía trước đã đủ thành phần nên điền ADV để bổ nghĩa, ở đây chúng ta có công thức require Sb to do st yêu cầu ai đó làm gì, ở câu trên đang chia bị động SB to be required to do St, do câu bị động đủ nghĩa nên điền ADV.\nCâu này dịch sơ thì thấy: trạng từ bổ nghĩa cho động từ check trước đó . kiểm tra một cách cẩn thận.\nTạm dịch: khi giải quyết các ngân quỹ lớn, các nhân viên ngân hàng đã yêu cầu kiểm tra bản báo cáo tài chính một cách cẩn thận để đảm bảo rằng mọi thứ đều diễn ra đúng.",
+          "groupLabel": "Liên từ (Unit 8)"
+        },
+        {
+          "id": "u16-mid-r-13",
+          "number": 13,
+          "prompt": "______ Mr. Fowler or Ms. Bloch will have to travel to London for the symposium on textile manufacturing.",
+          "options": [
+            {
+              "label": "A",
+              "text": "Both"
+            },
+            {
+              "label": "B",
+              "text": "Each"
+            },
+            {
+              "label": "C",
+              "text": "Either"
+            },
+            {
+              "label": "D",
+              "text": "Neither"
+            }
+          ],
+          "correctAnswer": "C",
+          "explanation": "KEY C\n.\nPhân tích: Either A or B\n\nTạm dịch: Hoặc Mr. Fowler hoặc Mr. Bloch sẽ phải đi tới London cho hội nghị chuyên đề sản xuất dệt may.",
+          "groupLabel": "Liên từ (Unit 8)"
+        },
+        {
+          "id": "u16-mid-r-14",
+          "number": 14,
+          "prompt": "Furniture from our supply centers can only be ordered ___ directly over the phone or online.",
+          "options": [
+            {
+              "label": "A",
+              "text": "And"
+            },
+            {
+              "label": "B",
+              "text": "either"
+            },
+            {
+              "label": "C",
+              "text": "both"
+            },
+            {
+              "label": "D",
+              "text": "yet"
+            }
+          ],
+          "correctAnswer": "B",
+          "explanation": "KEY B.\n\n\nỞ đây \" online\" là adv , phía trước cũng là adv\nChọn either khi 2 vế cùng loại với nhau\n\nDịch: những đồ nội thất đó có thể đặt hàng trực tiếp mà cũng có thể đặt online ... lun",
+          "groupLabel": "Liên từ (Unit 8)"
+        },
+        {
+          "id": "u16-mid-r-15",
+          "number": 15,
+          "prompt": "Orders for specialty flower arrangement from Thyme Orchid can be placed ___ the phone or online.",
+          "options": [
+            {
+              "label": "A",
+              "text": "If"
+            },
+            {
+              "label": "B",
+              "text": "In"
+            },
+            {
+              "label": "C",
+              "text": "Either"
+            },
+            {
+              "label": "D",
+              "text": "On"
+            }
+          ],
+          "correctAnswer": "A",
+          "explanation": "KEY A.\neither A or B. A và B phải cùng từ loại và chức năng.\nA = the phone = cụm danh từ\nB = online = trạng từ\nA và B không cùng từ loai nên loại phương án C.\nChọn D là hợp nghĩa\n\nDịch: Đặt hàng các lẵng hoa đặc biệt from cửa hàng này có thể đặt qua điện thoại hoặc online",
+          "groupLabel": "Liên từ (Unit 8)"
+        },
+        {
+          "id": "u16-mid-r-16",
+          "number": 16,
+          "prompt": "The new interns have been very mindful of _____ parking regulations.",
+          "options": [
+            {
+              "label": "A",
+              "text": "theirs"
+            },
+            {
+              "label": "B",
+              "text": "ours"
+            },
+            {
+              "label": "C",
+              "text": "our"
+            },
+            {
+              "label": "D",
+              "text": "they"
+            }
+          ],
+          "correctAnswer": "C",
+          "groupLabel": "Part 5 tổng hợp (Unit 14)"
+        },
+        {
+          "id": "u16-mid-r-17",
+          "number": 17,
+          "prompt": "To help the arts center improve its programming, please indicate which aspect of the workshop was most _____.",
+          "options": [
+            {
+              "label": "A",
+              "text": "informative"
+            },
+            {
+              "label": "B",
+              "text": "primary"
+            },
+            {
+              "label": "C",
+              "text": "enthusiastic"
+            },
+            {
+              "label": "D",
+              "text": "financial"
+            }
+          ],
+          "correctAnswer": "A",
+          "groupLabel": "Part 5 tổng hợp (Unit 14)"
+        },
+        {
+          "id": "u16-mid-r-18",
+          "number": 18,
+          "prompt": "Mr. Gupta explained the _____ of the upgraded customer database to the sales team.",
+          "options": [
+            {
+              "label": "A",
+              "text": "beneficial"
+            },
+            {
+              "label": "B",
+              "text": "benefits"
+            },
+            {
+              "label": "C",
+              "text": "benefited"
+            },
+            {
+              "label": "D",
+              "text": "benefiting"
+            }
+          ],
+          "correctAnswer": "B",
+          "groupLabel": "Part 5 tổng hợp (Unit 14)"
+        },
+        {
+          "id": "u16-mid-r-19",
+          "number": 19,
+          "prompt": "Buses leaving the city terminal were delayed due to icy conditions _____ the roads.",
+          "options": [
+            {
+              "label": "A",
+              "text": "on"
+            },
+            {
+              "label": "B",
+              "text": "out"
+            },
+            {
+              "label": "C",
+              "text": "from"
+            },
+            {
+              "label": "D",
+              "text": "until"
+            }
+          ],
+          "correctAnswer": "A",
+          "groupLabel": "Part 5 tổng hợp (Unit 14)"
+        },
+        {
+          "id": "u16-mid-r-20",
+          "number": 20,
+          "prompt": "If you have recently _____ a digital camera and want to learn how to use it, this course is for you.",
+          "options": [
+            {
+              "label": "A",
+              "text": "purchased"
+            },
+            {
+              "label": "B",
+              "text": "purchase"
+            },
+            {
+              "label": "C",
+              "text": "purchasing"
+            },
+            {
+              "label": "D",
+              "text": "to purchase"
+            }
+          ],
+          "correctAnswer": "A",
+          "groupLabel": "Part 5 tổng hợp (Unit 14)"
+        }
+      ]
+    }
+  ],
+  "theoryCount": 1,
+  "exerciseSetCount": 2,
+  "totalQuestions": 35
+}

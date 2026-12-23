@@ -1,0 +1,1517 @@
+{
+  "id": "unit-18",
+  "lessonNumber": 18,
+  "title": "LESSON 18 – LUYỆN TẬP PART 3",
+  "shortTitle": "Part 3: Power Listening (Track 75–76 · 60 câu)",
+  "skill": "listening",
+  "part": "Part 3",
+  "pageRange": "218–228",
+  "description": "Thực hành 20 đoạn hội thoại Part 3 (60 câu hỏi, Track 75 & Track 76) với đáp án chuẩn 60/60 tự động chấm điểm.",
+  "tracks": [
+    75,
+    76
+  ],
+  "theory": [
+    {
+      "id": "u18-th-1",
+      "title": "Kỹ thuật đọc trước câu hỏi (Previewing) trong 8 giây nghỉ",
+      "badge": "Chiến thuật",
+      "blocks": [
+        {
+          "type": "list",
+          "heading": "Quy tắc giữ nhịp khi nghe liên tục 10 hội thoại",
+          "items": [
+            "Luôn đọc trước 3 câu hỏi (xác định ai hỏi/người nam hay người nữ — 'the man' vs 'the woman') trước khi đoạn hội thoại bắt đầu.",
+            "Thứ tự trả lời trong audio thường đi lần lượt từ câu 1 -> câu 2 -> câu 3.",
+            "Nếu lỡ mất 1 câu, hãy bỏ qua ngay để tập trung đọc 3 câu của hội thoại tiếp theo — tránh hiệu ứng domino mất cả bài."
+          ]
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "u18-t75",
+      "title": "Power Listening 1 — Track 75 (30 câu)",
+      "subtitle": "10 hội thoại · Đáp án chuẩn 30/30",
+      "kind": "part3",
+      "track": 75,
+      "instructions": "Mở Track 75 và trả lời liên tục 30 câu hỏi của 10 đoạn hội thoại.",
+      "questions": [
+        {
+          "id": "u18-t75-q1-1",
+          "number": 1,
+          "prompt": "What does the man want to do?",
+          "options": [
+            {
+              "label": "A",
+              "text": "Buy a newspaper"
+            },
+            {
+              "label": "B",
+              "text": "Have a car repaired"
+            },
+            {
+              "label": "C",
+              "text": "Advertise a business"
+            },
+            {
+              "label": "D",
+              "text": "Start a new business"
+            }
+          ],
+          "correctAnswer": "C",
+          "groupLabel": "Hội thoại 1 (Câu 1–3)"
+        },
+        {
+          "id": "u18-t75-q2-2",
+          "number": 2,
+          "prompt": "What does the woman suggest?",
+          "options": [
+            {
+              "label": "A",
+              "text": "Buying a new car"
+            },
+            {
+              "label": "B",
+              "text": "Reading a newspaper"
+            },
+            {
+              "label": "C",
+              "text": "Surprising a new friend"
+            },
+            {
+              "label": "D",
+              "text": "Creating a Web site"
+            }
+          ],
+          "correctAnswer": "D"
+        },
+        {
+          "id": "u18-t75-q3-3",
+          "number": 3,
+          "prompt": "Who does the man plan to contact ?",
+          "options": [
+            {
+              "label": "A",
+              "text": "A friend"
+            },
+            {
+              "label": "B",
+              "text": "A car repaired shop"
+            },
+            {
+              "label": "C",
+              "text": "A newspaper office"
+            },
+            {
+              "label": "D",
+              "text": "A government agency"
+            }
+          ],
+          "correctAnswer": "A"
+        },
+        {
+          "id": "u18-t75-q4-4",
+          "number": 4,
+          "prompt": "Where does the woman want to work?",
+          "options": [
+            {
+              "label": "A",
+              "text": "At a restaurant"
+            },
+            {
+              "label": "B",
+              "text": "At a beach"
+            },
+            {
+              "label": "C",
+              "text": "At a health club"
+            },
+            {
+              "label": "D",
+              "text": "At a resort"
+            }
+          ],
+          "correctAnswer": "D",
+          "groupLabel": "Hội thoại 2 (Câu 4–6)"
+        },
+        {
+          "id": "u18-t75-q5-5",
+          "number": 5,
+          "prompt": "What kind of employment experience has the woman had?",
+          "options": [
+            {
+              "label": "A",
+              "text": "Fitness instructor"
+            },
+            {
+              "label": "B",
+              "text": "Lifeguard"
+            },
+            {
+              "label": "C",
+              "text": "Gardener"
+            },
+            {
+              "label": "D",
+              "text": "Restaurant server"
+            }
+          ],
+          "correctAnswer": "B"
+        },
+        {
+          "id": "u18-t75-q6-6",
+          "number": 6,
+          "prompt": "What is the woman asked to bring to her interview?",
+          "options": [
+            {
+              "label": "A",
+              "text": "A résumé"
+            },
+            {
+              "label": "B",
+              "text": "An application"
+            },
+            {
+              "label": "C",
+              "text": "Proof of certification"
+            },
+            {
+              "label": "D",
+              "text": "Proof of insurance"
+            }
+          ],
+          "correctAnswer": "C"
+        },
+        {
+          "id": "u18-t75-q7-7",
+          "number": 7,
+          "prompt": "What is the general topic of the conversation?",
+          "options": [
+            {
+              "label": "A",
+              "text": "Housing"
+            },
+            {
+              "label": "B",
+              "text": "Employment"
+            },
+            {
+              "label": "C",
+              "text": "Entertainment"
+            },
+            {
+              "label": "D",
+              "text": "Transportation"
+            }
+          ],
+          "correctAnswer": "A",
+          "groupLabel": "Hội thoại 3 (Câu 7–9)"
+        },
+        {
+          "id": "u18-t75-q8-8",
+          "number": 8,
+          "prompt": "What does the man say about living in the city?",
+          "options": [
+            {
+              "label": "A",
+              "text": "There is too much traffic"
+            },
+            {
+              "label": "B",
+              "text": "It is too expensive"
+            },
+            {
+              "label": "C",
+              "text": "It is easy to find a job"
+            },
+            {
+              "label": "D",
+              "text": "There are many apartments for rent"
+            }
+          ],
+          "correctAnswer": "B"
+        },
+        {
+          "id": "u18-t75-q9-9",
+          "number": 9,
+          "prompt": "What does the woman suggest that the man do?",
+          "options": [
+            {
+              "label": "A",
+              "text": "Look for a roommate"
+            },
+            {
+              "label": "B",
+              "text": "Find a new job"
+            },
+            {
+              "label": "C",
+              "text": "Check the newspaper"
+            },
+            {
+              "label": "D",
+              "text": "Sign a contract"
+            }
+          ],
+          "correctAnswer": "C"
+        },
+        {
+          "id": "u18-t75-q10-10",
+          "number": 10,
+          "prompt": "Who is the man shopping for ?",
+          "options": [
+            {
+              "label": "A",
+              "text": "A coworker"
+            },
+            {
+              "label": "B",
+              "text": "A friend"
+            },
+            {
+              "label": "C",
+              "text": "His child"
+            },
+            {
+              "label": "D",
+              "text": "His wife"
+            }
+          ],
+          "correctAnswer": "D",
+          "groupLabel": "Hội thoại 4 (Câu 10–12)"
+        },
+        {
+          "id": "u18-t75-q11-11",
+          "number": 11,
+          "prompt": "What time does the store close ?",
+          "options": [
+            {
+              "label": "A",
+              "text": "At 5:00"
+            },
+            {
+              "label": "B",
+              "text": "At 6:00"
+            },
+            {
+              "label": "C",
+              "text": "At 7:00"
+            },
+            {
+              "label": "D",
+              "text": "At 8:00"
+            }
+          ],
+          "correctAnswer": "C"
+        },
+        {
+          "id": "u18-t75-q12-12",
+          "number": 12,
+          "prompt": "What does the customer ask the salesperson to do?",
+          "options": [
+            {
+              "label": "A",
+              "text": "Return a phone call"
+            },
+            {
+              "label": "B",
+              "text": "Reserve an item at the store"
+            },
+            {
+              "label": "C",
+              "text": "Keep the store open late"
+            },
+            {
+              "label": "D",
+              "text": "Provide a cash refund"
+            }
+          ],
+          "correctAnswer": "B"
+        },
+        {
+          "id": "u18-t75-q13-13",
+          "number": 13,
+          "prompt": "What does the woman want?",
+          "options": [
+            {
+              "label": "A",
+              "text": "Some bread"
+            },
+            {
+              "label": "B",
+              "text": "A large table"
+            },
+            {
+              "label": "C",
+              "text": "Something to drink"
+            },
+            {
+              "label": "D",
+              "text": "A dessert"
+            }
+          ],
+          "correctAnswer": "A",
+          "groupLabel": "Hội thoại 5 (Câu 13–15)"
+        },
+        {
+          "id": "u18-t75-q14-14",
+          "number": 14,
+          "prompt": "What does the man offer to do ?",
+          "options": [
+            {
+              "label": "A",
+              "text": "Get some water"
+            },
+            {
+              "label": "B",
+              "text": "Go to a store"
+            },
+            {
+              "label": "C",
+              "text": "Bring a menu"
+            },
+            {
+              "label": "D",
+              "text": "Find a waiter"
+            }
+          ],
+          "correctAnswer": "D"
+        },
+        {
+          "id": "u18-t75-q15-15",
+          "number": 15,
+          "prompt": "How long has the woman been waiting?",
+          "options": [
+            {
+              "label": "A",
+              "text": "2 minutes"
+            },
+            {
+              "label": "B",
+              "text": "5 minutes"
+            },
+            {
+              "label": "C",
+              "text": "10 minutes"
+            },
+            {
+              "label": "D",
+              "text": "15 minutes"
+            }
+          ],
+          "correctAnswer": "C"
+        },
+        {
+          "id": "u18-t75-q16-16",
+          "number": 16,
+          "prompt": "What type of business do the speakers work for?",
+          "options": [
+            {
+              "label": "A",
+              "text": "A construction company"
+            },
+            {
+              "label": "B",
+              "text": "A shipping company"
+            },
+            {
+              "label": "C",
+              "text": "A delivery service"
+            },
+            {
+              "label": "D",
+              "text": "A supply store"
+            }
+          ],
+          "correctAnswer": "A",
+          "groupLabel": "Hội thoại 6 (Câu 16–18)"
+        },
+        {
+          "id": "u18-t75-q17-17",
+          "number": 17,
+          "prompt": "What problem are the workers discussing ?",
+          "options": [
+            {
+              "label": "A",
+              "text": "Some wood is damages"
+            },
+            {
+              "label": "B",
+              "text": "Some roads are closed"
+            },
+            {
+              "label": "C",
+              "text": "Some workers will be late"
+            },
+            {
+              "label": "D",
+              "text": "Some supplies will not arrive today"
+            }
+          ],
+          "correctAnswer": "D"
+        },
+        {
+          "id": "u18-t75-q18-18",
+          "number": 18,
+          "prompt": "What will the workers probably do next?",
+          "options": [
+            {
+              "label": "A",
+              "text": "Hold a meeting"
+            },
+            {
+              "label": "B",
+              "text": "Work on a different project"
+            },
+            {
+              "label": "C",
+              "text": "Call the lumber company"
+            },
+            {
+              "label": "D",
+              "text": "Deliver a shipment"
+            }
+          ],
+          "correctAnswer": "B"
+        },
+        {
+          "id": "u18-t75-q19-19",
+          "number": 19,
+          "prompt": "Where does this conversation most likely take place?",
+          "options": [
+            {
+              "label": "A",
+              "text": "At an office"
+            },
+            {
+              "label": "B",
+              "text": "At a bakery"
+            },
+            {
+              "label": "C",
+              "text": "At a newsstand"
+            },
+            {
+              "label": "D",
+              "text": "At a restaurant"
+            }
+          ],
+          "correctAnswer": "A",
+          "groupLabel": "Hội thoại 7 (Câu 19–21)"
+        },
+        {
+          "id": "u18-t75-q20-20",
+          "number": 20,
+          "prompt": "How did the man get to work?",
+          "options": [
+            {
+              "label": "A",
+              "text": "By car"
+            },
+            {
+              "label": "B",
+              "text": "By bus"
+            },
+            {
+              "label": "C",
+              "text": "By train"
+            },
+            {
+              "label": "D",
+              "text": "On foot"
+            }
+          ],
+          "correctAnswer": "C"
+        },
+        {
+          "id": "u18-t75-q21-21",
+          "number": 21,
+          "prompt": "When is the meeting scheduled to begin?",
+          "options": [
+            {
+              "label": "A",
+              "text": "In 5 minutes"
+            },
+            {
+              "label": "B",
+              "text": "In 10 minutes"
+            },
+            {
+              "label": "C",
+              "text": "In 20 minutes"
+            },
+            {
+              "label": "D",
+              "text": "In 30 minutes"
+            }
+          ],
+          "correctAnswer": "D"
+        },
+        {
+          "id": "u18-t75-q22-22",
+          "number": 22,
+          "prompt": "Who is the woman?",
+          "options": [
+            {
+              "label": "A",
+              "text": "A chef"
+            },
+            {
+              "label": "B",
+              "text": "A server"
+            },
+            {
+              "label": "C",
+              "text": "A restaurant owner"
+            },
+            {
+              "label": "D",
+              "text": "A restaurant cashier"
+            }
+          ],
+          "correctAnswer": "C",
+          "groupLabel": "Hội thoại 8 (Câu 22–24)"
+        },
+        {
+          "id": "u18-t75-q23-23",
+          "number": 23,
+          "prompt": "What does the woman say about the restaurant ?",
+          "options": [
+            {
+              "label": "A",
+              "text": "It is expensive"
+            },
+            {
+              "label": "B",
+              "text": "It is busy at lunchtime"
+            },
+            {
+              "label": "C",
+              "text": "It is located in a hotel"
+            },
+            {
+              "label": "D",
+              "text": "It has a few open positions"
+            }
+          ],
+          "correctAnswer": "B"
+        },
+        {
+          "id": "u18-t75-q24-24",
+          "number": 24,
+          "prompt": "What happened last week?",
+          "options": [
+            {
+              "label": "A",
+              "text": "The woman hired a new employee"
+            },
+            {
+              "label": "B",
+              "text": "The restaurant moved to another location"
+            },
+            {
+              "label": "C",
+              "text": "The man went to Italy"
+            },
+            {
+              "label": "D",
+              "text": "The man started a new job"
+            }
+          ],
+          "correctAnswer": "A"
+        },
+        {
+          "id": "u18-t75-q25-25",
+          "number": 25,
+          "prompt": "What are the speakers discussing?",
+          "options": [
+            {
+              "label": "A",
+              "text": "A movie"
+            },
+            {
+              "label": "B",
+              "text": "A mountain hike"
+            },
+            {
+              "label": "C",
+              "text": "A letter of recommendation"
+            },
+            {
+              "label": "D",
+              "text": "A job opening"
+            }
+          ],
+          "correctAnswer": "A",
+          "groupLabel": "Hội thoại 9 (Câu 25–27)"
+        },
+        {
+          "id": "u18-t75-q26-26",
+          "number": 26,
+          "prompt": "What does the man say he will do on Friday?",
+          "options": [
+            {
+              "label": "A",
+              "text": "Call the human resource office"
+            },
+            {
+              "label": "B",
+              "text": "Set up a meeting with Martha"
+            },
+            {
+              "label": "C",
+              "text": "Buy a book about Colorado"
+            },
+            {
+              "label": "D",
+              "text": "Go to see a film"
+            }
+          ],
+          "correctAnswer": "D"
+        },
+        {
+          "id": "u18-t75-q27-27",
+          "number": 27,
+          "prompt": "What does the woman say about the man?",
+          "options": [
+            {
+              "label": "A",
+              "text": "He is the best candidate for a job"
+            },
+            {
+              "label": "B",
+              "text": "He enjoys the outdoors"
+            },
+            {
+              "label": "C",
+              "text": "He should go to Colorado"
+            },
+            {
+              "label": "D",
+              "text": "He should take an extra day off"
+            }
+          ],
+          "correctAnswer": "B"
+        },
+        {
+          "id": "u18-t75-q28-28",
+          "number": 28,
+          "prompt": "Where does this conversation probably take place?",
+          "options": [
+            {
+              "label": "A",
+              "text": "At a coffee shop"
+            },
+            {
+              "label": "B",
+              "text": "At a train station"
+            },
+            {
+              "label": "C",
+              "text": "At a theater"
+            },
+            {
+              "label": "D",
+              "text": "At a hotel"
+            }
+          ],
+          "correctAnswer": "D",
+          "groupLabel": "Hội thoại 10 (Câu 28–30)"
+        },
+        {
+          "id": "u18-t75-q29-29",
+          "number": 29,
+          "prompt": "What does the man suggest they do ?",
+          "options": [
+            {
+              "label": "A",
+              "text": "Eat a meal"
+            },
+            {
+              "label": "B",
+              "text": "Buy a program"
+            },
+            {
+              "label": "C",
+              "text": "Make some copies"
+            },
+            {
+              "label": "D",
+              "text": "Review the schedule"
+            }
+          ],
+          "correctAnswer": "A"
+        },
+        {
+          "id": "u18-t75-q30-30",
+          "number": 30,
+          "prompt": "When does the woman say she will meet the man?",
+          "options": [
+            {
+              "label": "A",
+              "text": "In 2 minutes"
+            },
+            {
+              "label": "B",
+              "text": "In 5 minutes"
+            },
+            {
+              "label": "C",
+              "text": "In 10 minutes"
+            },
+            {
+              "label": "D",
+              "text": "In 30 minutes BÀI TẬP VỀ NHÀ :NGHE – ĐIỀN CÁC ĐOẠN VĂN TRÊN M: I think it’s time I __________ my car repair garage more aggressively. Do you think a __________ advertisement would be __________ ? W: Maybe, but I really think you should set up a Website. I’m actually __________ you don’t have one yet. M: Hey, that’s a great idea. My friend Ming __________ Internet sites. I think I’ll give him a call. W: Hello, I’d like to inquire if your ___________ has any ___________ for summer workers. M: Yes, we’re looking for ___________ for the swimming pool, servers for the ___________, and ___________ personnel for the grounds. W: I have ___________ as a lifeguard; can I come down this afternoon to fill out an ___________ ? M: Sure, we’ll ___________ an interview for you today, too; make sure you bring copies of your lifeguard ___________. W: Mark, I was surprised to hear that you’re ___________ to move. Don’t you like ___________ in the city ? M: Actually, I do. The ___________ is that it’s very ___________ to rent an ___________ here. If I live outside the city, it’ll be more ___________. W: Well, there are always a lot of ___________ for apartments in the newspaper. You should take a look at them. M: That’s a good idea. My ___________ ___________ ends next month, so I need to find a new place to live soon. M: Hi, ___________ ___________ does your store ___________ tonight ? I need to get a ___________ ___________for my wife. W: We’re open until seven P.M, and if you can’t get to us today, we’ll be open at eight o’clock ___________ ___________. M: I should be able to get there by seven – but in case I don’t could you set aside an item for me ? I can give you the ___________ ___________. W: No, I’m very sorry. We can’t accept reserve requested over the phone because a ___________ ___________is required. W: Excuse me, do you know where our ___________ is ? I’d like to order some ___________. M: No. I’m sorry. I’ll see if I can find him for you. Have you been waiting long? W: ___________ ___________. But I can see the restaurant is busy. W: The ___________ ___________ just called. Their ___________ is running late, so they won’t be able to deliver the wood that we ___________ this afternoon. M: So we aren’t getting the wood we need to ___________ the floors ? W: Not today. But we could start putting in the windows instead. M: Good idea. That way we won’t get too far behind ___________. M: I can’t ___________ I’m here on time! My car wouldn’t start this morning and I had to take the ___________, which usually takes about twenty minutes longer. W: It’s a good thing you made it in. The M: Jennifer, how’s your ___________ going? I heard your ___________ moved to a new ___________ a couple of months ago. W: Oh, Mike, hi. Yes, it’s near several ___________ is in half an hour. I’m wondering if we should use the ___________ ___________ instead of this office… M: You’re right. Let’s take the ___________ and doughnuts and all the ___________ over there. hotels and businesses in the city, so we get a lot of ___________ at lunchtime. M: Oh, that’s great. I should stop by sometime. W: Please do! I just hired a new ___________ from Italy last week, and he’s been doing a great job so far. M: I hear that you saw Mountain Wild last weekend. How did you like it ? W: It was ___________ – I went with Martha from the ___________ ___________ ___________, and we both thought it was the best movie we’d seen in a while. M: So you would ___________ it? I’m going on my day off this Friday. W: You should. As someone who love hiking in the ___________, you would just love the breathtaking shots of Colorado.. W: I think I left my ___________ ___________upstairs in my room. Do you know when the first session starts? M: It doesn’t start until nine – thirty, so we still have time to go to the coffee shop and get some ___________ with the rest of the group. W: That sounds like a good idea. Let me go up to my room and get my program, and I’ll meet you back here in the ___________ in five minutes."
+            }
+          ],
+          "correctAnswer": "B"
+        }
+      ]
+    },
+    {
+      "id": "u18-t76",
+      "title": "Power Listening 2 — Track 76 (30 câu)",
+      "subtitle": "10 hội thoại · Đáp án chuẩn 30/30",
+      "kind": "part3",
+      "track": 76,
+      "instructions": "Mở Track 76 và trả lời liên tục 30 câu hỏi của 10 đoạn hội thoại.",
+      "questions": [
+        {
+          "id": "u18-t76-q1-1",
+          "number": 1,
+          "prompt": "What does the man ask Susan to do?",
+          "options": [
+            {
+              "label": "A",
+              "text": "Check a bus schedule"
+            },
+            {
+              "label": "B",
+              "text": "Change an appointment time"
+            },
+            {
+              "label": "C",
+              "text": "Come in to work earlier"
+            },
+            {
+              "label": "D",
+              "text": "Call a car mechanic"
+            }
+          ],
+          "correctAnswer": "B",
+          "groupLabel": "Hội thoại 1 (Câu 1–3)"
+        },
+        {
+          "id": "u18-t76-q2-2",
+          "number": 2,
+          "prompt": "What will the man do tomorrow morning?",
+          "options": [
+            {
+              "label": "A",
+              "text": "Have this car fixed"
+            },
+            {
+              "label": "B",
+              "text": "Visit a client’s office"
+            },
+            {
+              "label": "C",
+              "text": "Order some office supplies"
+            },
+            {
+              "label": "D",
+              "text": "Purchase a car"
+            }
+          ],
+          "correctAnswer": "A"
+        },
+        {
+          "id": "u18-t76-q3-3",
+          "number": 3,
+          "prompt": "When will the man probably start seeing clients tomorrow?",
+          "options": [
+            {
+              "label": "A",
+              "text": "At 9 a.m"
+            },
+            {
+              "label": "B",
+              "text": "At 10 a.m"
+            },
+            {
+              "label": "C",
+              "text": "At 11 a.m"
+            },
+            {
+              "label": "D",
+              "text": "At 1 p.m"
+            }
+          ],
+          "correctAnswer": "C"
+        },
+        {
+          "id": "u18-t76-q4-4",
+          "number": 4,
+          "prompt": "What kind of company does the man work for ?",
+          "options": [
+            {
+              "label": "A",
+              "text": "A telephone company"
+            },
+            {
+              "label": "B",
+              "text": "A shipping company"
+            },
+            {
+              "label": "C",
+              "text": "A heating gas company"
+            },
+            {
+              "label": "D",
+              "text": "A bank"
+            }
+          ],
+          "correctAnswer": "C",
+          "groupLabel": "Hội thoại 2 (Câu 4–6)"
+        },
+        {
+          "id": "u18-t76-q5-5",
+          "number": 5,
+          "prompt": "How does the man explain the change in the woman’s bill?",
+          "options": [
+            {
+              "label": "A",
+              "text": "The price may have increased"
+            },
+            {
+              "label": "B",
+              "text": "The account number has changed"
+            },
+            {
+              "label": "C",
+              "text": "The company made a mistake"
+            },
+            {
+              "label": "D",
+              "text": "The woman may have used more heat"
+            }
+          ],
+          "correctAnswer": "A"
+        },
+        {
+          "id": "u18-t76-q6-6",
+          "number": 6,
+          "prompt": "What information is the woman asked to provide ?",
+          "options": [
+            {
+              "label": "A",
+              "text": "Her address"
+            },
+            {
+              "label": "B",
+              "text": "Her account number"
+            },
+            {
+              "label": "C",
+              "text": "Her account balance"
+            },
+            {
+              "label": "D",
+              "text": "Her credit card number"
+            }
+          ],
+          "correctAnswer": "B"
+        },
+        {
+          "id": "u18-t76-q7-7",
+          "number": 7,
+          "prompt": "What is being celebrated ?",
+          "options": [
+            {
+              "label": "A",
+              "text": "The opening of a restaurant"
+            },
+            {
+              "label": "B",
+              "text": "A friend’s promotion"
+            },
+            {
+              "label": "C",
+              "text": "The anniversary of a bank"
+            },
+            {
+              "label": "D",
+              "text": "A friend’s birthday"
+            }
+          ],
+          "correctAnswer": "D",
+          "groupLabel": "Hội thoại 3 (Câu 7–9)"
+        },
+        {
+          "id": "u18-t76-q8-8",
+          "number": 8,
+          "prompt": "What time dose the celebration begin?",
+          "options": [
+            {
+              "label": "A",
+              "text": "At 5:00"
+            },
+            {
+              "label": "B",
+              "text": "At 6:00"
+            },
+            {
+              "label": "C",
+              "text": "At 6:30"
+            },
+            {
+              "label": "D",
+              "text": "At 7:00"
+            }
+          ],
+          "correctAnswer": "B"
+        },
+        {
+          "id": "u18-t76-q9-9",
+          "number": 9,
+          "prompt": "Where will the woman go first?",
+          "options": [
+            {
+              "label": "A",
+              "text": "To a conference room"
+            },
+            {
+              "label": "B",
+              "text": "To a dry cleaner’s"
+            },
+            {
+              "label": "C",
+              "text": "To a bank"
+            },
+            {
+              "label": "D",
+              "text": "To a restaurant"
+            }
+          ],
+          "correctAnswer": "C"
+        },
+        {
+          "id": "u18-t76-q10-10",
+          "number": 10,
+          "prompt": "Why is Michael pleased ?",
+          "options": [
+            {
+              "label": "A",
+              "text": "He published an article"
+            },
+            {
+              "label": "B",
+              "text": "He won a prize"
+            },
+            {
+              "label": "C",
+              "text": "He met his favorite poet"
+            },
+            {
+              "label": "D",
+              "text": "He taught his first writing class"
+            }
+          ],
+          "correctAnswer": "B",
+          "groupLabel": "Hội thoại 4 (Câu 10–12)"
+        },
+        {
+          "id": "u18-t76-q11-11",
+          "number": 11,
+          "prompt": "What does Michael hope to do ?",
+          "options": [
+            {
+              "label": "A",
+              "text": "Take a summer vacation"
+            },
+            {
+              "label": "B",
+              "text": "Sign up for a workshop"
+            },
+            {
+              "label": "C",
+              "text": "Apply for a scholarship"
+            },
+            {
+              "label": "D",
+              "text": "Join a reading club"
+            }
+          ],
+          "correctAnswer": "B"
+        },
+        {
+          "id": "u18-t76-q12-12",
+          "number": 12,
+          "prompt": "What is Michael currently working on?",
+          "options": [
+            {
+              "label": "A",
+              "text": "A novel"
+            },
+            {
+              "label": "B",
+              "text": "A research paper"
+            },
+            {
+              "label": "C",
+              "text": "A news story"
+            },
+            {
+              "label": "D",
+              "text": "A poem"
+            }
+          ],
+          "correctAnswer": "A"
+        },
+        {
+          "id": "u18-t76-q13-13",
+          "number": 13,
+          "prompt": "Where does this conversation most likely take place?",
+          "options": [
+            {
+              "label": "A",
+              "text": "At a post office"
+            },
+            {
+              "label": "B",
+              "text": "In a music store"
+            },
+            {
+              "label": "C",
+              "text": "In a plumbing supply shop"
+            },
+            {
+              "label": "D",
+              "text": "At a construction site"
+            }
+          ],
+          "correctAnswer": "D",
+          "groupLabel": "Hội thoại 5 (Câu 13–15)"
+        },
+        {
+          "id": "u18-t76-q14-14",
+          "number": 14,
+          "prompt": "What does the man offer to do ?",
+          "options": [
+            {
+              "label": "A",
+              "text": "Sign a form"
+            },
+            {
+              "label": "B",
+              "text": "Unload a truck"
+            },
+            {
+              "label": "C",
+              "text": "Make a delivery"
+            },
+            {
+              "label": "D",
+              "text": "Look for the site manager"
+            }
+          ],
+          "correctAnswer": "A"
+        },
+        {
+          "id": "u18-t76-q15-15",
+          "number": 15,
+          "prompt": "What will be delivered over by the red building?",
+          "options": [
+            {
+              "label": "A",
+              "text": "Tiles"
+            },
+            {
+              "label": "B",
+              "text": "Stamps"
+            },
+            {
+              "label": "C",
+              "text": "Pipes"
+            },
+            {
+              "label": "D",
+              "text": "Doors"
+            }
+          ],
+          "correctAnswer": "C"
+        },
+        {
+          "id": "u18-t76-q16-16",
+          "number": 16,
+          "prompt": "Who most likely is the man?",
+          "options": [
+            {
+              "label": "A",
+              "text": "A parking attendant"
+            },
+            {
+              "label": "B",
+              "text": "A bank manager"
+            },
+            {
+              "label": "C",
+              "text": "A museum director"
+            },
+            {
+              "label": "D",
+              "text": "A bookstore clerk"
+            }
+          ],
+          "correctAnswer": "A",
+          "groupLabel": "Hội thoại 6 (Câu 16–18)"
+        },
+        {
+          "id": "u18-t76-q17-17",
+          "number": 17,
+          "prompt": "Where is the woman going ?",
+          "options": [
+            {
+              "label": "A",
+              "text": "To get some money"
+            },
+            {
+              "label": "B",
+              "text": "To walk in the park"
+            },
+            {
+              "label": "C",
+              "text": "To pick up an order"
+            },
+            {
+              "label": "D",
+              "text": "To visit a museum"
+            }
+          ],
+          "correctAnswer": "C"
+        },
+        {
+          "id": "u18-t76-q18-18",
+          "number": 18,
+          "prompt": "Why does the man recommend a different location?",
+          "options": [
+            {
+              "label": "A",
+              "text": "It is in a more convenient place"
+            },
+            {
+              "label": "B",
+              "text": "It offers lower prices"
+            },
+            {
+              "label": "C",
+              "text": "It has more free space"
+            },
+            {
+              "label": "D",
+              "text": "It can fill special orders for customers"
+            }
+          ],
+          "correctAnswer": "B"
+        },
+        {
+          "id": "u18-t76-q19-19",
+          "number": 19,
+          "prompt": "What color car is in stock now?",
+          "options": [
+            {
+              "label": "A",
+              "text": "Blue"
+            },
+            {
+              "label": "B",
+              "text": "Red"
+            },
+            {
+              "label": "C",
+              "text": "Silver"
+            },
+            {
+              "label": "D",
+              "text": "Black"
+            }
+          ],
+          "correctAnswer": "A",
+          "groupLabel": "Hội thoại 7 (Câu 19–21)"
+        },
+        {
+          "id": "u18-t76-q20-20",
+          "number": 20,
+          "prompt": "How much does it cost to add stripes to the car?",
+          "options": [
+            {
+              "label": "A",
+              "text": "$100"
+            },
+            {
+              "label": "B",
+              "text": "$200"
+            },
+            {
+              "label": "C",
+              "text": "$400"
+            },
+            {
+              "label": "D",
+              "text": "$500"
+            }
+          ],
+          "correctAnswer": "D"
+        },
+        {
+          "id": "u18-t76-q21-21",
+          "number": 21,
+          "prompt": "How soon will the customer receive his car?",
+          "options": [
+            {
+              "label": "A",
+              "text": "In one week"
+            },
+            {
+              "label": "B",
+              "text": "In two weeks"
+            },
+            {
+              "label": "C",
+              "text": "In four weeks"
+            },
+            {
+              "label": "D",
+              "text": "In five weeks"
+            }
+          ],
+          "correctAnswer": "C"
+        },
+        {
+          "id": "u18-t76-q22-22",
+          "number": 22,
+          "prompt": "What is the man’s problem?",
+          "options": [
+            {
+              "label": "A",
+              "text": "He cannot find the security office"
+            },
+            {
+              "label": "B",
+              "text": "He cannot find the exit"
+            },
+            {
+              "label": "C",
+              "text": "He cannot open the door"
+            },
+            {
+              "label": "D",
+              "text": "He has too much to do"
+            }
+          ],
+          "correctAnswer": "C",
+          "groupLabel": "Hội thoại 8 (Câu 22–24)"
+        },
+        {
+          "id": "u18-t76-q23-23",
+          "number": 23,
+          "prompt": "When did the woman receive her access card?",
+          "options": [
+            {
+              "label": "A",
+              "text": "On Tuesday"
+            },
+            {
+              "label": "B",
+              "text": "On Wednesday"
+            },
+            {
+              "label": "C",
+              "text": "On Thursday"
+            },
+            {
+              "label": "D",
+              "text": "On Friday"
+            }
+          ],
+          "correctAnswer": "D"
+        },
+        {
+          "id": "u18-t76-q24-24",
+          "number": 24,
+          "prompt": "What does the woman suggest the man do?",
+          "options": [
+            {
+              "label": "A",
+              "text": "Wait for the security guard"
+            },
+            {
+              "label": "B",
+              "text": "Use the back door"
+            },
+            {
+              "label": "C",
+              "text": "Go to lunch earlier"
+            },
+            {
+              "label": "D",
+              "text": "Contact the security office"
+            }
+          ],
+          "correctAnswer": "D"
+        },
+        {
+          "id": "u18-t76-q25-25",
+          "number": 25,
+          "prompt": "Where does this conversation most likely take place?",
+          "options": [
+            {
+              "label": "A",
+              "text": "At a factory"
+            },
+            {
+              "label": "B",
+              "text": "At a hair salon"
+            },
+            {
+              "label": "C",
+              "text": "At a newsstand"
+            },
+            {
+              "label": "D",
+              "text": "At a clothing store"
+            }
+          ],
+          "correctAnswer": "B",
+          "groupLabel": "Hội thoại 9 (Câu 25–27)"
+        },
+        {
+          "id": "u18-t76-q26-26",
+          "number": 26,
+          "prompt": "What does the woman want to do?",
+          "options": [
+            {
+              "label": "A",
+              "text": "Travel overseas"
+            },
+            {
+              "label": "B",
+              "text": "Remodel a building"
+            },
+            {
+              "label": "C",
+              "text": "Buy some clothing"
+            },
+            {
+              "label": "D",
+              "text": "Change her hairstyle"
+            }
+          ],
+          "correctAnswer": "D"
+        },
+        {
+          "id": "u18-t76-q27-27",
+          "number": 27,
+          "prompt": "Why did the man go to Paris?",
+          "options": [
+            {
+              "label": "A",
+              "text": "To write a magazine article"
+            },
+            {
+              "label": "B",
+              "text": "To go sightseeing"
+            },
+            {
+              "label": "C",
+              "text": "To meet a client"
+            },
+            {
+              "label": "D",
+              "text": "To take a training course"
+            }
+          ],
+          "correctAnswer": "D"
+        },
+        {
+          "id": "u18-t76-q28-28",
+          "number": 28,
+          "prompt": "What is the man’s problem?",
+          "options": [
+            {
+              "label": "A",
+              "text": "He lost his room keys"
+            },
+            {
+              "label": "B",
+              "text": "He was late coming to work"
+            },
+            {
+              "label": "C",
+              "text": "He cannot access his computer"
+            },
+            {
+              "label": "D",
+              "text": "He forgot his computer password"
+            }
+          ],
+          "correctAnswer": "C",
+          "groupLabel": "Hội thoại 10 (Câu 28–30)"
+        },
+        {
+          "id": "u18-t76-q29-29",
+          "number": 29,
+          "prompt": "What will the man probably do next ?",
+          "options": [
+            {
+              "label": "A",
+              "text": "Go to the machine room"
+            },
+            {
+              "label": "B",
+              "text": "Get a new password"
+            },
+            {
+              "label": "C",
+              "text": "Call the reception desk"
+            },
+            {
+              "label": "D",
+              "text": "Ask a security guard for help"
+            }
+          ],
+          "correctAnswer": "B"
+        },
+        {
+          "id": "u18-t76-q30-30",
+          "number": 30,
+          "prompt": "Where is the technical services office located?",
+          "options": [
+            {
+              "label": "A",
+              "text": "On the second floor"
+            },
+            {
+              "label": "B",
+              "text": "Next to the reception desk"
+            },
+            {
+              "label": "C",
+              "text": "Near the security office"
+            },
+            {
+              "label": "D",
+              "text": "By the stairs BÀI TẬP VỀ NHÀ :NGHE – ĐIỀN CÁC ĐOẠN VĂN TRÊN (M-Br) Susan, could you ___________ my nine o’clock client tomorrow? I need to take my car to the repair shop. (W-Br) Sure, Mr.Miller. When is the earliest you could see him (M-Br) The ___________ told me that my car should be ready by ten. So, let’s say eleven. I’ll be in the office by then. (W-Br) OK, I’ll ask him to come in at eleven. (M-Am) Thank you for ___________ Riverside Gas Company. How may I help you? (W-Am) Hello, I have a ___________ about my heating ___________ for this month. My heating gas usage hasn’t changed recently, but the charges seem much higher this time. (M-Am) It might be that the gas rates went up in your ___________, but let me look at your ___________ ___________to be sure. What’s the account number? (W-Am) It’s two five one oh one. I live in Hutchins (W-Br) Joe, what time is everyone meeting to ___________ Lucinda’s birthday? (M-Am) The ___________ is for six o’clock. Do you remember where the ___________ is? (W-Br) Yes, it’s on Elm Street, next to the dry cleaner’s. But I need to go to the ___________ first, so I won’t get there until six-thirty. (W-Am) Michael, I heard you won a prize for your poetry. _________________! (M-Br) Thanks, I’m really honored that the Corwin Foundation recognized my ___________ (W-Am) You must be very pleased. Are you writing ___________ now? (M-Br) Well, I’ve just started my first ___________, and I hope to enroll in a writing ___________ this summer. (W-Br) I have a ___________ for you, some building ___________- pipes and tiles, I think. And I need someone to sign for them. Is the site ___________ around? (M-Am) He’s not here today. I’m the ___________ ___________; I can sign the form for you. (W-Br) Great, thanks. Where would you like me to ___________ these boxes? (W-Am) Excuse me. ___________ ___________does it cost to park here? (M-Am) It’s five dollars for the first hour, and then three dollars for every additional hour. (W-Am) That’s kind of ___________. I just need to run into the ___________ — they’re holding some ___________ I ordered. It’ll only take a few minutes. (M-Am) Well, the parking area behind (M-Am) The pipes go over to that red building. And put the tiles ___________ ___________. the ___________ ___________ only charges two dollars for a half hour. You should be able to find a space there. (M-Br) Is this car ___________ in silver or red? (M-Am) We only have this blue one ______________ right now, but we can order a silver or red one, too. You can also have sport stripes added for an extra 500 dollars. (M-Br) I think I’d like to order a ___________ one, then, but no stripes. I heard that silver-colored cars hold their value very well. (M-Am) Great, then let’s step into my ___________ and take care of the ___________. We should have your ___________ for you in about ___________ ___________ (W-Am) Robert, have you received your new ___________ ___________? I got mine on Friday. (M-Am) Friday? I still don’t have mine. I have to ask a ___________ guard to open the door for me every day. (W-Am) Maybe you should speak to someone in the security office about issuing you a ___________. (M-Am) You’re right. I’ll go there ___________ ___________. (M-Br) How would you like ___________ ___________today? Would you like just a trim, or would you like to try a ___________ ___________? (W-Br) I’d like to try a new shorter style, like this ___________ in this (M-Am) Hey, Vicki. Have you had any ___________ using your computer this morning? I can’t log on to mine. (W-Am) Our ___________ expired last night. You have to go to the technical ___________ ___________to have a new one set up. ___________. Do you think you can make my hair look like this? (M-Br) No problem. I’ve just ___________ a ___________ ___________ in Paris on short hairstyles, and that was one of the ones we learned. (M-Am) OK… that’s down on the first floor by the ___________ ___________, right? (W-Am) It’s on the first floor, but you need to turn left at the ___________ ___________and go all the way down that hallway. It’s right next to the ___________ ___________."
+            }
+          ],
+          "correctAnswer": "C"
+        }
+      ]
+    }
+  ],
+  "theoryCount": 1,
+  "exerciseSetCount": 2,
+  "totalQuestions": 60
+}

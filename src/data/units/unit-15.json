@@ -1,0 +1,738 @@
+{
+  "id": "unit-15",
+  "lessonNumber": 15,
+  "title": "LESSON 15 – PART 3: GIỚI THIỆU VÀ HƯỚNG DẪN CÁCH LÀM BÀI",
+  "shortTitle": "Part 3: 4 Phương pháp làm bài & Power Listening",
+  "skill": "listening",
+  "part": "Part 3",
+  "pageRange": "191–200",
+  "description": "Cấu trúc TOEIC Listening Part 3 (39 câu / 13 hội thoại), 4 cấp độ paraphrasing và luyện tập Track 51–74 có đáp án chuẩn.",
+  "tracks": [
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69,
+    70,
+    71,
+    72,
+    73,
+    74
+  ],
+  "theory": [
+    {
+      "id": "u15-th-1",
+      "title": "I. Cấu trúc Part 3 & 4 Cấp độ chọn đáp án đúng",
+      "badge": "Chiến thuật",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "TOEIC Listening Part 3 gồm 39 câu hỏi (Q32–70) tương ứng 13 đoạn hội thoại giữa 2 hoặc 3 người (3 câu/đoạn). Nội dung hội thoại không in trên đề và chỉ nghe 1 lần duy nhất."
+        },
+        {
+          "type": "list",
+          "heading": "4 trường hợp đáp án trong Part 3",
+          "items": [
+            "a. Trường hợp đơn giản: Đáp án đúng chứa từ khóa (keywords) giống hệt từ xuất hiện trong audio.",
+            "b. Trường hợp đồng nghĩa (Phổ biến nhất): Đáp án đúng paraphrase từ trong audio (VD: repair -> fix, purchase -> buy, schedule -> arrange).",
+            "c. Trường hợp tổng hợp chủ đề: Suy luận địa điểm/nghề nghiệp từ nhóm từ khóa (VD: menu, waiter, table -> restaurant).",
+            "d. Trường hợp hiểu ý cả câu/đoạn (Khó nhất): Cần nắm ý định/hàm ý của người nói thay vì bắt từng từ đơn lẻ."
+          ]
+        },
+        {
+          "type": "example",
+          "heading": "Ví dụ mẫu (Trang 191)",
+          "text": "W: Did you hear that Joe Cooper is going to be interviewed for the evening news?\nM: Yes. It's so exciting to have an engineer from our company on TV! Do you know when it is?\nW: I heard they're interviewing him on Tuesday, but it won't be broadcast until Thursday.\nM: Thanks. I'll have to remember to watch it when I get home that night.\n→ 1. Discussing: (C) An interview | 2. Broadcast: (B) On Thursday | 3. Man plans to do: (D) Watch a program."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "u15-methods",
+      "title": "II. Luyện tập 4 dạng câu hỏi Part 3 (Track 51–64)",
+      "subtitle": "0 câu · Mỗi hội thoại có nút phát Track riêng & đáp án chuẩn",
+      "kind": "part3",
+      "tracks": [
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64
+      ],
+      "instructions": "Bấm phát Track tương ứng ở từng nhóm câu hỏi, đọc trước câu hỏi và chọn A/B/C/D.",
+      "questions": []
+    },
+    {
+      "id": "u15-power",
+      "title": "IV. Power Listening Part 3 (Track 65–74)",
+      "subtitle": "24 câu (10 hội thoại) · Đáp án chuẩn tự động chấm",
+      "kind": "part3",
+      "tracks": [
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73,
+        74
+      ],
+      "instructions": "Đọc trước 3 câu hỏi của mỗi hội thoại rồi bấm phát Track để làm bài.",
+      "questions": [
+        {
+          "id": "u15-t65-q1-1",
+          "number": 1,
+          "prompt": "What are the speakers discussing?",
+          "options": [
+            {
+              "label": "A",
+              "text": "A recent vacation"
+            },
+            {
+              "label": "B",
+              "text": "An art class"
+            },
+            {
+              "label": "C",
+              "text": "Plans for the weekend"
+            },
+            {
+              "label": "D",
+              "text": "Their work schedules"
+            }
+          ],
+          "correctAnswer": "C",
+          "track": 65,
+          "groupLabel": "Hội thoại — Track 65"
+        },
+        {
+          "id": "u15-t65-q2-2",
+          "number": 2,
+          "prompt": "Who is visiting Kyoko?",
+          "options": [
+            {
+              "label": "A",
+              "text": "Her sister"
+            },
+            {
+              "label": "B",
+              "text": "Her daughter"
+            },
+            {
+              "label": "C",
+              "text": "Her mother"
+            },
+            {
+              "label": "D",
+              "text": "Her aunt"
+            }
+          ],
+          "correctAnswer": "A",
+          "track": 65,
+          "groupLabel": "Hội thoại — Track 65"
+        },
+        {
+          "id": "u15-t65-q3-3",
+          "number": 3,
+          "prompt": "What did Ann do last week?",
+          "options": [
+            {
+              "label": "A",
+              "text": "She visited a museum"
+            },
+            {
+              "label": "B",
+              "text": "She worked overtime"
+            },
+            {
+              "label": "C",
+              "text": "She saw a play"
+            },
+            {
+              "label": "D",
+              "text": "She went biking"
+            }
+          ],
+          "correctAnswer": "A",
+          "track": 65,
+          "groupLabel": "Hội thoại — Track 65"
+        },
+        {
+          "id": "u15-t66-q4-1",
+          "number": 4,
+          "prompt": "What does the woman ask for?",
+          "options": [
+            {
+              "label": "A",
+              "text": "A ride home"
+            },
+            {
+              "label": "B",
+              "text": "A bus schedule"
+            },
+            {
+              "label": "C",
+              "text": "An umbrella"
+            },
+            {
+              "label": "D",
+              "text": "Advice about a car"
+            }
+          ],
+          "correctAnswer": "A",
+          "track": 66,
+          "groupLabel": "Hội thoại — Track 66"
+        },
+        {
+          "id": "u15-t66-q5-2",
+          "number": 5,
+          "prompt": "Where does the man need to go at three o’clock?",
+          "options": [
+            {
+              "label": "A",
+              "text": "To the bus stop"
+            },
+            {
+              "label": "B",
+              "text": "To the train station"
+            },
+            {
+              "label": "C",
+              "text": "To the auto shop"
+            },
+            {
+              "label": "D",
+              "text": "To the dentist’s office"
+            }
+          ],
+          "correctAnswer": "D",
+          "track": 66,
+          "groupLabel": "Hội thoại — Track 66"
+        },
+        {
+          "id": "u15-t66-q6-3",
+          "number": 6,
+          "prompt": "What does the man say about the weather?",
+          "options": [
+            {
+              "label": "A",
+              "text": "It is cold"
+            },
+            {
+              "label": "B",
+              "text": "It is raining"
+            },
+            {
+              "label": "C",
+              "text": "It is windy"
+            },
+            {
+              "label": "D",
+              "text": "It is sunny"
+            }
+          ],
+          "correctAnswer": "D",
+          "track": 66,
+          "groupLabel": "Hội thoại — Track 66"
+        },
+        {
+          "id": "u15-t67-q7-1",
+          "number": 7,
+          "prompt": "Where does this conversation probably take place?",
+          "options": [
+            {
+              "label": "A",
+              "text": "In a restaurant"
+            },
+            {
+              "label": "B",
+              "text": "In a hotel"
+            },
+            {
+              "label": "C",
+              "text": "In an airport"
+            },
+            {
+              "label": "D",
+              "text": "In a supermarket"
+            }
+          ],
+          "correctAnswer": "B",
+          "track": 67,
+          "groupLabel": "Hội thoại — Track 67"
+        },
+        {
+          "id": "u15-t67-q8-2",
+          "number": 8,
+          "prompt": "Why did the man contact the woman?",
+          "options": [
+            {
+              "label": "A",
+              "text": "To inquire about an order"
+            },
+            {
+              "label": "B",
+              "text": "To request a receipt"
+            },
+            {
+              "label": "C",
+              "text": "To buy a ticket"
+            },
+            {
+              "label": "D",
+              "text": "To make a reservation"
+            }
+          ],
+          "correctAnswer": "A",
+          "track": 67,
+          "groupLabel": "Hội thoại — Track 67"
+        },
+        {
+          "id": "u15-t67-q9-3",
+          "number": 9,
+          "prompt": "Why is the man in hurry?",
+          "options": [
+            {
+              "label": "A",
+              "text": "A restaurant is about to close"
+            },
+            {
+              "label": "B",
+              "text": "He is late for a business lunch"
+            },
+            {
+              "label": "C",
+              "text": "He has to catch a plane"
+            },
+            {
+              "label": "D",
+              "text": "A bus tour will begin soon"
+            }
+          ],
+          "correctAnswer": "C",
+          "track": 67,
+          "groupLabel": "Hội thoại — Track 67"
+        },
+        {
+          "id": "u15-t68-q10-1",
+          "number": 10,
+          "prompt": "Where does this conversation probably take place?",
+          "options": [
+            {
+              "label": "A",
+              "text": "In an office"
+            },
+            {
+              "label": "B",
+              "text": "In an apartment"
+            },
+            {
+              "label": "C",
+              "text": "In a clothing store"
+            },
+            {
+              "label": "D",
+              "text": "In a furniture store"
+            }
+          ],
+          "correctAnswer": "D",
+          "track": 68,
+          "groupLabel": "Hội thoại — Track 68"
+        },
+        {
+          "id": "u15-t68-q11-2",
+          "number": 11,
+          "prompt": "What is the woman most concerned about ?",
+          "options": [
+            {
+              "label": "A",
+              "text": "The cost of an item"
+            },
+            {
+              "label": "B",
+              "text": "The size of an office"
+            },
+            {
+              "label": "C",
+              "text": "The design of a machine"
+            },
+            {
+              "label": "D",
+              "text": "The selection of items"
+            }
+          ],
+          "correctAnswer": "A",
+          "track": 68,
+          "groupLabel": "Hội thoại — Track 68"
+        },
+        {
+          "id": "u15-t68-q12-3",
+          "number": 12,
+          "prompt": "What will the man probably do next?",
+          "options": [
+            {
+              "label": "A",
+              "text": "Sell a desk"
+            },
+            {
+              "label": "B",
+              "text": "Get a catalog"
+            },
+            {
+              "label": "C",
+              "text": "Select a model"
+            },
+            {
+              "label": "D",
+              "text": "Write an order"
+            }
+          ],
+          "correctAnswer": "B",
+          "track": 68,
+          "groupLabel": "Hội thoại — Track 68"
+        },
+        {
+          "id": "u15-t69-q13-1",
+          "number": 13,
+          "prompt": "How long is the man’s presentation expected to last?",
+          "options": [
+            {
+              "label": "A",
+              "text": "Half an hour"
+            },
+            {
+              "label": "B",
+              "text": "One hour"
+            },
+            {
+              "label": "C",
+              "text": "Two hours"
+            },
+            {
+              "label": "D",
+              "text": "Three hours"
+            }
+          ],
+          "correctAnswer": "C",
+          "track": 69,
+          "groupLabel": "Hội thoại — Track 69"
+        },
+        {
+          "id": "u15-t69-q14-2",
+          "number": 14,
+          "prompt": "What problem does the man mention ?",
+          "options": [
+            {
+              "label": "A",
+              "text": "The printer is broken"
+            },
+            {
+              "label": "B",
+              "text": "Some slides are missing"
+            },
+            {
+              "label": "C",
+              "text": "The meeting room is small"
+            },
+            {
+              "label": "D",
+              "text": "His presentation has been postponed"
+            }
+          ],
+          "correctAnswer": "A",
+          "track": 69,
+          "groupLabel": "Hội thoại — Track 69"
+        },
+        {
+          "id": "u15-t69-q15-3",
+          "number": 15,
+          "prompt": "What does the woman suggest?",
+          "options": [
+            {
+              "label": "A",
+              "text": "Making an extra copies"
+            },
+            {
+              "label": "B",
+              "text": "Asking a coworker for help"
+            },
+            {
+              "label": "C",
+              "text": "Beginning a presentation early"
+            },
+            {
+              "label": "D",
+              "text": "Changing a meet room"
+            }
+          ],
+          "correctAnswer": "B",
+          "track": 69,
+          "groupLabel": "Hội thoại — Track 69"
+        },
+        {
+          "id": "u15-t70-q16-1",
+          "number": 16,
+          "prompt": "What is the woman’s problem?",
+          "options": [
+            {
+              "label": "A",
+              "text": "She lost the luggage"
+            },
+            {
+              "label": "B",
+              "text": "She missed a flight"
+            },
+            {
+              "label": "C",
+              "text": "She forgot her airplane ticket"
+            },
+            {
+              "label": "D",
+              "text": "She doesn’t know where the gate is"
+            }
+          ],
+          "correctAnswer": "B",
+          "track": 70,
+          "groupLabel": "Hội thoại — Track 70"
+        },
+        {
+          "id": "u15-t70-q17-2",
+          "number": 17,
+          "prompt": "Where is the woman’s final destination ?",
+          "options": [
+            {
+              "label": "A",
+              "text": "Chicago"
+            },
+            {
+              "label": "B",
+              "text": "New York"
+            },
+            {
+              "label": "C",
+              "text": "Los Angeles"
+            },
+            {
+              "label": "D",
+              "text": "San Francisco"
+            }
+          ],
+          "correctAnswer": "C",
+          "track": 70,
+          "groupLabel": "Hội thoại — Track 70"
+        },
+        {
+          "id": "u15-t70-q18-3",
+          "number": 18,
+          "prompt": "What does the man tell the woman to do?",
+          "options": [
+            {
+              "label": "A",
+              "text": "Present her identification"
+            },
+            {
+              "label": "B",
+              "text": "Call a travel agent"
+            },
+            {
+              "label": "C",
+              "text": "Check her luggage"
+            },
+            {
+              "label": "D",
+              "text": "Go to an airport gate"
+            }
+          ],
+          "correctAnswer": "D",
+          "track": 70,
+          "groupLabel": "Hội thoại — Track 70"
+        },
+        {
+          "id": "u15-t71-q19-1",
+          "number": 19,
+          "prompt": "Where did Flora stay in Valencia?",
+          "options": [
+            {
+              "label": "A",
+              "text": "In a hotel"
+            },
+            {
+              "label": "B",
+              "text": "At a friend’s house"
+            },
+            {
+              "label": "C",
+              "text": "With relative"
+            },
+            {
+              "label": "D",
+              "text": "At a campsite"
+            }
+          ],
+          "correctAnswer": "A",
+          "track": 71,
+          "groupLabel": "Hội thoại — Track 71"
+        },
+        {
+          "id": "u15-t71-q20-2",
+          "number": 20,
+          "prompt": "When did the man go to Valencia?",
+          "options": [
+            {
+              "label": "A",
+              "text": "Last week"
+            },
+            {
+              "label": "B",
+              "text": "Two weeks ago"
+            },
+            {
+              "label": "C",
+              "text": "Last year"
+            },
+            {
+              "label": "D",
+              "text": "Two years ago"
+            }
+          ],
+          "correctAnswer": "C",
+          "track": 71,
+          "groupLabel": "Hội thoại — Track 71"
+        },
+        {
+          "id": "u15-t71-q21-3",
+          "number": 21,
+          "prompt": "How did Flora mainly spend her vacation?",
+          "options": [
+            {
+              "label": "A",
+              "text": "Trying new restaurants"
+            },
+            {
+              "label": "B",
+              "text": "Relaxing on a beach"
+            },
+            {
+              "label": "C",
+              "text": "Shopping in stores"
+            },
+            {
+              "label": "D",
+              "text": "Visiting her family"
+            }
+          ],
+          "correctAnswer": "B",
+          "track": 71,
+          "groupLabel": "Hội thoại — Track 71"
+        },
+        {
+          "id": "u15-t72-q22-1",
+          "number": 22,
+          "prompt": "What is the woman looking for?",
+          "options": [
+            {
+              "label": "A",
+              "text": "A book"
+            },
+            {
+              "label": "B",
+              "text": "A set of shelves"
+            },
+            {
+              "label": "C",
+              "text": "A new table"
+            },
+            {
+              "label": "D",
+              "text": "A pair of glasses"
+            }
+          ],
+          "correctAnswer": "D",
+          "track": 72,
+          "groupLabel": "Hội thoại — Track 72"
+        },
+        {
+          "id": "u15-t72-q23-2",
+          "number": 23,
+          "prompt": "What does the man say he will do ?",
+          "options": [
+            {
+              "label": "A",
+              "text": "Order the item"
+            },
+            {
+              "label": "B",
+              "text": "Repair the item"
+            },
+            {
+              "label": "C",
+              "text": "Look for the item"
+            },
+            {
+              "label": "D",
+              "text": "Replace the item"
+            }
+          ],
+          "correctAnswer": "C",
+          "track": 72,
+          "groupLabel": "Hội thoại — Track 72"
+        },
+        {
+          "id": "u15-t72-q24-3",
+          "number": 24,
+          "prompt": "Where does this conversation probably take place?",
+          "options": [
+            {
+              "label": "A",
+              "text": "In a library"
+            },
+            {
+              "label": "B",
+              "text": "In a furniture"
+            },
+            {
+              "label": "C",
+              "text": "In a classroom"
+            },
+            {
+              "label": "D",
+              "text": "In a doctor’s office"
+            }
+          ],
+          "correctAnswer": "A",
+          "track": 72,
+          "groupLabel": "Hội thoại — Track 72"
+        }
+      ]
+    }
+  ],
+  "theoryCount": 1,
+  "exerciseSetCount": 2,
+  "totalQuestions": 24
+}

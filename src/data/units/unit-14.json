@@ -1,0 +1,2615 @@
+{
+  "id": "unit-14",
+  "lessonNumber": 14,
+  "title": "LESSON 14 – HƯỚNG DẪN LÀM ĐỀ THI ĐỌC (ETS TEST 2)",
+  "shortTitle": "Full Reading Test: ETS 2020 Test 2 (Part 5–6–7)",
+  "skill": "reading",
+  "part": "Part 5-6-7",
+  "pageRange": "162–190",
+  "description": "Chiến thuật phân bổ 75 phút phòng thi và luyện trọn bộ 100 câu Reading ETS 2020 Test 2 (Part 5, Part 6, Part 7) tự động chấm điểm.",
+  "tracks": [],
+  "theory": [
+    {
+      "id": "u14-th-1",
+      "title": "Chiến thuật phân bổ 75 phút cho bài thi Reading (100 câu)",
+      "badge": "Quản lý thời gian",
+      "blocks": [
+        {
+          "type": "table",
+          "heading": "Khung thời gian chuẩn mục tiêu TOEIC 450–650+",
+          "headers": [
+            "Phần thi",
+            "Số câu",
+            "Thời gian khuyến nghị",
+            "Chiến thuật"
+          ],
+          "rows": [
+            [
+              "Part 5",
+              "30 câu (Q101–130)",
+              "10–12 phút (~20s/câu)",
+              "Làm nhanh câu ngữ pháp/từ loại trước, không sa đà câu từ vựng lạ"
+            ],
+            [
+              "Part 6",
+              "16 câu (Q131–146)",
+              "8 phút (~2 phút/đoạn)",
+              "Đọc lướt mạch văn, kiểm tra ngữ cảnh câu trước/sau chỗ trống"
+            ],
+            [
+              "Part 7 (Đoạn đơn)",
+              "29 câu (Q147–175)",
+              "25–28 phút",
+              "Làm chắc các đoạn ngắn (vé, tin nhắn, thông báo, email ngắn)"
+            ],
+            [
+              "Part 7 (Đoạn đôi/ba)",
+              "25 câu (Q176–200)",
+              "25–27 phút",
+              "Tìm câu hỏi chi tiết làm trước, câu suy luận/liên kết làm sau"
+            ]
+          ]
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "u14-p5",
+      "title": "ETS 2020 Test 2 — Part 5 (Q101–130)",
+      "subtitle": "28 câu ngữ pháp & từ vựng",
+      "kind": "part5",
+      "questions": [
+        {
+          "id": "u14-p5-q101-1",
+          "number": 101,
+          "prompt": "The new interns have been very mindful of _____ parking regulations.",
+          "options": [
+            {
+              "label": "A",
+              "text": "theirs"
+            },
+            {
+              "label": "B",
+              "text": "ours"
+            },
+            {
+              "label": "C",
+              "text": "our"
+            },
+            {
+              "label": "D",
+              "text": "they"
+            }
+          ],
+          "correctAnswer": "C"
+        },
+        {
+          "id": "u14-p5-q102-2",
+          "number": 102,
+          "prompt": "To help the arts center improve its programming, please indicate which aspect of the workshop was most _____.",
+          "options": [
+            {
+              "label": "A",
+              "text": "informative"
+            },
+            {
+              "label": "B",
+              "text": "primary"
+            },
+            {
+              "label": "C",
+              "text": "enthusiastic"
+            },
+            {
+              "label": "D",
+              "text": "financial"
+            }
+          ],
+          "correctAnswer": "A"
+        },
+        {
+          "id": "u14-p5-q103-3",
+          "number": 103,
+          "prompt": "Mr. Gupta explained the _____ of the upgraded customer database to the sales team.",
+          "options": [
+            {
+              "label": "A",
+              "text": "beneficial"
+            },
+            {
+              "label": "B",
+              "text": "benefits"
+            },
+            {
+              "label": "C",
+              "text": "benefited"
+            },
+            {
+              "label": "D",
+              "text": "benefiting"
+            }
+          ],
+          "correctAnswer": "B"
+        },
+        {
+          "id": "u14-p5-q104-4",
+          "number": 104,
+          "prompt": "Buses leaving the city terminal were delayed due to icy conditions _____ the roads.",
+          "options": [
+            {
+              "label": "A",
+              "text": "on"
+            },
+            {
+              "label": "B",
+              "text": "out"
+            },
+            {
+              "label": "C",
+              "text": "from"
+            },
+            {
+              "label": "D",
+              "text": "until"
+            }
+          ],
+          "correctAnswer": "A"
+        },
+        {
+          "id": "u14-p5-q105-5",
+          "number": 105,
+          "prompt": "If you have recently _____ a digital camera and want to learn how to use it, this course is for you.",
+          "options": [
+            {
+              "label": "A",
+              "text": "purchased"
+            },
+            {
+              "label": "B",
+              "text": "purchase"
+            },
+            {
+              "label": "C",
+              "text": "purchasing"
+            },
+            {
+              "label": "D",
+              "text": "to purchase"
+            }
+          ],
+          "correctAnswer": "A"
+        },
+        {
+          "id": "u14-p5-q106-6",
+          "number": 106,
+          "prompt": "The upcoming _____ of Tantino Airport will ease congestion and modernize guest accommodations.",
+          "options": [
+            {
+              "label": "A",
+              "text": "performance"
+            },
+            {
+              "label": "B",
+              "text": "supplement"
+            },
+            {
+              "label": "C",
+              "text": "deadline"
+            },
+            {
+              "label": "D",
+              "text": "renovation"
+            }
+          ],
+          "correctAnswer": "D"
+        },
+        {
+          "id": "u14-p5-q107-7",
+          "number": 107,
+          "prompt": "The study showed that customers aged 35 to 44 paid with a Sonoka credit card ___ than customers in any other age-group.",
+          "options": [
+            {
+              "label": "A",
+              "text": "frequently"
+            },
+            {
+              "label": "B",
+              "text": "frequent"
+            },
+            {
+              "label": "C",
+              "text": "more frequently"
+            },
+            {
+              "label": "D",
+              "text": "frequency"
+            }
+          ],
+          "correctAnswer": "C"
+        },
+        {
+          "id": "u14-p5-q108-8",
+          "number": 108,
+          "prompt": "You need to _____ a business plan before your loan application can be processed.",
+          "options": [
+            {
+              "label": "A",
+              "text": "donate"
+            },
+            {
+              "label": "B",
+              "text": "request"
+            },
+            {
+              "label": "C",
+              "text": "confess"
+            },
+            {
+              "label": "D",
+              "text": "submit"
+            }
+          ],
+          "correctAnswer": "D"
+        },
+        {
+          "id": "u14-p5-q109-9",
+          "number": 109,
+          "prompt": "The hotel’s _____ shuttle bus will take guests to Hong Kong's major landmarks.",
+          "options": [
+            {
+              "label": "A",
+              "text": "compliments"
+            },
+            {
+              "label": "B",
+              "text": "complimentary"
+            },
+            {
+              "label": "C",
+              "text": "compliment"
+            },
+            {
+              "label": "D",
+              "text": "complimenting"
+            }
+          ],
+          "correctAnswer": "B"
+        },
+        {
+          "id": "u14-p5-q110-10",
+          "number": 110,
+          "prompt": "_____ months of work to sell the Apton Building, the realtor finally succeeded last week.",
+          "options": [
+            {
+              "label": "A",
+              "text": "Besides"
+            },
+            {
+              "label": "B",
+              "text": "After"
+            },
+            {
+              "label": "C",
+              "text": "Still"
+            },
+            {
+              "label": "D",
+              "text": "For"
+            }
+          ],
+          "correctAnswer": ""
+        },
+        {
+          "id": "u14-p5-q111-11",
+          "number": 111,
+          "prompt": "We will review all four custodial— service bids and choose _____ that suits our needs.",
+          "options": [
+            {
+              "label": "A",
+              "text": "some"
+            },
+            {
+              "label": "B",
+              "text": "one"
+            },
+            {
+              "label": "C",
+              "text": "others"
+            },
+            {
+              "label": "D",
+              "text": "either"
+            }
+          ],
+          "correctAnswer": "B"
+        },
+        {
+          "id": "u14-p5-q112-12",
+          "number": 112,
+          "prompt": "The client asked for _____ to the images in the advertising text.",
+          "options": [
+            {
+              "label": "A",
+              "text": "standards"
+            },
+            {
+              "label": "B",
+              "text": "drawings"
+            },
+            {
+              "label": "C",
+              "text": "revisions"
+            },
+            {
+              "label": "D",
+              "text": "duplications"
+            }
+          ],
+          "correctAnswer": "C"
+        },
+        {
+          "id": "u14-p5-q113-13",
+          "number": 113,
+          "prompt": "Please be advised _____ we have had to cancel your order because of a difficulty with our shipping agent.",
+          "options": [
+            {
+              "label": "A",
+              "text": "that"
+            },
+            {
+              "label": "B",
+              "text": "of"
+            },
+            {
+              "label": "C",
+              "text": "whether"
+            },
+            {
+              "label": "D",
+              "text": "between"
+            }
+          ],
+          "correctAnswer": "A"
+        },
+        {
+          "id": "u14-p5-q114-14",
+          "number": 114,
+          "prompt": "Tin Creek Corporation _____-- that its paper towels are the most absorbent on the market.",
+          "options": [
+            {
+              "label": "A",
+              "text": "obtains"
+            },
+            {
+              "label": "B",
+              "text": "competes"
+            },
+            {
+              "label": "C",
+              "text": "inquires"
+            },
+            {
+              "label": "D",
+              "text": "claims"
+            }
+          ],
+          "correctAnswer": "D"
+        },
+        {
+          "id": "u14-p5-q115-15",
+          "number": 115,
+          "prompt": "KCLN Associates will enter into a business _____-- with the contractor as soon as some of the terms are renegotiated.",
+          "options": [
+            {
+              "label": "A",
+              "text": "agreed"
+            },
+            {
+              "label": "B",
+              "text": "agreement"
+            },
+            {
+              "label": "C",
+              "text": "agreeable"
+            },
+            {
+              "label": "D",
+              "text": "agreeing"
+            }
+          ],
+          "correctAnswer": "B"
+        },
+        {
+          "id": "u14-p5-q116-16",
+          "number": 116,
+          "prompt": "_____ registering for online banking is not required, we strongly recommend it to all of our customers.",
+          "options": [
+            {
+              "label": "A",
+              "text": "Although"
+            },
+            {
+              "label": "B",
+              "text": "Instead"
+            },
+            {
+              "label": "C",
+              "text": "Regardless"
+            },
+            {
+              "label": "D",
+              "text": "Despite"
+            }
+          ],
+          "correctAnswer": "A"
+        },
+        {
+          "id": "u14-p5-q117-17",
+          "number": 117,
+          "prompt": "Viewers can easily _____ to the main character in the popular television series 118. Fairlawn Medical Clinic offers a full _____-- of services as part of its Autumn Mystery.",
+          "options": [
+            {
+              "label": "A",
+              "text": "related"
+            },
+            {
+              "label": "B",
+              "text": "relatable"
+            },
+            {
+              "label": "C",
+              "text": "relating"
+            },
+            {
+              "label": "D",
+              "text": "relate community wellness programs. A. center B. surplus C. range D. type"
+            }
+          ],
+          "correctAnswer": ""
+        },
+        {
+          "id": "u14-p5-q119-18",
+          "number": 119,
+          "prompt": "The rear entrance to RC Bank will be closed for repairs and not _____-- next Monday.",
+          "options": [
+            {
+              "label": "A",
+              "text": "accessible"
+            },
+            {
+              "label": "B",
+              "text": "accessing"
+            },
+            {
+              "label": "C",
+              "text": "access"
+            },
+            {
+              "label": "D",
+              "text": "accesses"
+            }
+          ],
+          "correctAnswer": "A"
+        },
+        {
+          "id": "u14-p5-q120-19",
+          "number": 120,
+          "prompt": "Mr. Carson wants to see Carson audio products _____-- even in remote regions of the world.",
+          "options": [
+            {
+              "label": "A",
+              "text": "decidedly"
+            },
+            {
+              "label": "B",
+              "text": "furthermore"
+            },
+            {
+              "label": "C",
+              "text": "rather"
+            },
+            {
+              "label": "D",
+              "text": "everywhere"
+            }
+          ],
+          "correctAnswer": "D"
+        },
+        {
+          "id": "u14-p5-q121-20",
+          "number": 121,
+          "prompt": "We can buy office _____-- such as desks and printers from any of our company’s approved vendors.",
+          "options": [
+            {
+              "label": "A",
+              "text": "equip"
+            },
+            {
+              "label": "B",
+              "text": "equipping"
+            },
+            {
+              "label": "C",
+              "text": "equipment"
+            },
+            {
+              "label": "D",
+              "text": "equipped"
+            }
+          ],
+          "correctAnswer": "C"
+        },
+        {
+          "id": "u14-p5-q122-21",
+          "number": 122,
+          "prompt": "When taking a book order, agents must record the customer's name and the _____-- price of each item.",
+          "options": [
+            {
+              "label": "A",
+              "text": "assembled"
+            },
+            {
+              "label": "B",
+              "text": "listed"
+            },
+            {
+              "label": "C",
+              "text": "addressed"
+            },
+            {
+              "label": "D",
+              "text": "earned"
+            }
+          ],
+          "correctAnswer": "B"
+        },
+        {
+          "id": "u14-p5-q123-22",
+          "number": 123,
+          "prompt": "The building will be furnished _____-- - the supervisors do their inspection.",
+          "options": [
+            {
+              "label": "A",
+              "text": "with"
+            },
+            {
+              "label": "B",
+              "text": "these"
+            },
+            {
+              "label": "C",
+              "text": "once"
+            },
+            {
+              "label": "D",
+              "text": "just"
+            }
+          ],
+          "correctAnswer": "C"
+        },
+        {
+          "id": "u14-p5-q124-23",
+          "number": 124,
+          "prompt": "In a strong display of confidence, the firm's board of directors _____--- approved the merger.",
+          "options": [
+            {
+              "label": "A",
+              "text": "superficially"
+            },
+            {
+              "label": "B",
+              "text": "regularly"
+            },
+            {
+              "label": "C",
+              "text": "magnificently"
+            },
+            {
+              "label": "D",
+              "text": "unanimously"
+            }
+          ],
+          "correctAnswer": "D"
+        },
+        {
+          "id": "u14-p5-q125-24",
+          "number": 125,
+          "prompt": "When recently _____-- residents of Mill Creek Park said that street disrepair is the issue that concerns them most.",
+          "options": [
+            {
+              "label": "A",
+              "text": "poll 126. Ms. Rivera agreed to work on the holiday _____-- Mr. Grant could attend the conference. A. considering"
+            },
+            {
+              "label": "B",
+              "text": "polls"
+            },
+            {
+              "label": "C",
+              "text": "pollster"
+            },
+            {
+              "label": "D",
+              "text": "polled B. so that C. as if D. wherever"
+            }
+          ],
+          "correctAnswer": ""
+        },
+        {
+          "id": "u14-p5-q127-25",
+          "number": 127,
+          "prompt": "The clerk collects packages from each department twice a day and takes them to the mail room _____--",
+          "options": [
+            {
+              "label": "A",
+              "text": "throughout"
+            },
+            {
+              "label": "B",
+              "text": "all along"
+            },
+            {
+              "label": "C",
+              "text": "too much"
+            },
+            {
+              "label": "D",
+              "text": "downstairs"
+            }
+          ],
+          "correctAnswer": "D"
+        },
+        {
+          "id": "u14-p5-q128-26",
+          "number": 128,
+          "prompt": "Please inform Ms. Erwin of any complaints _____-- those already discussed in today’s meeting.",
+          "options": [
+            {
+              "label": "A",
+              "text": "beyond"
+            },
+            {
+              "label": "B",
+              "text": "between"
+            },
+            {
+              "label": "C",
+              "text": "during"
+            },
+            {
+              "label": "D",
+              "text": "against"
+            }
+          ],
+          "correctAnswer": "A"
+        },
+        {
+          "id": "u14-p5-q129-27",
+          "number": 129,
+          "prompt": "The Tonsin Writers League is a reputable organization with highly _____-- members.",
+          "options": [
+            {
+              "label": "A",
+              "text": "accomplishes"
+            },
+            {
+              "label": "B",
+              "text": "accomplishment"
+            },
+            {
+              "label": "C",
+              "text": "accomplished"
+            },
+            {
+              "label": "D",
+              "text": "accomplish"
+            }
+          ],
+          "correctAnswer": "C"
+        },
+        {
+          "id": "u14-p5-q130-28",
+          "number": 130,
+          "prompt": "As Mr. Nakata’s assistant, Ms. Bain is in charge of _____-- him on the latest financial news.",
+          "options": [
+            {
+              "label": "A",
+              "text": "discussing"
+            },
+            {
+              "label": "B",
+              "text": "briefing"
+            },
+            {
+              "label": "C",
+              "text": "resuming"
+            },
+            {
+              "label": "D",
+              "text": "narrating"
+            }
+          ],
+          "correctAnswer": "B"
+        }
+      ]
+    },
+    {
+      "id": "u14-p6",
+      "title": "ETS 2020 Test 2 — Part 6 (Q131–146)",
+      "subtitle": "4 đoạn văn · 16 câu hỏi điền từ",
+      "kind": "part6",
+      "instructions": "Đọc kỹ ngữ cảnh đoạn văn bên trái và chọn đáp án phù hợp cho các câu hỏi bên phải.",
+      "passages": [
+        {
+          "id": "u14-p6-p1",
+          "title": "Đoạn văn 1 (Questions 131–134)",
+          "questionRange": "Q131–134",
+          "content": "To:             Bai Chang \nFrom:        customerservice@sprtech.com \nDate:         September 28 \nSubject:    Order 255646 \nDear Ms. Chang: \nThank you for your purchase on September 27. Your package has shipped and is due to \narrive on October 1. _____(131). Simply visit www.sprtech.com/shipping/status, enter \nyour order number, and press “Search.” \nWhen you receive your package, we _____ (132) you to take a short survey at \nwww.sprtech.com/survey. It is through customer feedback that we are _____ (133) to \nmonitor our level of service. Upon _____ (134) of the survey, you will receive a 10% \ndiscount toward your next order. \nSprtech.com Customer Service",
+          "images": []
+        },
+        {
+          "id": "u14-p6-p2",
+          "title": "Đoạn văn 2 (Questions 135–138)",
+          "questionRange": "Q135–138",
+          "content": "Conference Room 120 can be booked for meetings and conference calls. First, make a \nreservation request online at www.gzpoffice.com/confroom. When your request _____ \n(135), the system automatically checks for availability. Your request will be accepted if \nno other event is scheduled at that time. The system will then immediately send you an e-\nmail message to _____ (136) your reservation. However, if another meeting is scheduled \nthat conflicts with yours, you will be notified that the request has been declined. _____ \n(137). It is therefore _____ (138) that you schedule your event well ahead of time. This \nway, if a given time slot is already reserved, you will be able to reschedule your meeting.",
+          "images": []
+        },
+        {
+          "id": "u14-p6-p3",
+          "title": "Đoạn văn 3 (Questions 139–142)",
+          "questionRange": "Q139–142",
+          "content": "From: Karel Authier \nTo: Honorato Quinones \nDate: Tuesday, July 18 11 :04 A.M. \nSubject: Voyacon Feature \nDear Mr. Quinones: \nI am delighted to inform you that Voyacon has been selected as one of this year's Code \nTouch Magazine’s Top 25 Emerging Technology Firms. We will be _____(139) your \ncompany in our September issue. This is considered a great honor by our readers, as our \nlist includes only _____ (140) that advance the industry in significant ways. \nAs Voyacon’s founder, could you e-mail us a digital photograph of yourself to use in the \narticle? _____ (141). We would need to receive it _____ (142) August 5. Otherwise, we \nwill use a public-domain photo. \nThanks for your help, and congratulations. \nSincerely, \nKarel Authier",
+          "images": []
+        },
+        {
+          "id": "u14-p6-p4",
+          "title": "Đoạn văn 4 (Questions 143–146)",
+          "questionRange": "Q143–146",
+          "content": "To: All Employees \nFrom: Carmen Phelps, Central City Museum Director \nRe: Special Exhibitions Curator \nDate: November 15 \nTo All Staff, \nPlease note that an advertisement will be placed in this Wednesday's newspaper \nregarding a new position at the Central City Museum. After the _____ (143) of Bloom \nOutside the Box, our recent exhibition showcasing the artwork of local sculptor Leanne \nBloom, the museum board has decided to allocate a new position dedicated to creating \nnew quarterly exhibitions. The position title is Special Exhibitions Curator. The \nsuccessful applicant  _____ (144) work on January 2. \n_____(145). Proven knowledge of local and regional artists is preferred. _____ (146) \nmuseum staff are encouraged to apply. Please contact Liliana Wells at extension 449 with \nquestions. \nThank you. \nCarmen",
+          "images": []
+        }
+      ],
+      "questions": [
+        {
+          "id": "u14-p6-p1-q131-1",
+          "number": 131,
+          "prompt": "Chọn đáp án phù hợp nhất điền vào chỗ trống (131)",
+          "options": [
+            {
+              "label": "A",
+              "text": "You will receive a full refund."
+            },
+            {
+              "label": "B",
+              "text": "A replacement is on back order."
+            },
+            {
+              "label": "C",
+              "text": "Tracking your order is easy."
+            },
+            {
+              "label": "D",
+              "text": "We will answer your question soon."
+            }
+          ],
+          "correctAnswer": "C",
+          "passageId": "u14-p6-p1"
+        },
+        {
+          "id": "u14-p6-p1-q133-2",
+          "number": 133,
+          "prompt": "Chọn đáp án phù hợp nhất điền vào chỗ trống (133)",
+          "options": [
+            {
+              "label": "A",
+              "text": "able"
+            },
+            {
+              "label": "B",
+              "text": "skillful"
+            },
+            {
+              "label": "C",
+              "text": "suitable"
+            },
+            {
+              "label": "D",
+              "text": "equal"
+            }
+          ],
+          "correctAnswer": "C",
+          "passageId": "u14-p6-p1"
+        },
+        {
+          "id": "u14-p6-p1-q132-3",
+          "number": 132,
+          "prompt": "Chọn đáp án phù hợp nhất điền vào chỗ trống (132)",
+          "options": [
+            {
+              "label": "A",
+              "text": "invited"
+            },
+            {
+              "label": "B",
+              "text": "invite"
+            },
+            {
+              "label": "C",
+              "text": "were inviting"
+            },
+            {
+              "label": "D",
+              "text": "have invited"
+            }
+          ],
+          "correctAnswer": "D",
+          "passageId": "u14-p6-p1"
+        },
+        {
+          "id": "u14-p6-p1-q134-4",
+          "number": 134,
+          "prompt": "Chọn đáp án phù hợp nhất điền vào chỗ trống (134)",
+          "options": [
+            {
+              "label": "A",
+              "text": "publication"
+            },
+            {
+              "label": "B",
+              "text": "production"
+            },
+            {
+              "label": "C",
+              "text": "introduction"
+            },
+            {
+              "label": "D",
+              "text": "completion"
+            }
+          ],
+          "correctAnswer": "D",
+          "passageId": "u14-p6-p1"
+        },
+        {
+          "id": "u14-p6-p2-q135-1",
+          "number": 135,
+          "prompt": "Chọn đáp án phù hợp nhất điền vào chỗ trống (135)",
+          "options": [
+            {
+              "label": "A",
+              "text": "is received"
+            },
+            {
+              "label": "B",
+              "text": "receiving"
+            },
+            {
+              "label": "C",
+              "text": "to receive"
+            },
+            {
+              "label": "D",
+              "text": "received"
+            }
+          ],
+          "correctAnswer": "C",
+          "passageId": "u14-p6-p2"
+        },
+        {
+          "id": "u14-p6-p2-q137-2",
+          "number": 137,
+          "prompt": "Chọn đáp án phù hợp nhất điền vào chỗ trống (137)",
+          "options": [
+            {
+              "label": "A",
+              "text": "Thank you for accepting our invitation to the event."
+            },
+            {
+              "label": "B",
+              "text": "Please prepare discussion points before the meeting."
+            },
+            {
+              "label": "C",
+              "text": "Note that reservations are on a first— come, first-served basis."
+            },
+            {
+              "label": "D",
+              "text": "The time of the next meeting will be announced in due course."
+            }
+          ],
+          "correctAnswer": "C",
+          "passageId": "u14-p6-p2"
+        },
+        {
+          "id": "u14-p6-p2-q136-3",
+          "number": 136,
+          "prompt": "Chọn đáp án phù hợp nhất điền vào chỗ trống (136)",
+          "options": [
+            {
+              "label": "A",
+              "text": "move"
+            },
+            {
+              "label": "B",
+              "text": "cancel"
+            },
+            {
+              "label": "C",
+              "text": "change"
+            },
+            {
+              "label": "D",
+              "text": "confirm"
+            }
+          ],
+          "correctAnswer": "D",
+          "passageId": "u14-p6-p2"
+        },
+        {
+          "id": "u14-p6-p2-q138-4",
+          "number": 138,
+          "prompt": "Chọn đáp án phù hợp nhất điền vào chỗ trống (138)",
+          "options": [
+            {
+              "label": "A",
+              "text": "fortunate"
+            },
+            {
+              "label": "B",
+              "text": "advisable"
+            },
+            {
+              "label": "C",
+              "text": "previous"
+            },
+            {
+              "label": "D",
+              "text": "flexible"
+            }
+          ],
+          "correctAnswer": "B",
+          "passageId": "u14-p6-p2"
+        },
+        {
+          "id": "u14-p6-p3-q139-1",
+          "number": 139,
+          "prompt": "Chọn đáp án phù hợp nhất điền vào chỗ trống (139)",
+          "options": [
+            {
+              "label": "A",
+              "text": "profile"
+            },
+            {
+              "label": "B",
+              "text": "profiling"
+            },
+            {
+              "label": "C",
+              "text": "profiles"
+            },
+            {
+              "label": "D",
+              "text": "profiled"
+            }
+          ],
+          "correctAnswer": "B",
+          "passageId": "u14-p6-p3"
+        },
+        {
+          "id": "u14-p6-p3-q141-2",
+          "number": 141,
+          "prompt": "Chọn đáp án phù hợp nhất điền vào chỗ trống (141)",
+          "options": [
+            {
+              "label": "A",
+              "text": "Hundreds of companies were initially considered."
+            },
+            {
+              "label": "B",
+              "text": "We will forward several copies as soon as possible."
+            },
+            {
+              "label": "C",
+              "text": "This is the fifth year we will be publishing this list."
+            },
+            {
+              "label": "D",
+              "text": "It should be a high-resolution, full—color image."
+            }
+          ],
+          "correctAnswer": "D",
+          "passageId": "u14-p6-p3"
+        },
+        {
+          "id": "u14-p6-p3-q140-3",
+          "number": 140,
+          "prompt": "Chọn đáp án phù hợp nhất điền vào chỗ trống (140)",
+          "options": [
+            {
+              "label": "A",
+              "text": "publications"
+            },
+            {
+              "label": "B",
+              "text": "machines"
+            },
+            {
+              "label": "C",
+              "text": "techniques"
+            },
+            {
+              "label": "D",
+              "text": "enterprises"
+            }
+          ],
+          "correctAnswer": "D",
+          "passageId": "u14-p6-p3"
+        },
+        {
+          "id": "u14-p6-p3-q142-4",
+          "number": 142,
+          "prompt": "Chọn đáp án phù hợp nhất điền vào chỗ trống (142)",
+          "options": [
+            {
+              "label": "A",
+              "text": "by"
+            },
+            {
+              "label": "B",
+              "text": "at"
+            },
+            {
+              "label": "C",
+              "text": "within"
+            },
+            {
+              "label": "D",
+              "text": "among"
+            }
+          ],
+          "correctAnswer": "A",
+          "passageId": "u14-p6-p3"
+        },
+        {
+          "id": "u14-p6-p4-q143-1",
+          "number": 143,
+          "prompt": "Chọn đáp án phù hợp nhất điền vào chỗ trống (143)",
+          "options": [
+            {
+              "label": "A",
+              "text": "popularity"
+            },
+            {
+              "label": "B",
+              "text": "winner"
+            },
+            {
+              "label": "C",
+              "text": "goal"
+            },
+            {
+              "label": "D",
+              "text": "awareness"
+            }
+          ],
+          "correctAnswer": "A",
+          "passageId": "u14-p6-p4"
+        },
+        {
+          "id": "u14-p6-p4-q145-2",
+          "number": 145,
+          "prompt": "Chọn đáp án phù hợp nhất điền vào chỗ trống (145)",
+          "options": [
+            {
+              "label": "A",
+              "text": "Board nominations close at the end of the day on Friday."
+            },
+            {
+              "label": "B",
+              "text": "Critic Tony Watanabe gave the exhibition a five—star review."
+            },
+            {
+              "label": "C",
+              "text": "The position requires extensive experience."
+            },
+            {
+              "label": "D",
+              "text": "We look forward to hosting this event."
+            }
+          ],
+          "correctAnswer": "C",
+          "passageId": "u14-p6-p4"
+        },
+        {
+          "id": "u14-p6-p4-q144-3",
+          "number": 144,
+          "prompt": "Chọn đáp án phù hợp nhất điền vào chỗ trống (144)",
+          "options": [
+            {
+              "label": "A",
+              "text": "started"
+            },
+            {
+              "label": "B",
+              "text": "will start"
+            },
+            {
+              "label": "C",
+              "text": "has started"
+            },
+            {
+              "label": "D",
+              "text": "was starting"
+            }
+          ],
+          "correctAnswer": "B",
+          "passageId": "u14-p6-p4"
+        },
+        {
+          "id": "u14-p6-p4-q146-4",
+          "number": 146,
+          "prompt": "Chọn đáp án phù hợp nhất điền vào chỗ trống (146)",
+          "options": [
+            {
+              "label": "A",
+              "text": "Expressed"
+            },
+            {
+              "label": "B",
+              "text": "Observed"
+            },
+            {
+              "label": "C",
+              "text": "Depended"
+            },
+            {
+              "label": "D",
+              "text": "Qualified"
+            }
+          ],
+          "correctAnswer": "D",
+          "passageId": "u14-p6-p4"
+        }
+      ]
+    },
+    {
+      "id": "u14-p7",
+      "title": "ETS 2020 Test 2 — Part 7 (Q147–200)",
+      "subtitle": "15 bài đọc · 52 câu hỏi đọc hiểu",
+      "kind": "part7",
+      "instructions": "Đọc kỹ văn bản (và hình ảnh/bảng biểu nếu có) bên trái để trả lời các câu hỏi bên phải.",
+      "passages": [
+        {
+          "id": "u14-p7-p1",
+          "title": "Question 147 – 148 refer to the following email.",
+          "questionRange": "Q147–148",
+          "content": "To: (Customer List) \nFrom: Info@rapidrailways.com \nDate: February 1 \nSubject: News \nRapid Railways would like to reward its loyal customers with a special discount on travel \nduring the month of April. Purchase an adult round-trip ticket over $60 and receive 50 \npercent off a second adult fare for a companion. Use code RAIL when booking online. \nThis promotion is not valid for Rapid Railways Express trains. Customers cannot \nexchange previously purchased tickets to obtain the offer. Tickets must be purchased by \nMarch 1.",
+          "images": [
+            "/images/p171_img1.jpg"
+          ]
+        },
+        {
+          "id": "u14-p7-p2",
+          "title": "Question 149 – 150 refer to the following invitation.",
+          "questionRange": "Q149–150",
+          "content": "",
+          "images": [
+            "/images/p171_img1.jpg"
+          ]
+        },
+        {
+          "id": "u14-p7-p3",
+          "title": "Question 151 – 152 refer to the following notice.",
+          "questionRange": "Q151–152",
+          "content": "Harrod Automotive Manufacturing \nAndrew Dunn, Director \nLaura Bradley, Site Manager \nWelcome to Hairod Automotive Manufacturing! We are serious about maintaining a safe \nworkplace environment. We ask that the following rules be strictly observed while you \nare touring the assembly ﬂoor. Anyone found in violation of these rules will be asked to \nleave the premises. For concerns about compliance, please contact the site manager. \nALWAYS: \n> Stay with your tour guide. \n> Wear safety glasses and helmet. \n> Respond to alarm signals and obey evacuation instructions. \n> Request permission from your guide before taking photographs. \nNEVER: \n> Leave your group. \n> Enter areas marked “Danger” or “Staff Only.” \n> Touch equipment.",
+          "images": []
+        },
+        {
+          "id": "u14-p7-p4",
+          "title": "Question 153 – 154 refer to the following text- message chain.",
+          "questionRange": "Q153–154",
+          "content": "Scott Rabin (11:14 A.M.): Hi, Tanya. I’m in the storage room, clearing out space as Anita \nrequested. There are some boxes marked “Accounting” in here. Are they yours?  \nTanya Greene (11:18 A.M.): Yes, they have some of my old files in them. Most of them \ncan be shredded, but there are a few that we may need to keep. Do you want me to come \nhave a look? I have about 15 minutes until my next meeting. \nScott Rabin (11:20 A.M.): It’s up to you. I can just leave them here until you have more \ntime. \nTanya Greene (11:21 A.M.): That would be great. l’ll set aside some time on Wednesday \nto sort through them.",
+          "images": []
+        },
+        {
+          "id": "u14-p7-p5",
+          "title": "Question 155 – 157 refer to the following article",
+          "questionRange": "Q155–157",
+          "content": "NAIROBI (2 November)—Agosti, the \npopular Italian shoe retailer, will launch its \nfirst outlet store in East Africa this week \nwhen Agosti Nairobi opens. Customers will \nﬁnd all the bright colours and unique \ndesigns for which Agosti is known. — [1] \n—. \nAgosti Nairobi will feature a unique hands-\non approach to fashion, with touch- screen \ndisplay stations positioned throughout the \nstore. — [2] —. These stations will allow \nshoppers to browse through product \ninformation, read customer reviews, and \nidentify best selling styles. \n— [3] —. The store will also feature a foot \nplantar pressure sensor. By standing on the \nsensor, customers will be able to determine \ntheir precise foot measurements and choose \nthe best shoe size for their feet. Shoes will \nbe available in a variety of lengths and \nwidths not usually found in competitor \nstores. \n“We at Agosti see East Africa as an \nimportant place for new fashion,” said \nRaffael Zito, Agosti’s marketing director. \nAccording to Mr. Zito, the opening of the \nNairobi store is only the ﬁrst step of an \nambitious expansion plan. — [4] —. \n.",
+          "images": [
+            "/images/p175_img1.jpg"
+          ]
+        },
+        {
+          "id": "u14-p7-p6",
+          "title": "Question 158 – 160 refer to the following form.",
+          "questionRange": "Q158–160",
+          "content": "",
+          "images": [
+            "/images/p175_img1.jpg"
+          ]
+        },
+        {
+          "id": "u14-p7-p7",
+          "title": "Question 161 – 163 refer to the following press release.",
+          "questionRange": "Q161–163",
+          "content": "FOR IMMEDIATE RELEASE \nMedia contact: Andrea Oladéttir / +613 555 0124 \nBabson Vehicles Ltd. Enthusiastically Implements Deluxident’s Newest Product \nOTTAWA (10 June)—Babson Vehicles Ltd, a leading Canadian manufacturer, has just adopted \na new fingerprint entry system aimed at improving company security. Created by Icelandic firm \nDeluxident, the system enables employees to enter campus buildings simply by scanning their \nfingerprints. \n According to Babson’s CEO Daniel Deems, Deluxident’s fingerprintscanning system is a \nsignificant improvement over other security products the company has tried in the past. \n“Deluxident’s fingerprint scanner has been a tremendous asset. In the past, we always accessed \nour buildings by using photographic and electronic identification badges,” said Deems. \n“Producing and replacing lost badges, however, was expensive. In addition, they posed a \nsignificant security threat. Employees sometimes forgot their  badges, adding to traffic through \nour security office. All in all, the badges were costly and risky.” \nFor the past decade, Deluxident has been offering high-tech workplace solutions with its \ninnovative digital products. Headquartered in Reykjavik, Deluxident delivers items worldwide \nand offers 24 hour technical assistance by telephone. For further details about the new fingerprint \nscanning entry system, visit www.deluxident.is.",
+          "images": []
+        },
+        {
+          "id": "u14-p7-p8",
+          "title": "Question 164 – 167 refer to the following letter.",
+          "questionRange": "Q164–167",
+          "content": "Maria Cleary \nZ289 Coolidge Street \nGreat Falls, MT 59401 \nPaul Donnell \n5267 Cotton Vale \nHelena, MT 596\n \nDear Mr. Donnell, \nAfter searching through Lewis and Clark Country’s public property tax records online, I discovered that \nyou are the owner of the building that was once a general store on the corner of Waller Avenue and Main \nStreet. As far as I can tell, the building has been boarded up and unoccupied for quite a few years. — [1] I \nwould like to know if you would be interested in selling it. \nI have been planning to open a cafe’ in the area, and I believe that with some modest improvements, your \nbuilding could be the perfect location. I would want to keep as much of the original structure intact as \npossible. — [2] —. Any modifications would be minor. \nI realize there are other buildings for sale in the business district, but they do not have the same \nconnection to the community. — [3] —. I have spoken with many Helena residents who have fond \nmemories of your building, and they would like to see it transformed into a usable structure again. — [4]-. \nI am confident that my plan would be welcomed by the community. \nThank you for considering my offer. if you would like to discuss details, I can be reached at 4065550181. \nSincerely, \nMaria Cleary",
+          "images": []
+        },
+        {
+          "id": "u14-p7-p9",
+          "title": "Question 168 – 171 refer to the following information",
+          "questionRange": "Q168–171",
+          "content": "Bulletin boards at Quenten Advertising \nThe physical bulletin boards in our facilities are overseen by the administrative assistant in the \nHuman Resources Department. The bulletin boards are in locked glass cabinets, and the \nadministrative assistant is responsible for the cabinet keys and for ensuring that all postings are \nkept current. \n- The bulletin board by the elevator is used to convey general information to all employees, such \nas important company news or reminders. \n- The bulletin board outside the conference rooms is used solely for information relating to \nupcoming meetings and events scheduled for those rooms. \n- The staff lounge bulletin board may be used for announcements not sponsored by Quenten \nAdvertising that may be of general interest to coworkers, such as personal items for sale, local \nfestivals, and other community events. To post these notices, staff must first submit a request to \nHuman Resources and include Contact information as well as a photocopy of the posting. These \nannouncements cannot be posted more than two weeks before the event date. \nAll bulletin boards will be checked regularly to ensure compliance with their intended purposes.",
+          "images": []
+        },
+        {
+          "id": "u14-p7-p10",
+          "title": "Question 172 – 175 refer to the following online chat discussion",
+          "questionRange": "Q172–175",
+          "content": "*Live Chat* \nSatoru Hashimoto (10:42 A.M.): I just logged in to my guest loyalty program account and \nnoticed that the nights I stayed at the Grand Jurong Hotel last month haven’t been \ncredited. Are my loyalty points being processed? \nFranca Russo (10:44 A.M.): Thank you for contacting the Customer Care Centre. I’m \nlooking at your account and see that the loyalty points are not there at the moment. Points \nare good for one year after the check-out date. l am adding Mr. Han Sai Wong from the \nGrand Jurong to this chat to confirm your stay at the hotel. What were the dates of your \nstay so that he can look up the reservation. \nHan Sai Wong (10:46 A.M.): Already got it. I can conﬁrm Mr. Hashimoto stayed Four \nnights with a check-in date of March 7. \nSatoru Hashimoto (10:47 A.M.): March 7 through March 11. \nFranca Russo (10:50 A.M.): Mr. Hashimoto, l have added the points to your account. \nWith your new points, you are eligible to either upgrade your room for the stay you \nreserved next month, or you may apply the points toward one free night on a future \nbooking. May I assist you in upgrading your current reservation or in completing a \nbooking for a future stay? \nSatoru Hashimoto (10:51 A.M.): Not at this time. Thank you for your help!",
+          "images": [
+            "/images/p181_img1.jpg"
+          ]
+        },
+        {
+          "id": "u14-p7-p11",
+          "title": "Question 176 – 180 refer to the following email and employee handbook.",
+          "questionRange": "Q176–180",
+          "content": "To:  Munahid Awad \nFrom:  Abby Fordyce \nSubject: Information \nDate: 2 February \nAttachment: Handbook \nDear Mr. Awad, \nGood morning. I hope your first day at Epmedin Medical Supplies is going well. \nPlease find details about our employment policies and practices attached. By the way, you have \nalready been assigned your own personal parking space, but you will need to contact the \ntransportation operations department to obtain a parking permit for display purposes. \nAs we discussed last week, we need to make travel arrangements for you to visit our other \nfacilities. Your ﬁrst trip will be to our headquarters next week, followed by visits to the rest of \nour facilities at the end of the month. Wendy Leighton will assist with your reservations and can \nbe reached at wleighton@epmedin.co.uk. \nPlease let me know if there is anything else you need. \nSincerely, \nAbby",
+          "images": [
+            "/images/p181_img1.jpg",
+            "/images/p183_img1.jpg"
+          ]
+        },
+        {
+          "id": "u14-p7-p12",
+          "title": "Question 181 – 185 refer to the following email and agenda.",
+          "questionRange": "Q181–185",
+          "content": "To:  Management Team  \nFrom:  Fiona Watson  \nDate: March 19  \nSubject:  Spring meeting  \nAttachment: Final Agenda \nDear Colleagues, \nThis is a reminder that Contiera Corporation‘s spring management meeting is scheduled \nfor 9 A.M. tomorrow. The ﬁnal agenda is attached. Please note that I have added an item \nto the original meeting agenda. Mai Tran, our publications supervisor wants to update \neveryone on this season's product line. She should not take more than twenty minutes. \nTo prepare for the meeting, please review our most recent marketing plan so that we all \nhave a clear idea of our goals for the quarter. It would also help if each of you brought \ncopies of your latest budget report and projected cost estimates for next quarter. \nI look forward to seeing you tomorrow. \nFiona Watson",
+          "images": [
+            "/images/p183_img1.jpg",
+            "/images/p185_img1.jpg"
+          ]
+        },
+        {
+          "id": "u14-p7-p13",
+          "title": "Question 186 – 190 refer to the following article, email and program.",
+          "questionRange": "Q186–190",
+          "content": "*E-mail* \nTo:  Desmond Griffith   \nFrom: loan Driscoll ‹ioan.driscoll@penglaisfest.co.uk›  \nSubject: Re: Penglais Award Ceremony  \nDate:  28 May \nDear Mr. Griffith, \nI am excited and honoured to hear that you will be able to accept your prize in person at \nthis years Penglais Award Ceremony. The ceremony will take place at the Wynford Blue \nHotel at 5 P.M. on Friday, 15 August. You will be introduced by the festival’s president, \nMs. Sarah Wu, and you will have the opportunity to give a speech. We kindly request \nthat you limit this speech to no more than 10 minutes. \nPlease provide me with the e—mail addresses of up to ﬁve guests you would like to \ninvite to the Ceremony. I will be sure to send them each a link to download their ticket \nelectronically within ten days of the event. \nCongratulations, \nIoan Driscoll",
+          "images": [
+            "/images/p185_img1.jpg",
+            "/images/p186_img1.jpg"
+          ]
+        },
+        {
+          "id": "u14-p7-p14",
+          "title": "Question 191 – 195 refer to the following emails and letter",
+          "questionRange": "Q191–195",
+          "content": "*Email* \nTo:  a.raman@bgi.co.in  \nFrom:  s.kapoor@imail.co.in  \nDate:  15 April  \nSubject: Thank—you note  \nDear Mr. Raman, \nThanks for encouraging me to apply for the position at Neela Advertising and for writing such a glowing \nreferral on my behalf. \nMr. Nirmal, Neela’s chief recruiting officer, expressed his admiration for the television Commercials I \nproduced for Delhi Works, but he explained that his company in fact needs someone who can also create \nWeb content and applications. I was therefore not offered the position. \nKindly let me know if you happen to hear of any other positions that might be a good ﬁt for me. Thank \nyou in advance. \nBest regards. \nShreya \n \n17 May \nShreya Kapoor \nZl Hammam Strcct \nMumbai \nDear Ms. Kapoor, \nI am pleased that you will be joining Mumbai Canning Ltd. on 1 June. I was impressed with the \nknowledge you displayed at the time you interviewed at our offices. Your specific experience at Delhi \nWorks, Inc., will be of tremendous value here. \nI am enclosing some documents that you should complete, sign, and bring with you when you report to \nHuman Resources at 9:30 A.M. on your first day. You will receive a brief administrative orientation at \nthat time. Your assigned mentor, Ms. Meera Sethi, will meet you there at 10:30 to escort you to your \ndepartment, where she will review your training plan and the projects the team is currently working on. \nAt noon she will he taking you to our cafeteria for lunch in the company of some of your colleagues. I \nhope to join you there as well. \nWelcome to Mumbai Canning Ltd.! \nSincerely, \nZara Mehta \nMumbai Canning Ltd. \n\n\n\n \n \nTo: a.raman@bgi.co.in  \nFrom: s.kapoor@imail.co.in \nDate: 20 May  \nSubject: Good news \nDear Mr. Raman. \nThank you for your last referral. The director offered me the position during our interview, and I will be \nstarting on 1 June. I will be happy to provide you with details about my duties once I get settled. \nBest, \nShreya",
+          "images": []
+        },
+        {
+          "id": "u14-p7-p15",
+          "title": "Question 195 – 200 refer to the following emails and memo.",
+          "questionRange": "Q195–200",
+          "content": "To: Kyung-Jin Sohn  \nFrom: Darius Jackson  \nDate: November 8  \nSubject: Solutions to a problem \nDear Ms. Sohn, \nAs you know, competition for use of the printers has been causing a great deal of delay for \nmembers of the legal department. Everyone has had to wait to print documents at some point. \nSome of us have had to start coming to work earlier, and others are staying late. This is having a \nnegative impact on our productivity and morale. \nWe could improve the situation for the remainder of the year by posting a sign—up sheet next to \nthe printers. To be fair, each employee should sign up for only two fifteen—minute blocks per \nday. We could also reserve the lunch hour for unscheduled printing. And we should consider \ndiscontinuing the use of color printers until the situation is under control—color printing is up to \nﬁve times as expensive as black—and—white printing. Let me know what you think. \nRegards, \nDarius Jackson \nLegal Administrator, Reeder and Kelter, Inc. \n \n*MEMO* \nTo: All Reeder and Kelter, Inc., Staff \nFrom: Kyung-Jin Sohn, Support Manager \nDate: November 24 \nSubject: Printer use \nWe have purchased two new printers, a multicolor UX212 and a black—and—white UY120 \nTruzynx. Unfortunately, they will not be arriving until December 18. In the meantime, please \ncontinue to schedule your printer—use times using the online link I e-mailed you on November \n10. Using this document, you may reserve up to two ﬁfteen—minute printing periods per day. \nPlease do not schedule consecutive sessions, and remember that we have set aside time both in \nthe morning and in the afternoon for emergency printing. Also, please use the color printers only \nwhen absolutely necessary. We have been purchasing more color ink than usual because staff \nmembers are using the color printers for scanning and printing when the black—and-white \nprinters are in use. \n\n\n\n \nTo: kjsohn@reederandkelter.com  \nFrom: lsullivan@truzynx.com  \nDate:  December 22  \nSubject:  Truzynx purchase  \nDear Ms. Sohn, \nThank you for your recent purchase of two Truzynx printers for your company. Your purchase includes \ntwo years of free maintenance for each machine. Your ﬁrst regularly scheduled servicing date will be one \nmonth from delivery. We also offer discounted prices on our extended maintenance plans within 60 days \nof equipment purchase. Please let me know if you are interested in these plans for your new printers. \nAre you looking to improve your efficiency? We also have Truzplan. With this affordable remote—\nprinting service, we can securely print your scanned documents and bring them to your ofﬁce when you \nneed them. Please let me know if you would like more information. \nSincerely, \nLeilani Sullivan \nSales Representative \n196.According to the first e-mail, how have \nsome employees coped with a problem? \nA. By reducing operational costs \nB. By working outside their regular hours \nC. By hiring temporary staff \nD. By outsourcing a maintenance service \n199. What is true about the new printers purchased by Reeder \nand Kelter, Inc.? \nA. They were delivered on November 24. \nB. They include a three-year maintenance plan. \nC. They will be serviced on January 18. \nD. They came with free remote printing during the first month.",
+          "images": []
+        }
+      ],
+      "questions": [
+        {
+          "id": "u14-p7-p1-q147-1",
+          "number": 147,
+          "prompt": "What is the purpose of the e—mail?",
+          "options": [
+            {
+              "label": "A",
+              "text": "To publicize an updated service"
+            },
+            {
+              "label": "B",
+              "text": "To attract first-time customers"
+            },
+            {
+              "label": "C",
+              "text": "To increase the sale of April tickets"
+            },
+            {
+              "label": "D",
+              "text": "To promote Rapid Railways Express"
+            }
+          ],
+          "correctAnswer": "C",
+          "passageId": "u14-p7-p1"
+        },
+        {
+          "id": "u14-p7-p1-q148-2",
+          "number": 148,
+          "prompt": "What is true about the special discount?",
+          "options": [
+            {
+              "label": "A",
+              "text": "It includes children."
+            },
+            {
+              "label": "B",
+              "text": "It requires that tickets be purchased over the phone."
+            },
+            {
+              "label": "C",
+              "text": "It applies only to tickets already purchased."
+            },
+            {
+              "label": "D",
+              "text": "It is offered to two people traveling together ."
+            }
+          ],
+          "correctAnswer": "D",
+          "passageId": "u14-p7-p1"
+        },
+        {
+          "id": "u14-p7-p2-q149-1",
+          "number": 149,
+          "prompt": "What topic will be discussed at the event?",
+          "options": [
+            {
+              "label": "A",
+              "text": "Social media"
+            },
+            {
+              "label": "B",
+              "text": "Successful investments"
+            },
+            {
+              "label": "C",
+              "text": "Setting up a small business"
+            },
+            {
+              "label": "D",
+              "text": "Coping with staff turnover"
+            }
+          ],
+          "correctAnswer": "A",
+          "passageId": "u14-p7-p2"
+        },
+        {
+          "id": "u14-p7-p2-q150-2",
+          "number": 150,
+          "prompt": "What is indicated about the event?",
+          "options": [
+            {
+              "label": "A",
+              "text": "It is held once a month."
+            },
+            {
+              "label": "B",
+              "text": "It takes place on a weekend."
+            },
+            {
+              "label": "C",
+              "text": "Registration is not necessary."
+            },
+            {
+              "label": "D",
+              "text": "Space is limited"
+            }
+          ],
+          "correctAnswer": "D",
+          "passageId": "u14-p7-p2"
+        },
+        {
+          "id": "u14-p7-p3-q151-1",
+          "number": 151,
+          "prompt": "For whom is the notice most likely intended?",
+          "options": [
+            {
+              "label": "A",
+              "text": "Maintenance workers"
+            },
+            {
+              "label": "B",
+              "text": "Security guards"
+            },
+            {
+              "label": "C",
+              "text": "Safety inspectors"
+            },
+            {
+              "label": "D",
+              "text": "Factory visitors"
+            }
+          ],
+          "correctAnswer": "D",
+          "passageId": "u14-p7-p3"
+        },
+        {
+          "id": "u14-p7-p3-q152-2",
+          "number": 152,
+          "prompt": "According to the notice, why should someone contact Ms. Bradley?",
+          "options": [
+            {
+              "label": "A",
+              "text": "To praise an employee"
+            },
+            {
+              "label": "B",
+              "text": "To inquire about a policy"
+            },
+            {
+              "label": "C",
+              "text": "To submit photographs"
+            },
+            {
+              "label": "D",
+              "text": "To obtain a schedule"
+            }
+          ],
+          "correctAnswer": "B",
+          "passageId": "u14-p7-p3"
+        },
+        {
+          "id": "u14-p7-p4-q153-1",
+          "number": 153,
+          "prompt": "Why did Mr. Rabin send a message to Ms. Greene?",
+          "options": [
+            {
+              "label": "A",
+              "text": "To ask if she needs more storage space"
+            },
+            {
+              "label": "B",
+              "text": "To find out if some files belong to her"
+            },
+            {
+              "label": "C",
+              "text": "To get her help moving some boxes"
+            },
+            {
+              "label": "D",
+              "text": "To ask where some files should be put"
+            }
+          ],
+          "correctAnswer": "B",
+          "passageId": "u14-p7-p4"
+        },
+        {
+          "id": "u14-p7-p4-q154-2",
+          "number": 154,
+          "prompt": "At 11 :20 A.M., what does Mr. Rabin mean when he writes, “its up to you”?",
+          "options": [
+            {
+              "label": "A",
+              "text": "He will sort some documents when Ms. Greene wants him to."
+            },
+            {
+              "label": "B",
+              "text": "He can arrange for a time to unlock the storage room."
+            },
+            {
+              "label": "C",
+              "text": "Ms. Greene can decide when she prefers to look at some files."
+            },
+            {
+              "label": "D",
+              "text": "Ms. Greene can choose the type of boxes she wants to use."
+            }
+          ],
+          "correctAnswer": "C",
+          "passageId": "u14-p7-p4"
+        },
+        {
+          "id": "u14-p7-p5-q155-1",
+          "number": 155,
+          "prompt": "What aspect of the Agosti Nairobi store does the article highlight?",
+          "options": [
+            {
+              "label": "A",
+              "text": "Its spacious interior"
+            },
+            {
+              "label": "B",
+              "text": "Its knowledgeable sales team"
+            },
+            {
+              "label": "C",
+              "text": "Its wide selection of brands"
+            },
+            {
+              "label": "D",
+              "text": "Its interactive displays"
+            }
+          ],
+          "correctAnswer": "D",
+          "passageId": "u14-p7-p5"
+        },
+        {
+          "id": "u14-p7-p5-q157-2",
+          "number": 157,
+          "prompt": "In which of the positions marked [1], [2], [3], and [4] does the following sentence best belong? \"ln fact, the company is currently scouting locations for a new design facility in the region.”",
+          "options": [
+            {
+              "label": "A",
+              "text": "[1]"
+            },
+            {
+              "label": "B",
+              "text": "[2]"
+            },
+            {
+              "label": "C",
+              "text": "[3]"
+            },
+            {
+              "label": "D",
+              "text": "[4]"
+            }
+          ],
+          "correctAnswer": "D",
+          "passageId": "u14-p7-p5"
+        },
+        {
+          "id": "u14-p7-p5-q156-3",
+          "number": 156,
+          "prompt": "What is true about Agosti shoes?",
+          "options": [
+            {
+              "label": "A",
+              "text": "They are available in new designs."
+            },
+            {
+              "label": "B",
+              "text": "They are very expensive."
+            },
+            {
+              "label": "C",
+              "text": "They are made in hard—to—find sizes."
+            },
+            {
+              "label": "D",
+              "text": "They are mostly handmade."
+            }
+          ],
+          "correctAnswer": "C",
+          "passageId": "u14-p7-p5"
+        },
+        {
+          "id": "u14-p7-p6-q158-1",
+          "number": 158,
+          "prompt": "What is the purpose of the form?",
+          "options": [
+            {
+              "label": "A",
+              "text": "To apply for a job"
+            },
+            {
+              "label": "B",
+              "text": "To request a lease"
+            },
+            {
+              "label": "C",
+              "text": "To report a problem"
+            },
+            {
+              "label": "D",
+              "text": "To change an address"
+            }
+          ],
+          "correctAnswer": "C",
+          "passageId": "u14-p7-p6"
+        },
+        {
+          "id": "u14-p7-p6-q160-2",
+          "number": 160,
+          "prompt": "Why does Ms. Randall mention some office equipment?",
+          "options": [
+            {
+              "label": "A",
+              "text": "It is for sale."
+            },
+            {
+              "label": "B",
+              "text": "It needs to be moved."
+            },
+            {
+              "label": "C",
+              "text": "It has been damaged."
+            },
+            {
+              "label": "D",
+              "text": "It needs to be replaced."
+            }
+          ],
+          "correctAnswer": "B",
+          "passageId": "u14-p7-p6"
+        },
+        {
+          "id": "u14-p7-p6-q159-3",
+          "number": 159,
+          "prompt": "Who will first contact Ms. Randall about her April 2 request?",
+          "options": [
+            {
+              "label": "A",
+              "text": "Mr. Kim"
+            },
+            {
+              "label": "B",
+              "text": "Mr. Lerner"
+            },
+            {
+              "label": "C",
+              "text": "Mr. Roper"
+            },
+            {
+              "label": "D",
+              "text": "Ms. Blanch"
+            }
+          ],
+          "correctAnswer": "A",
+          "passageId": "u14-p7-p6"
+        },
+        {
+          "id": "u14-p7-p7-q161-1",
+          "number": 161,
+          "prompt": "What is implied about Mr. Deems?",
+          "options": [
+            {
+              "label": "A",
+              "text": "He oversees multiple buildings."
+            },
+            {
+              "label": "B",
+              "text": "He makes frequent trips abroad."
+            },
+            {
+              "label": "C",
+              "text": "He is a successful inventor."
+            },
+            {
+              "label": "D",
+              "text": "He often misplaces his identification badge."
+            }
+          ],
+          "correctAnswer": "A",
+          "passageId": "u14-p7-p7"
+        },
+        {
+          "id": "u14-p7-p7-q163-2",
+          "number": 163,
+          "prompt": "What is true about Deluxident?",
+          "options": [
+            {
+              "label": "A",
+              "text": "It ships its products internationally."
+            },
+            {
+              "label": "B",
+              "text": "It is based in Canada."
+            },
+            {
+              "label": "C",
+              "text": "It provides on—site consulting services."
+            },
+            {
+              "label": "D",
+              "text": "It plans to merge with Babson Vehicles Ltd."
+            }
+          ],
+          "correctAnswer": "A",
+          "passageId": "u14-p7-p7"
+        },
+        {
+          "id": "u14-p7-p7-q162-3",
+          "number": 162,
+          "prompt": "Why does Mr. Deems prefer Deluxident’s new product over previous products?",
+          "options": [
+            {
+              "label": "A",
+              "text": "It facilitates campus entry for visitors."
+            },
+            {
+              "label": "B",
+              "text": "It lowers expenses in the long term."
+            },
+            {
+              "label": "C",
+              "text": "It requires photo identification."
+            },
+            {
+              "label": "D",
+              "text": "It allows employees to quickly locate each other."
+            }
+          ],
+          "correctAnswer": "B",
+          "passageId": "u14-p7-p7"
+        },
+        {
+          "id": "u14-p7-p8-q164-1",
+          "number": 164,
+          "prompt": "What is indicated about Lewis and Clark County?",
+          "options": [
+            {
+              "label": "A",
+              "text": "It is well—known for its restaurants."
+            },
+            {
+              "label": "B",
+              "text": "It enforces strict building regulations."
+            },
+            {
+              "label": "C",
+              "text": "It provides property information over the Internet."
+            },
+            {
+              "label": "D",
+              "text": "It is seeking feedback on a development project."
+            }
+          ],
+          "correctAnswer": "C",
+          "passageId": "u14-p7-p8"
+        },
+        {
+          "id": "u14-p7-p8-q166-2",
+          "number": 166,
+          "prompt": "Why most likely is Ms. Cleary interested in Mr. Donnell’s property?",
+          "options": [
+            {
+              "label": "A",
+              "text": "It is popular with local residents."
+            },
+            {
+              "label": "B",
+              "text": "It is located in the city center."
+            },
+            {
+              "label": "C",
+              "text": "It is being sold for a low price."
+            },
+            {
+              "label": "D",
+              "text": "It features a spacious floor plan."
+            }
+          ],
+          "correctAnswer": "A",
+          "passageId": "u14-p7-p8"
+        },
+        {
+          "id": "u14-p7-p8-q165-3",
+          "number": 165,
+          "prompt": "What is suggested about the general store building?",
+          "options": [
+            {
+              "label": "A",
+              "text": "It is currently to the public."
+            },
+            {
+              "label": "B",
+              "text": "It has changed ownership many times."
+            },
+            {
+              "label": "C",
+              "text": "It is undergoing extensive renovations."
+            },
+            {
+              "label": "D",
+              "text": "It has been vacant for several years."
+            }
+          ],
+          "correctAnswer": "D",
+          "passageId": "u14-p7-p8"
+        },
+        {
+          "id": "u14-p7-p8-q167-4",
+          "number": 167,
+          "prompt": "In which of the positions marked [1], [2], [3], and [4] does the following sentence best belong? “I think the exposed brick siding, for example, is essential to the building’s charm.”",
+          "options": [
+            {
+              "label": "A",
+              "text": "[1]"
+            },
+            {
+              "label": "B",
+              "text": "[2]"
+            },
+            {
+              "label": "C",
+              "text": "[3]"
+            },
+            {
+              "label": "D",
+              "text": "[4]"
+            }
+          ],
+          "correctAnswer": "B",
+          "passageId": "u14-p7-p8"
+        },
+        {
+          "id": "u14-p7-p9-q168-1",
+          "number": 168,
+          "prompt": "What is the purpose of the information?",
+          "options": [
+            {
+              "label": "A",
+              "text": "To describe a job opening"
+            },
+            {
+              "label": "B",
+              "text": "To explain a company policy"
+            },
+            {
+              "label": "C",
+              "text": "To provide building information to visitors"
+            },
+            {
+              "label": "D",
+              "text": "To help clients navigate a Web site"
+            }
+          ],
+          "correctAnswer": "B",
+          "passageId": "u14-p7-p9"
+        },
+        {
+          "id": "u14-p7-p9-q170-2",
+          "number": 170,
+          "prompt": "According to the information, why should employees contact Human Resources?",
+          "options": [
+            {
+              "label": "A",
+              "text": "To pick up their office keys"
+            },
+            {
+              "label": "B",
+              "text": "To have their notices approved"
+            },
+            {
+              "label": "C",
+              "text": "To register for company events"
+            },
+            {
+              "label": "D",
+              "text": "To submit photocopy requests"
+            }
+          ],
+          "correctAnswer": "B",
+          "passageId": "u14-p7-p9"
+        },
+        {
+          "id": "u14-p7-p9-q169-3",
+          "number": 169,
+          "prompt": "Where is important company news most likely posted?",
+          "options": [
+            {
+              "label": "A",
+              "text": "Near the elevator"
+            },
+            {
+              "label": "B",
+              "text": "In the staff lounge"
+            },
+            {
+              "label": "C",
+              "text": "Inside the conference rooms"
+            },
+            {
+              "label": "D",
+              "text": "In the Human Resources Department"
+            }
+          ],
+          "correctAnswer": "A",
+          "passageId": "u14-p7-p9"
+        },
+        {
+          "id": "u14-p7-p9-q171-4",
+          "number": 171,
+          "prompt": "Why are bulletin boards checked regularly?",
+          "options": [
+            {
+              "label": "A",
+              "text": "To confirm that the cabinets are kept locked"
+            },
+            {
+              "label": "B",
+              "text": "To confirm that personal items have been sold"
+            },
+            {
+              "label": "C",
+              "text": "To ensure that postings are appropriate at each location"
+            },
+            {
+              "label": "D",
+              "text": "To ensure that postings are interesting to all employees"
+            }
+          ],
+          "correctAnswer": "C",
+          "passageId": "u14-p7-p9"
+        },
+        {
+          "id": "u14-p7-p10-q172-1",
+          "number": 172,
+          "prompt": "Why did Mr. Hashimoto contact Customer Care?",
+          "options": [
+            {
+              "label": "A",
+              "text": "To provide feedback on a recent stay"
+            },
+            {
+              "label": "B",
+              "text": "To book a room using his loyalty points"
+            },
+            {
+              "label": "C",
+              "text": "To change an existing reservation"
+            },
+            {
+              "label": "D",
+              "text": "To inquire about missing loyalty points"
+            }
+          ],
+          "correctAnswer": "D",
+          "passageId": "u14-p7-p10"
+        },
+        {
+          "id": "u14-p7-p10-q174-2",
+          "number": 174,
+          "prompt": "What does Ms. Russo offer to do for Mr. Hashimoto?",
+          "options": [
+            {
+              "label": "A",
+              "text": "Award him extra points"
+            },
+            {
+              "label": "B",
+              "text": "Issue a refund"
+            },
+            {
+              "label": "C",
+              "text": "Provide an upgrade on a future stay"
+            },
+            {
+              "label": "D",
+              "text": "Transfer his account to a different points program"
+            }
+          ],
+          "correctAnswer": "C",
+          "passageId": "u14-p7-p10"
+        },
+        {
+          "id": "u14-p7-p10-q173-3",
+          "number": 173,
+          "prompt": "At 10:46 A.M., what does Mr. Wong mean when he writes, “Already got it”?",
+          "options": [
+            {
+              "label": "A",
+              "text": "He has found some information."
+            },
+            {
+              "label": "B",
+              "text": "He is pointing out a mistake made by Ms. Russo."
+            },
+            {
+              "label": "C",
+              "text": "He is going to call Mr. Hashimoto."
+            },
+            {
+              "label": "D",
+              "text": "He will complete Mr. Hashimoto’s reservation."
+            }
+          ],
+          "correctAnswer": "A",
+          "passageId": "u14-p7-p10"
+        },
+        {
+          "id": "u14-p7-p10-q175-4",
+          "number": 175,
+          "prompt": "What is NOT indicated about the loyalty points program?",
+          "options": [
+            {
+              "label": "A",
+              "text": "Points earned on a stay remain valid for a year."
+            },
+            {
+              "label": "B",
+              "text": "Points can be used to upgrade a reservation."
+            },
+            {
+              "label": "C",
+              "text": "Points are credited after a guest leaves the hotel."
+            },
+            {
+              "label": "D",
+              "text": "Points can be doubled under certain conditions."
+            }
+          ],
+          "correctAnswer": "D",
+          "passageId": "u14-p7-p10"
+        },
+        {
+          "id": "u14-p7-p11-q176-1",
+          "number": 176,
+          "prompt": "What is a purpose of the e—mail?",
+          "options": [
+            {
+              "label": "A",
+              "text": "To issue an invitation to a celebration"
+            },
+            {
+              "label": "B",
+              "text": "To give notice of a policy change"
+            },
+            {
+              "label": "C",
+              "text": "To forward a company document"
+            },
+            {
+              "label": "D",
+              "text": "To approve a vacation request"
+            }
+          ],
+          "correctAnswer": "",
+          "passageId": "u14-p7-p11"
+        },
+        {
+          "id": "u14-p7-p11-q179-2",
+          "number": 179,
+          "prompt": "Where does Mr. Awad most likely work?",
+          "options": [
+            {
+              "label": "A",
+              "text": "In London"
+            },
+            {
+              "label": "B",
+              "text": "In Glasgow"
+            },
+            {
+              "label": "C",
+              "text": "In Dublin"
+            },
+            {
+              "label": "D",
+              "text": "In Belfast"
+            }
+          ],
+          "correctAnswer": "D",
+          "passageId": "u14-p7-p11"
+        },
+        {
+          "id": "u14-p7-p11-q177-3",
+          "number": 177,
+          "prompt": "In the e-mail, the word “going” in paragraph 1, line 1, is closest in meaning to",
+          "options": [
+            {
+              "label": "A",
+              "text": "departing"
+            },
+            {
+              "label": "B",
+              "text": "proceeding"
+            },
+            {
+              "label": "C",
+              "text": "selling"
+            },
+            {
+              "label": "D",
+              "text": "visiting"
+            }
+          ],
+          "correctAnswer": "B",
+          "passageId": "u14-p7-p11"
+        },
+        {
+          "id": "u14-p7-p11-q180-4",
+          "number": 180,
+          "prompt": "According to the handbook, what do all Epmedin office locations have in common?",
+          "options": [
+            {
+              "label": "A",
+              "text": "Parking garages are not available."
+            },
+            {
+              "label": "B",
+              "text": "Parking permits are not required."
+            },
+            {
+              "label": "C",
+              "text": "Employees need to comply with specific dress codes."
+            },
+            {
+              "label": "D",
+              "text": "Factory workers follow very strict safety regulations."
+            }
+          ],
+          "correctAnswer": "C",
+          "passageId": "u14-p7-p11"
+        },
+        {
+          "id": "u14-p7-p11-q178-5",
+          "number": 178,
+          "prompt": "What is indicated about Mr. Awad?",
+          "options": [
+            {
+              "label": "A",
+              "text": "He revised the employee handbook."
+            },
+            {
+              "label": "B",
+              "text": "He has met Ms. Leighton."
+            },
+            {
+              "label": "C",
+              "text": "He takes public transportation to work."
+            },
+            {
+              "label": "D",
+              "text": "He will be traveling in February."
+            }
+          ],
+          "correctAnswer": "D",
+          "passageId": "u14-p7-p11"
+        },
+        {
+          "id": "u14-p7-p12-q181-1",
+          "number": 181,
+          "prompt": "In the e-mail, what does Ms. Watson imply about the meeting?",
+          "options": [
+            {
+              "label": "A",
+              "text": "Some clients will be attending it."
+            },
+            {
+              "label": "B",
+              "text": "A recently hired supervisor will be leading it."
+            },
+            {
+              "label": "C",
+              "text": "It will take more time than originally planned."
+            },
+            {
+              "label": "D",
+              "text": "Its location has been changed."
+            }
+          ],
+          "correctAnswer": "C",
+          "passageId": "u14-p7-p12"
+        },
+        {
+          "id": "u14-p7-p12-q184-2",
+          "number": 184,
+          "prompt": "What does the agenda indicate about Mr. Ranier?",
+          "options": [
+            {
+              "label": "A",
+              "text": "He teaches a course in online advertising."
+            },
+            {
+              "label": "B",
+              "text": "He will be joining the meeting by telephone."
+            },
+            {
+              "label": "C",
+              "text": "He used to work with Ms. Watson."
+            },
+            {
+              "label": "D",
+              "text": "He represents a local organization."
+            }
+          ],
+          "correctAnswer": "D",
+          "passageId": "u14-p7-p12"
+        },
+        {
+          "id": "u14-p7-p12-q182-3",
+          "number": 182,
+          "prompt": "What item on the agenda is new?",
+          "options": [
+            {
+              "label": "A",
+              "text": "Community events"
+            },
+            {
+              "label": "B",
+              "text": "Online advertising"
+            },
+            {
+              "label": "C",
+              "text": "Web site updates"
+            },
+            {
+              "label": "D",
+              "text": "Print publications"
+            }
+          ],
+          "correctAnswer": "D",
+          "passageId": "u14-p7-p12"
+        },
+        {
+          "id": "u14-p7-p12-q185-4",
+          "number": 185,
+          "prompt": "What does Contiera Corporation most likely sell?",
+          "options": [
+            {
+              "label": "A",
+              "text": "Books and magazines"
+            },
+            {
+              "label": "B",
+              "text": "Gardening supplies"
+            },
+            {
+              "label": "C",
+              "text": "Athletic clothing"
+            },
+            {
+              "label": "D",
+              "text": "Computer software"
+            }
+          ],
+          "correctAnswer": "C",
+          "passageId": "u14-p7-p12"
+        },
+        {
+          "id": "u14-p7-p12-q183-5",
+          "number": 183,
+          "prompt": "What does Ms. Watson ask people to bring to the meeting?",
+          "options": [
+            {
+              "label": "A",
+              "text": "Updated financial documents"
+            },
+            {
+              "label": "B",
+              "text": "A list of new hires"
+            },
+            {
+              "label": "C",
+              "text": "A copy of the agenda"
+            },
+            {
+              "label": "D",
+              "text": "Revised vendor contracts"
+            }
+          ],
+          "correctAnswer": "A",
+          "passageId": "u14-p7-p12"
+        },
+        {
+          "id": "u14-p7-p13-q186-1",
+          "number": 186,
+          "prompt": "What is indicated about the Penglais Film Festival?",
+          "options": [
+            {
+              "label": "A",
+              "text": "It is new to Wales."
+            },
+            {
+              "label": "B",
+              "text": "Many past participants have become famous."
+            },
+            {
+              "label": "C",
+              "text": "It focuses on classic films from the past."
+            },
+            {
+              "label": "D",
+              "text": "Tickets to feature films have sold out. receive?"
+            }
+          ],
+          "correctAnswer": "B",
+          "passageId": "u14-p7-p13"
+        },
+        {
+          "id": "u14-p7-p13-q189-2",
+          "number": 189,
+          "prompt": "Who most likely is Shirley Finch?",
+          "options": [
+            {
+              "label": "A",
+              "text": "An event host"
+            },
+            {
+              "label": "B",
+              "text": "An entertainer"
+            },
+            {
+              "label": "C",
+              "text": "An award presenter"
+            },
+            {
+              "label": "D",
+              "text": "A festival director"
+            }
+          ],
+          "correctAnswer": "B",
+          "passageId": "u14-p7-p13"
+        },
+        {
+          "id": "u14-p7-p13-q187-3",
+          "number": 187,
+          "prompt": "Why is Mr. Driscoll pleased?",
+          "options": [
+            {
+              "label": "A",
+              "text": "He will receive an award."
+            },
+            {
+              "label": "B",
+              "text": "His film will be shown at the festival."
+            },
+            {
+              "label": "C",
+              "text": "Mr. Griffith will attend an event."
+            },
+            {
+              "label": "D",
+              "text": "Mr. Griffith has invited him to speak."
+            }
+          ],
+          "correctAnswer": "C",
+          "passageId": "u14-p7-p13"
+        },
+        {
+          "id": "u14-p7-p13-q190-4",
+          "number": 190,
+          "prompt": "What award will Mr. Griffith most likely received?",
+          "options": [
+            {
+              "label": "A",
+              "text": "Excellence in Acting"
+            },
+            {
+              "label": "B",
+              "text": "Best Cinematography"
+            },
+            {
+              "label": "C",
+              "text": "Lifetime Achievement"
+            },
+            {
+              "label": "D",
+              "text": "Achievement in Direction"
+            }
+          ],
+          "correctAnswer": "C",
+          "passageId": "u14-p7-p13"
+        },
+        {
+          "id": "u14-p7-p13-q188-5",
+          "number": 188,
+          "prompt": "What is suggested about tickets for the awards ceremony?",
+          "options": [
+            {
+              "label": "A",
+              "text": "They cannot be purchased."
+            },
+            {
+              "label": "B",
+              "text": "They cannot be accessed online."
+            },
+            {
+              "label": "C",
+              "text": "They will become available on May 3."
+            },
+            {
+              "label": "D",
+              "text": "They are included with the purchase of individual film tickets."
+            }
+          ],
+          "correctAnswer": "A",
+          "passageId": "u14-p7-p13"
+        },
+        {
+          "id": "u14-p7-p14-q191-1",
+          "number": 191,
+          "prompt": "Why was Ms. Kapoor turned down for a position at Neela Advertising?",
+          "options": [
+            {
+              "label": "A",
+              "text": "She failed to provide adequate referrals."
+            },
+            {
+              "label": "B",
+              "text": "She did not meet the criteria for the job."
+            },
+            {
+              "label": "C",
+              "text": "She missed the application deadline."
+            },
+            {
+              "label": "D",
+              "text": "She was not available for a follow-up interview."
+            }
+          ],
+          "correctAnswer": "B",
+          "passageId": "u14-p7-p14"
+        },
+        {
+          "id": "u14-p7-p14-q194-2",
+          "number": 194,
+          "prompt": "According to the letter, where will Ms. Mehta be at noon on June 1 ?",
+          "options": [
+            {
+              "label": "A",
+              "text": "In a design meeting"
+            },
+            {
+              "label": "B",
+              "text": "On a business trip"
+            },
+            {
+              "label": "C",
+              "text": "At a job interview"
+            },
+            {
+              "label": "D",
+              "text": "At a dining facility"
+            }
+          ],
+          "correctAnswer": "D",
+          "passageId": "u14-p7-p14"
+        },
+        {
+          "id": "u14-p7-p14-q192-3",
+          "number": 192,
+          "prompt": "What is suggested about Ms. Kapoor?",
+          "options": [
+            {
+              "label": "A",
+              "text": "She left her job at Delhi Works, Inc., several years ago."
+            },
+            {
+              "label": "B",
+              "text": "She used to work with Mr. Nirmal at Delhi Works, Inc."
+            },
+            {
+              "label": "C",
+              "text": "She will produce television commercials for Mumbai Canning Ltd."
+            },
+            {
+              "label": "D",
+              "text": "She has recently switched careers."
+            }
+          ],
+          "correctAnswer": "C",
+          "passageId": "u14-p7-p14"
+        },
+        {
+          "id": "u14-p7-p14-q195-4",
+          "number": 195,
+          "prompt": "How was Ms. Kapoor offered her new job?",
+          "options": [
+            {
+              "label": "A",
+              "text": "In person"
+            },
+            {
+              "label": "B",
+              "text": "In a letter"
+            },
+            {
+              "label": "C",
+              "text": "By e-mail"
+            },
+            {
+              "label": "D",
+              "text": "Over the telephone"
+            }
+          ],
+          "correctAnswer": "A",
+          "passageId": "u14-p7-p14"
+        },
+        {
+          "id": "u14-p7-p14-q193-5",
+          "number": 193,
+          "prompt": "Who most likely is Ms. Sethi?",
+          "options": [
+            {
+              "label": "A",
+              "text": "A cafeteria manager"
+            },
+            {
+              "label": "B",
+              "text": "A payroll accountant"
+            },
+            {
+              "label": "C",
+              "text": "A marketing team member"
+            },
+            {
+              "label": "D",
+              "text": "A budget director"
+            }
+          ],
+          "correctAnswer": "C",
+          "passageId": "u14-p7-p14"
+        },
+        {
+          "id": "u14-p7-p15-q197-1",
+          "number": 197,
+          "prompt": "Which of Mr. Jackson’s suggestions did Ms. Sohn implement?",
+          "options": [
+            {
+              "label": "A",
+              "text": "Allowing employees two fifteen-minute printing periods per day"
+            },
+            {
+              "label": "B",
+              "text": "Allotting a one—hour period at midday for emergency printing"
+            },
+            {
+              "label": "C",
+              "text": "Posting a sign—up sheet next to the printers"
+            },
+            {
+              "label": "D",
+              "text": "Discontinuing the use of color printers"
+            }
+          ],
+          "correctAnswer": "A",
+          "passageId": "u14-p7-p15"
+        },
+        {
+          "id": "u14-p7-p15-q200-2",
+          "number": 200,
+          "prompt": "What does Truzplan offer?",
+          "options": [
+            {
+              "label": "A",
+              "text": "Delivery of printed documents"
+            },
+            {
+              "label": "B",
+              "text": "Equipment insurance"
+            },
+            {
+              "label": "C",
+              "text": "Suggestions for accessories"
+            },
+            {
+              "label": "D",
+              "text": "Training in the use of equipment"
+            }
+          ],
+          "correctAnswer": "A",
+          "passageId": "u14-p7-p15"
+        },
+        {
+          "id": "u14-p7-p15-q198-3",
+          "number": 198,
+          "prompt": "According to the memo, what is the problem with the color printers?",
+          "options": [
+            {
+              "label": "A",
+              "text": "They have not been ordered."
+            },
+            {
+              "label": "B",
+              "text": "They regularly break down."
+            },
+            {
+              "label": "C",
+              "text": "They fail to scan documents."
+            },
+            {
+              "label": "D",
+              "text": "They are being overused."
+            }
+          ],
+          "correctAnswer": "D",
+          "passageId": "u14-p7-p15"
+        }
+      ]
+    }
+  ],
+  "theoryCount": 1,
+  "exerciseSetCount": 3,
+  "totalQuestions": 96
+}

@@ -1,0 +1,914 @@
+{
+  "id": "unit-03",
+  "lessonNumber": 3,
+  "title": "LESSON 3 – KỸ NĂNG LÀM BÀI PART 1",
+  "shortTitle": "Part 1: Kỹ năng làm bài & 5 Actual Tests",
+  "skill": "listening",
+  "part": "Part 1",
+  "pageRange": "30–52",
+  "description": "Quy trình 3 bước làm bài Part 1 tránh bẫy và luyện 5 đề Actual Test (Track 8–12) có đầy đủ đáp án và transcript.",
+  "tracks": [
+    8,
+    9,
+    10,
+    11,
+    12
+  ],
+  "theory": [
+    {
+      "id": "u03-th-1",
+      "title": "Phương pháp 3 bước làm bài TOEIC Part 1",
+      "badge": "Chiến thuật",
+      "blocks": [
+        {
+          "type": "image",
+          "heading": "Minh họa phân tích tranh",
+          "image": "/images/p030_img1.png",
+          "caption": "Kỹ năng phân tích tranh nhanh (Trang 30)"
+        },
+        {
+          "type": "list",
+          "heading": "3 bước thực chiến",
+          "items": [
+            "Bước 1 — Phân tích tranh: Tận dụng thời gian nghe hướng dẫn nhìn lướt toàn bộ tranh, xác định nhân vật chính, hành động tay/mắt, trang phục và vị trí sự vật xung quanh.",
+            "Bước 2 — Nghe loại trừ (A, B, C, D cách nhau 5s): Giữ bút/tay theo 4 đáp án, loại ngay câu sai động từ, sai chủ ngữ, hoặc bẫy từ đồng âm.",
+            "Bước 3 — Chốt đáp án & chuyển tranh ngay: Tô đáp án ngay lập tức và nhìn sang bức tranh tiếp theo để lặp lại Bước 1."
+          ]
+        },
+        {
+          "type": "tip",
+          "heading": "Bẫy kinh điển cần tránh ở Part 1",
+          "items": [
+            "Tranh không có người nhưng đáp án lại có 'being + V3/ed' (hành động đang được ai đó thực hiện) -> THƯỜNG SAI.",
+            "Nghe đúng danh từ trong tranh nhưng động từ đi kèm bị sai -> bẫy phổ biến nhất."
+          ]
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "u03-test-1",
+      "title": "Actual Test 1 (Track 8)",
+      "subtitle": "6 câu Part 1 · Có đáp án chuẩn & full transcript 4 câu A–D",
+      "kind": "part1",
+      "track": 8,
+      "instructions": "Mở Track 8, nhìn tranh và chọn A/B/C/D. Sau khi nộp bài, hệ thống sẽ tự động chấm và hiện đầy đủ 4 câu transcript.",
+      "questions": [
+        {
+          "id": "u03-t1-q1",
+          "number": 1,
+          "prompt": "Actual Test 1 — Câu 1",
+          "image": "/images/p032_img1.jpg",
+          "options": [
+            {
+              "label": "A",
+              "text": "He is parking a truck"
+            },
+            {
+              "label": "B",
+              "text": "He is lifting some furniture"
+            },
+            {
+              "label": "C",
+              "text": "He is starting an engine"
+            },
+            {
+              "label": "D",
+              "text": "He is driving a car"
+            }
+          ],
+          "correctAnswer": "B",
+          "hideOptionsDuringTest": true,
+          "transcript": "(A) He is parking a truck\n(B) He is lifting some furniture\n(C) He is starting an engine\n(D) He is driving a car"
+        },
+        {
+          "id": "u03-t1-q2",
+          "number": 2,
+          "prompt": "Actual Test 1 — Câu 2",
+          "image": "/images/p032_img1.jpg",
+          "options": [
+            {
+              "label": "A",
+              "text": "Some curtains have been closed"
+            },
+            {
+              "label": "B",
+              "text": "Some jackets have been laid on a chair"
+            },
+            {
+              "label": "C",
+              "text": "Some people are gathered around a desk"
+            },
+            {
+              "label": "D",
+              "text": "Someone is turning on a lamp"
+            }
+          ],
+          "correctAnswer": "C",
+          "hideOptionsDuringTest": true,
+          "transcript": "(A) Some curtains have been closed\n(B) Some jackets have been laid on a chair\n(C) Some people are gathered around a desk\n(D) Someone is turning on a lamp"
+        },
+        {
+          "id": "u03-t1-q3",
+          "number": 3,
+          "prompt": "Actual Test 1 — Câu 3",
+          "image": "/images/p033_img1.jpg",
+          "options": [
+            {
+              "label": "A",
+              "text": "One of the women is reaching into her bag"
+            },
+            {
+              "label": "B",
+              "text": "The women are waiting in a line"
+            },
+            {
+              "label": "C",
+              "text": "The man is leading a tour group"
+            },
+            {
+              "label": "D",
+              "text": "The man is opening a cash register"
+            }
+          ],
+          "correctAnswer": "B",
+          "hideOptionsDuringTest": true,
+          "transcript": "(A) One of the women is reaching into her bag\n(B) The women are waiting in a line\n(C) The man is leading a tour group\n(D) The man is opening a cash register"
+        },
+        {
+          "id": "u03-t1-q4",
+          "number": 4,
+          "prompt": "Actual Test 1 — Câu 4",
+          "image": "/images/p033_img1.jpg",
+          "options": [
+            {
+              "label": "A",
+              "text": "The man is bending over a bicycle"
+            },
+            {
+              "label": "B",
+              "text": "A wheel has been propped against a stack of bricks"
+            },
+            {
+              "label": "C",
+              "text": "The man is collecting some pieces of wood"
+            },
+            {
+              "label": "D",
+              "text": "A handrail is being installed"
+            }
+          ],
+          "correctAnswer": "A",
+          "hideOptionsDuringTest": true,
+          "transcript": "(A) The man is bending over a bicycle\n(B) A wheel has been propped against a stack of bricks\n(C) The man is collecting some pieces of wood\n(D) A handrail is being installed"
+        },
+        {
+          "id": "u03-t1-q5",
+          "number": 5,
+          "prompt": "Actual Test 1 — Câu 5",
+          "image": "/images/p034_img1.jpg",
+          "options": [
+            {
+              "label": "A",
+              "text": "An armchair has been placed under a window"
+            },
+            {
+              "label": "B",
+              "text": "Some reading materials have fallen on the floor"
+            },
+            {
+              "label": "C",
+              "text": "Some flowers are being watered"
+            },
+            {
+              "label": "D",
+              "text": "Some picture frames are hanging on a wall."
+            }
+          ],
+          "correctAnswer": "D",
+          "hideOptionsDuringTest": true,
+          "transcript": "(A) An armchair has been placed under a window\n(B) Some reading materials have fallen on the floor\n(C) Some flowers are being watered\n(D) Some picture frames are hanging on a wall."
+        },
+        {
+          "id": "u03-t1-q6",
+          "number": 6,
+          "prompt": "Actual Test 1 — Câu 6",
+          "image": "/images/p034_img1.jpg",
+          "options": [
+            {
+              "label": "A",
+              "text": "She is adjusting the height of an umbrella"
+            },
+            {
+              "label": "B",
+              "text": "She is inspecting the tires on a vending cart"
+            },
+            {
+              "label": "C",
+              "text": "There is a mobile food stand on a walkway"
+            },
+            {
+              "label": "D",
+              "text": "There are some cooking utensils on the ground"
+            }
+          ],
+          "correctAnswer": "C",
+          "hideOptionsDuringTest": true,
+          "transcript": "(A) She is adjusting the height of an umbrella\n(B) She is inspecting the tires on a vending cart\n(C) There is a mobile food stand on a walkway\n(D) There are some cooking utensils on the ground"
+        }
+      ]
+    },
+    {
+      "id": "u03-test-2",
+      "title": "Actual Test 2 (Track 9)",
+      "subtitle": "6 câu Part 1 · Có đáp án chuẩn & full transcript 4 câu A–D",
+      "kind": "part1",
+      "track": 9,
+      "instructions": "Mở Track 9, nhìn tranh và chọn A/B/C/D. Sau khi nộp bài, hệ thống sẽ tự động chấm và hiện đầy đủ 4 câu transcript.",
+      "questions": [
+        {
+          "id": "u03-t2-q1",
+          "number": 1,
+          "prompt": "Actual Test 2 — Câu 1",
+          "image": "/images/p035_img1.jpg",
+          "options": [
+            {
+              "label": "A",
+              "text": "he is folding some clothes"
+            },
+            {
+              "label": "B",
+              "text": "he is looking into a laundry cart"
+            },
+            {
+              "label": "C",
+              "text": "he is removing some clothes from hanger"
+            },
+            {
+              "label": "D",
+              "text": "she is standing in front of washing machine."
+            }
+          ],
+          "correctAnswer": "B",
+          "hideOptionsDuringTest": true,
+          "transcript": "(A) he is folding some clothes\n(B) he is looking into a laundry cart\n(C) he is removing some clothes from hanger\n(D) she is standing in front of washing machine."
+        },
+        {
+          "id": "u03-t2-q2",
+          "number": 2,
+          "prompt": "Actual Test 2 — Câu 2",
+          "image": "/images/p035_img1.jpg",
+          "options": [
+            {
+              "label": "A",
+              "text": "The man is leaning against a doorway"
+            },
+            {
+              "label": "B",
+              "text": "The man is opening up a package"
+            },
+            {
+              "label": "C",
+              "text": "One of the women is plugging in printer"
+            },
+            {
+              "label": "D",
+              "text": "One of the women is wearing glasses"
+            }
+          ],
+          "correctAnswer": "D",
+          "hideOptionsDuringTest": true,
+          "transcript": "(A) The man is leaning against a doorway\n(B) The man is opening up a package\n(C) One of the women is plugging in printer\n(D) One of the women is wearing glasses"
+        },
+        {
+          "id": "u03-t2-q3",
+          "number": 3,
+          "prompt": "Actual Test 2 — Câu 3",
+          "image": "/images/p036_img1.jpg",
+          "options": [
+            {
+              "label": "A",
+              "text": "She is attaching price tags to some merchandise"
+            },
+            {
+              "label": "B",
+              "text": "She is piling up some boxes"
+            },
+            {
+              "label": "C",
+              "text": "She is holding up some fruit"
+            },
+            {
+              "label": "D",
+              "text": "She is throwing away a plastic bag"
+            }
+          ],
+          "correctAnswer": "C",
+          "hideOptionsDuringTest": true,
+          "transcript": "(A) She is attaching price tags to some merchandise\n(B) She is piling up some boxes\n(C) She is holding up some fruit\n(D) She is throwing away a plastic bag"
+        },
+        {
+          "id": "u03-t2-q4",
+          "number": 4,
+          "prompt": "Actual Test 2 — Câu 4",
+          "image": "/images/p036_img1.jpg",
+          "options": [
+            {
+              "label": "A",
+              "text": "A jacket has been placed on the ground"
+            },
+            {
+              "label": "B",
+              "text": "A man is watering some flowers"
+            },
+            {
+              "label": "C",
+              "text": "A garden has been planted outside of a building."
+            },
+            {
+              "label": "D",
+              "text": "A man is putting some tools in a toolbox"
+            }
+          ],
+          "correctAnswer": "C",
+          "hideOptionsDuringTest": true,
+          "transcript": "(A) A jacket has been placed on the ground\n(B) A man is watering some flowers\n(C) A garden has been planted outside of a building.\n(D) A man is putting some tools in a toolbox"
+        },
+        {
+          "id": "u03-t2-q5",
+          "number": 5,
+          "prompt": "Actual Test 2 — Câu 5",
+          "image": "/images/p037_img1.jpg",
+          "options": [
+            {
+              "label": "A",
+              "text": "Some chairs are stacked in the corner"
+            },
+            {
+              "label": "B",
+              "text": "Some light fixtures are mounted on the walls"
+            },
+            {
+              "label": "C",
+              "text": "Some tables are covered with tablecloths"
+            },
+            {
+              "label": "D",
+              "text": "Some furniture is on display in a window"
+            }
+          ],
+          "correctAnswer": "B",
+          "hideOptionsDuringTest": true,
+          "transcript": "(A) Some chairs are stacked in the corner\n(B) Some light fixtures are mounted on the walls\n(C) Some tables are covered with tablecloths\n(D) Some furniture is on display in a window"
+        },
+        {
+          "id": "u03-t2-q6",
+          "number": 6,
+          "prompt": "Actual Test 2 — Câu 6",
+          "image": "/images/p037_img1.jpg",
+          "options": [
+            {
+              "label": "A",
+              "text": "One of the employees is walking with an empty tray"
+            },
+            {
+              "label": "B",
+              "text": "One of the employees is taping sign to a board"
+            },
+            {
+              "label": "C",
+              "text": "One of the employees is carrying a pair of scissors."
+            },
+            {
+              "label": "D",
+              "text": "One of the employees is hanging an apron on a hook"
+            }
+          ],
+          "correctAnswer": "A",
+          "hideOptionsDuringTest": true,
+          "transcript": "(A) One of the employees is walking with an empty tray\n(B) One of the employees is taping sign to a board\n(C) One of the employees is carrying a pair of scissors.\n(D) One of the employees is hanging an apron on a hook"
+        }
+      ]
+    },
+    {
+      "id": "u03-test-3",
+      "title": "Actual Test 3 (Track 10)",
+      "subtitle": "6 câu Part 1 · Có đáp án chuẩn & full transcript 4 câu A–D",
+      "kind": "part1",
+      "track": 10,
+      "instructions": "Mở Track 10, nhìn tranh và chọn A/B/C/D. Sau khi nộp bài, hệ thống sẽ tự động chấm và hiện đầy đủ 4 câu transcript.",
+      "questions": [
+        {
+          "id": "u03-t3-q1",
+          "number": 1,
+          "prompt": "Actual Test 3 — Câu 1",
+          "image": "/images/p038_img1.jpg",
+          "options": [
+            {
+              "label": "A",
+              "text": "He is leaning over a container"
+            },
+            {
+              "label": "B",
+              "text": "He is digging in a garden"
+            },
+            {
+              "label": "C",
+              "text": "He is replacing some floor tiles"
+            },
+            {
+              "label": "D",
+              "text": "He is trimming some trees"
+            }
+          ],
+          "correctAnswer": "A",
+          "hideOptionsDuringTest": true,
+          "transcript": "(A) He is leaning over a container\n(B) He is digging in a garden\n(C) He is replacing some floor tiles\n(D) He is trimming some trees"
+        },
+        {
+          "id": "u03-t3-q2",
+          "number": 2,
+          "prompt": "Actual Test 3 — Câu 2",
+          "image": "/images/p038_img2.jpg",
+          "options": [
+            {
+              "label": "A",
+              "text": "A customer is picking up some clothing at a dry cleaner’s"
+            },
+            {
+              "label": "B",
+              "text": "A customer is trying on a jacket"
+            },
+            {
+              "label": "C",
+              "text": "A customer is handing a worker some cash"
+            },
+            {
+              "label": "D",
+              "text": "A worker is typing on a computer"
+            }
+          ],
+          "correctAnswer": "A",
+          "hideOptionsDuringTest": true,
+          "transcript": "(A) A customer is picking up some clothing at a dry cleaner’s\n(B) A customer is trying on a jacket\n(C) A customer is handing a worker some cash\n(D) A worker is typing on a computer"
+        },
+        {
+          "id": "u03-t3-q3",
+          "number": 3,
+          "prompt": "Actual Test 3 — Câu 3",
+          "image": "/images/p039_img1.jpg",
+          "options": [
+            {
+              "label": "A",
+              "text": "She is paying for her meal"
+            },
+            {
+              "label": "B",
+              "text": "She is pouring a beverage"
+            },
+            {
+              "label": "C",
+              "text": "She is facing a refrigerated display case"
+            },
+            {
+              "label": "D",
+              "text": "She is ordering her lunch from a server."
+            }
+          ],
+          "correctAnswer": "C",
+          "hideOptionsDuringTest": true,
+          "transcript": "(A) She is paying for her meal\n(B) She is pouring a beverage\n(C) She is facing a refrigerated display case\n(D) She is ordering her lunch from a server."
+        },
+        {
+          "id": "u03-t3-q4",
+          "number": 4,
+          "prompt": "Actual Test 3 — Câu 4",
+          "image": "/images/p039_img2.jpg",
+          "options": [
+            {
+              "label": "A",
+              "text": "He is putting vegetables into a bag"
+            },
+            {
+              "label": "B",
+              "text": "He is setting up a tent"
+            },
+            {
+              "label": "C",
+              "text": "The rear doors of a van are closed"
+            },
+            {
+              "label": "D",
+              "text": "Some boxes have been stored inside a vehicle"
+            }
+          ],
+          "correctAnswer": "D",
+          "hideOptionsDuringTest": true,
+          "transcript": "(A) He is putting vegetables into a bag\n(B) He is setting up a tent\n(C) The rear doors of a van are closed\n(D) Some boxes have been stored inside a vehicle"
+        },
+        {
+          "id": "u03-t3-q5",
+          "number": 5,
+          "prompt": "Actual Test 3 — Câu 5",
+          "image": "/images/p040_img1.jpg",
+          "options": [
+            {
+              "label": "A",
+              "text": "The speaker is positioned next to a podium"
+            },
+            {
+              "label": "B",
+              "text": "The man is drawing a graph on a presentation board"
+            },
+            {
+              "label": "C",
+              "text": "One of the women is watching a video"
+            },
+            {
+              "label": "D",
+              "text": "One of the women is adjusting her glasses"
+            }
+          ],
+          "correctAnswer": "B",
+          "hideOptionsDuringTest": true,
+          "transcript": "(A) The speaker is positioned next to a podium\n(B) The man is drawing a graph on a presentation board\n(C) One of the women is watching a video\n(D) One of the women is adjusting her glasses"
+        },
+        {
+          "id": "u03-t3-q6",
+          "number": 6,
+          "prompt": "Actual Test 3 — Câu 6",
+          "image": "/images/p040_img2.jpg",
+          "options": [
+            {
+              "label": "A",
+              "text": "Some chairs have been arranged on a balcony"
+            },
+            {
+              "label": "B",
+              "text": "A clock has been propped up on a shelf"
+            },
+            {
+              "label": "C",
+              "text": "Some place mats are laid out on a bench"
+            },
+            {
+              "label": "D",
+              "text": "A light fixture is hanging above a dining area."
+            }
+          ],
+          "correctAnswer": "D",
+          "hideOptionsDuringTest": true,
+          "transcript": "(A) Some chairs have been arranged on a balcony\n(B) A clock has been propped up on a shelf\n(C) Some place mats are laid out on a bench\n(D) A light fixture is hanging above a dining area."
+        }
+      ]
+    },
+    {
+      "id": "u03-test-4",
+      "title": "Actual Test 4 (Track 11)",
+      "subtitle": "6 câu Part 1 · Có đáp án chuẩn & full transcript 4 câu A–D",
+      "kind": "part1",
+      "track": 11,
+      "instructions": "Mở Track 11, nhìn tranh và chọn A/B/C/D. Sau khi nộp bài, hệ thống sẽ tự động chấm và hiện đầy đủ 4 câu transcript.",
+      "questions": [
+        {
+          "id": "u03-t4-q1",
+          "number": 1,
+          "prompt": "Actual Test 4 — Câu 1",
+          "image": "/images/p041_img1.jpg",
+          "options": [
+            {
+              "label": "A",
+              "text": "She is kneeling in front of a chalkboard"
+            },
+            {
+              "label": "B",
+              "text": "She is a sweeping a tile floor"
+            },
+            {
+              "label": "C",
+              "text": "She is signing a receipt"
+            },
+            {
+              "label": "D",
+              "text": "She is clearing off a countertop"
+            }
+          ],
+          "correctAnswer": "A",
+          "hideOptionsDuringTest": true,
+          "transcript": "(A) She is kneeling in front of a chalkboard\n(B) She is a sweeping a tile floor\n(C) She is signing a receipt\n(D) She is clearing off a countertop"
+        },
+        {
+          "id": "u03-t4-q2",
+          "number": 2,
+          "prompt": "Actual Test 4 — Câu 2",
+          "image": "/images/p041_img2.jpg",
+          "options": [
+            {
+              "label": "A",
+              "text": "A man is polishing the floor"
+            },
+            {
+              "label": "B",
+              "text": "A man is unzipping a suitcase"
+            },
+            {
+              "label": "C",
+              "text": "A man is picking up a cushion"
+            },
+            {
+              "label": "D",
+              "text": "A man is drinking from a bottle"
+            }
+          ],
+          "correctAnswer": "D",
+          "hideOptionsDuringTest": true,
+          "transcript": "(A) A man is polishing the floor\n(B) A man is unzipping a suitcase\n(C) A man is picking up a cushion\n(D) A man is drinking from a bottle"
+        },
+        {
+          "id": "u03-t4-q3",
+          "number": 3,
+          "prompt": "Actual Test 4 — Câu 3",
+          "image": "/images/p042_img1.jpg",
+          "options": [
+            {
+              "label": "A",
+              "text": "An announcer is setting down a microphone"
+            },
+            {
+              "label": "B",
+              "text": "Some workers are constructing a platform"
+            },
+            {
+              "label": "C",
+              "text": "There are some performers on a stage"
+            },
+            {
+              "label": "D",
+              "text": "Some musicians are unpacking their equipment"
+            }
+          ],
+          "correctAnswer": "C",
+          "hideOptionsDuringTest": true,
+          "transcript": "(A) An announcer is setting down a microphone\n(B) Some workers are constructing a platform\n(C) There are some performers on a stage\n(D) Some musicians are unpacking their equipment"
+        },
+        {
+          "id": "u03-t4-q4",
+          "number": 4,
+          "prompt": "Actual Test 4 — Câu 4",
+          "image": "/images/p042_img2.jpg",
+          "options": [
+            {
+              "label": "A",
+              "text": "The woman is hanging up some posters"
+            },
+            {
+              "label": "B",
+              "text": "The woman is writing on a document"
+            },
+            {
+              "label": "C",
+              "text": "A laptop is being put away"
+            },
+            {
+              "label": "D",
+              "text": "A flowerpot is being stored on a shelf"
+            }
+          ],
+          "correctAnswer": "B",
+          "hideOptionsDuringTest": true,
+          "transcript": "(A) The woman is hanging up some posters\n(B) The woman is writing on a document\n(C) A laptop is being put away\n(D) A flowerpot is being stored on a shelf"
+        },
+        {
+          "id": "u03-t4-q5",
+          "number": 5,
+          "prompt": "Actual Test 4 — Câu 5",
+          "image": "/images/p043_img1.jpg",
+          "options": [
+            {
+              "label": "A",
+              "text": "Some passengers are waiting on the walkway"
+            },
+            {
+              "label": "B",
+              "text": "Some bicycles are mounted on a bus"
+            },
+            {
+              "label": "C",
+              "text": "A bus is being driven down a road"
+            },
+            {
+              "label": "D",
+              "text": "A garage door has been opened"
+            }
+          ],
+          "correctAnswer": "C",
+          "hideOptionsDuringTest": true,
+          "transcript": "(A) Some passengers are waiting on the walkway\n(B) Some bicycles are mounted on a bus\n(C) A bus is being driven down a road\n(D) A garage door has been opened"
+        },
+        {
+          "id": "u03-t4-q6",
+          "number": 6,
+          "prompt": "Actual Test 4 — Câu 6",
+          "image": "/images/p043_img2.jpg",
+          "options": [
+            {
+              "label": "A",
+              "text": ""
+            },
+            {
+              "label": "B",
+              "text": ""
+            },
+            {
+              "label": "C",
+              "text": ""
+            },
+            {
+              "label": "D",
+              "text": ""
+            }
+          ],
+          "correctAnswer": "",
+          "hideOptionsDuringTest": true,
+          "transcript": ""
+        }
+      ]
+    },
+    {
+      "id": "u03-test-5",
+      "title": "Actual Test 5 (Track 12)",
+      "subtitle": "6 câu Part 1 · Có đáp án chuẩn & full transcript 4 câu A–D",
+      "kind": "part1",
+      "track": 12,
+      "instructions": "Mở Track 12, nhìn tranh và chọn A/B/C/D. Sau khi nộp bài, hệ thống sẽ tự động chấm và hiện đầy đủ 4 câu transcript.",
+      "questions": [
+        {
+          "id": "u03-t5-q1",
+          "number": 1,
+          "prompt": "Actual Test 5 — Câu 1",
+          "image": "/images/p044_img1.jpg",
+          "options": [
+            {
+              "label": "A",
+              "text": "The people are watching a presentation"
+            },
+            {
+              "label": "B",
+              "text": "Some books are being placed on a cart"
+            },
+            {
+              "label": "C",
+              "text": "The people are kneeing in front of a shelf"
+            },
+            {
+              "label": "D",
+              "text": "The people are visiting a library"
+            }
+          ],
+          "correctAnswer": "D",
+          "hideOptionsDuringTest": true,
+          "transcript": "(A) The people are watching a presentation\n(B) Some books are being placed on a cart\n(C) The people are kneeing in front of a shelf\n(D) The people are visiting a library"
+        },
+        {
+          "id": "u03-t5-q2",
+          "number": 2,
+          "prompt": "Actual Test 5 — Câu 2",
+          "image": "/images/p044_img1.jpg",
+          "options": [
+            {
+              "label": "A",
+              "text": "The women are facing each other"
+            },
+            {
+              "label": "B",
+              "text": "The women are walking together"
+            },
+            {
+              "label": "C",
+              "text": "One of the women is an iremoving tem from her purse"
+            },
+            {
+              "label": "D",
+              "text": "One of the women is drinking from a coffee cup"
+            }
+          ],
+          "correctAnswer": "C",
+          "hideOptionsDuringTest": true,
+          "transcript": "(A) The women are facing each other\n(B) The women are walking together\n(C) One of the women is an iremoving tem from her purse\n(D) One of the women is drinking from a coffee cup"
+        },
+        {
+          "id": "u03-t5-q3",
+          "number": 3,
+          "prompt": "Actual Test 5 — Câu 3",
+          "image": "/images/p045_img1.jpg",
+          "options": [
+            {
+              "label": "A",
+              "text": "One of the men is emptying out a plastic bag"
+            },
+            {
+              "label": "B",
+              "text": "They are waiting in line at a checkout counter"
+            },
+            {
+              "label": "C",
+              "text": "One of the men is pointing at some flowers"
+            },
+            {
+              "label": "D",
+              "text": "They are selecting some fruits and vegetables"
+            }
+          ],
+          "correctAnswer": "C",
+          "hideOptionsDuringTest": true,
+          "transcript": "(A) One of the men is emptying out a plastic bag\n(B) They are waiting in line at a checkout counter\n(C) One of the men is pointing at some flowers\n(D) They are selecting some fruits and vegetables"
+        },
+        {
+          "id": "u03-t5-q4",
+          "number": 4,
+          "prompt": "Actual Test 5 — Câu 4",
+          "image": "/images/p045_img1.jpg",
+          "options": [
+            {
+              "label": "A",
+              "text": "Some plants have been arranged in a row"
+            },
+            {
+              "label": "B",
+              "text": "The woman is leaning against a window"
+            },
+            {
+              "label": "C",
+              "text": "Some cabinets have been opened at a workstation"
+            },
+            {
+              "label": "D",
+              "text": "The woman is reading a billboard"
+            }
+          ],
+          "correctAnswer": "A",
+          "hideOptionsDuringTest": true,
+          "transcript": "(A) Some plants have been arranged in a row\n(B) The woman is leaning against a window\n(C) Some cabinets have been opened at a workstation\n(D) The woman is reading a billboard"
+        },
+        {
+          "id": "u03-t5-q5",
+          "number": 5,
+          "prompt": "Actual Test 5 — Câu 5",
+          "image": "/images/p046_img1.jpg",
+          "options": [
+            {
+              "label": "A",
+              "text": "A house overlooks is fishing pier"
+            },
+            {
+              "label": "B",
+              "text": "Ducks are swimming in a lake"
+            },
+            {
+              "label": "C",
+              "text": "A bridge crosses over a river"
+            },
+            {
+              "label": "D",
+              "text": "Some trees border a pond"
+            }
+          ],
+          "correctAnswer": "D",
+          "hideOptionsDuringTest": true,
+          "transcript": "(A) A house overlooks is fishing pier\n(B) Ducks are swimming in a lake\n(C) A bridge crosses over a river\n(D) Some trees border a pond"
+        },
+        {
+          "id": "u03-t5-q6",
+          "number": 6,
+          "prompt": "Actual Test 5 — Câu 6",
+          "image": "/images/p046_img1.jpg",
+          "options": [
+            {
+              "label": "A",
+              "text": "One of the women is picking up a suitcase"
+            },
+            {
+              "label": "B",
+              "text": "One of the women is holding a notebook under her arm"
+            },
+            {
+              "label": "C",
+              "text": "One of the women is standing in the doorway"
+            },
+            {
+              "label": "D",
+              "text": "One of the women is posting a sign on the wall."
+            }
+          ],
+          "correctAnswer": "B",
+          "hideOptionsDuringTest": true,
+          "transcript": "(A) One of the women is picking up a suitcase\n(B) One of the women is holding a notebook under her arm\n(C) One of the women is standing in the doorway\n(D) One of the women is posting a sign on the wall."
+        }
+      ]
+    }
+  ],
+  "theoryCount": 1,
+  "exerciseSetCount": 5,
+  "totalQuestions": 30
+}

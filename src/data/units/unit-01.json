@@ -1,0 +1,1132 @@
+{
+  "id": "unit-01",
+  "lessonNumber": 1,
+  "title": "LESSON 1 – PART 1: LÀM QUEN TỪ VỰNG",
+  "shortTitle": "Part 1: Làm quen từ vựng & Phân tích tranh",
+  "skill": "listening",
+  "part": "Part 1",
+  "pageRange": "2–17",
+  "description": "Phân loại 3 dạng tranh TOEIC Part 1, bộ từ vựng hành động/đồ vật/bị động kèm Track 1–2 và 5 đề Power Listening.",
+  "tracks": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "theory": [
+    {
+      "id": "u01-th-1",
+      "title": "Sơ đồ & 3 Dạng tranh trọng tâm trong Part 1",
+      "badge": "Chiến thuật",
+      "blocks": [
+        {
+          "type": "image",
+          "heading": "Sơ đồ phân tích tranh Part 1",
+          "image": "/images/p003_img1.png",
+          "caption": "Sơ đồ phân tích nhân vật, hành động và sự vật (Trang 3)"
+        },
+        {
+          "type": "list",
+          "heading": "Dạng 1: Bức tranh chỉ có 1 người",
+          "items": [
+            "Đáp án thường mô tả hành động của nhân vật (S + is + V-ing + ...), có cùng chủ ngữ nên ĐỘNG TỪ quyết định đúng – sai.",
+            "Trường hợp khác: mô tả trang phục hoặc diện mạo (He's wearing a jacket...).",
+            "Lưu ý: Tập trung nghe động từ thay vì chỉ nghe danh từ; loại ngay đáp án có hành động/vật không xuất hiện trong ảnh."
+          ]
+        },
+        {
+          "type": "list",
+          "heading": "Dạng 2: Bức tranh có 2 người trở lên",
+          "items": [
+            "Xác định hành động của tất cả nhân vật, đặc biệt chú ý nhân vật nổi bật nhất.",
+            "Cẩn thận bẫy ghép nhầm hành động của người này sang người kia hoặc gộp tất cả mọi người cùng làm hành động của 1 người.",
+            "Đáp án có thể dùng câu bị động hiện tại tiếp diễn (S + is/are + being + P.P.) chỉ sự vật đang chịu tác động."
+          ]
+        },
+        {
+          "type": "list",
+          "heading": "Dạng 3: Bức tranh có người và sự vật / chỉ có vật",
+          "items": [
+            "Đáp án có thể mô tả mối quan hệ giữa người và vật, hoặc chỉ tập trung vào trạng thái/vị trí của sự vật.",
+            "Chú ý cấu trúc bị động hoàn thành (has/have been + P.P.) và giới từ chỉ vị trí (on, next to, against, above, behind...)."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u01-th-2",
+      "title": "II. Language Building — Từ vựng hành động & Đồ vật (Track 1 & 2)",
+      "badge": "Từ vựng + Audio",
+      "blocks": [
+        {
+          "type": "vocab-track",
+          "heading": "No. 1 — Động từ mô tả hành động phổ biến (Track 1)",
+          "track": 1,
+          "items": [
+            "Checking",
+            "Examining",
+            "Inspecting",
+            "Looking at",
+            "Hearing into",
+            "Reviewing",
+            "Hanging up",
+            "Holding",
+            "Pointing at",
+            "Reaching for",
+            "Taking an order",
+            "Paying for",
+            "Adjusting",
+            "Lifting",
+            "Loading",
+            "Mopping",
+            "Mowing",
+            "Carrying",
+            "Cleaning",
+            "Filling",
+            "Fixing",
+            "Repairing",
+            "Pouring",
+            "Pulling",
+            "Pushing",
+            "Stacking",
+            "Sweeping",
+            "Operating",
+            "Wiping",
+            "Climbing",
+            "Lying on",
+            "Leaning against",
+            "Writing on",
+            "Sitting at",
+            "Standing in line",
+            "Waiting in line",
+            "Boarding",
+            "Crossing",
+            "Exiting",
+            "Facing",
+            "Waving",
+            "Walking along",
+            "Talking on the telephone",
+            "Trying on",
+            "Putting on"
+          ]
+        },
+        {
+          "type": "vocab-track",
+          "heading": "No. 2 — Danh từ đồ vật, phương tiện & địa điểm",
+          "items": [
+            "Drawer",
+            "Mechanical part",
+            "Microscope",
+            "Notepad",
+            "Photocopier",
+            "Projector",
+            "Rack",
+            "Wheel",
+            "Work vest",
+            "Beverage",
+            "Document",
+            "Equipment",
+            "Fabric",
+            "Grocery",
+            "Item",
+            "Merchandise",
+            "Musical instrument",
+            "Vehicle",
+            "Arch way",
+            "Cash register",
+            "Ceiling",
+            "Construction site",
+            "Dock",
+            "Fence",
+            "Doorway",
+            "Hallway",
+            "Outdoor market",
+            "Pier",
+            "Pillow",
+            "Walkway"
+          ]
+        },
+        {
+          "type": "vocab-track",
+          "heading": "No. 3 — Cụm bị động trạng thái & Giới từ vị trí (Track 2)",
+          "track": 2,
+          "items": [
+            "Be arranged",
+            "Be attached to",
+            "Be being loaded",
+            "Be being unloaded",
+            "Be hanging",
+            "Be harvested",
+            "Be lined up in rows",
+            "Be on display",
+            "Be displayed",
+            "Be packed",
+            "Be placed",
+            "Be positioned",
+            "Be prop against",
+            "Be reflected",
+            "Be under construction",
+            "Be crowded with",
+            "Be located",
+            "Be docked",
+            "Be stationed",
+            "Be covered with",
+            "Be sat",
+            "Be laid down",
+            "Above the bridge",
+            "Across the water",
+            "Against the wall",
+            "Along the lake",
+            "Be scattered",
+            "Be secured to",
+            "Be fastened to",
+            "Be stacked up",
+            "Be piled up",
+            "Be stocked with",
+            "Be filled with",
+            "Be suspended",
+            "Be tied to",
+            "Be unoccupied",
+            "Be emptied",
+            "Be eliminated by",
+            "Behind the vehicle",
+            "Between the trees",
+            "Both sides of",
+            "From a ceiling",
+            "Near the river",
+            "Next to the mirror",
+            "On the platform",
+            "Toward the stream",
+            "In the corner of the room",
+            "Under a counter"
+          ]
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "u01-exam",
+      "title": "I. Examination — Làm quen 3 dạng tranh Part 1",
+      "subtitle": "3 câu mẫu có sẵn đáp án & giải thích",
+      "kind": "part1",
+      "instructions": "Quan sát tranh và chọn câu mô tả chính xác nhất (A, B, C hoặc D).",
+      "questions": [
+        {
+          "id": "u01-exam-q1-1",
+          "number": 1,
+          "prompt": "Quan sát bức tranh số 1 và chọn câu mô tả chính xác nhất:",
+          "options": [
+            {
+              "label": "A",
+              "text": "He’s picking up a bag"
+            },
+            {
+              "label": "B",
+              "text": "He’s cycling on a road"
+            },
+            {
+              "label": "C",
+              "text": "He’s climbing some rocks"
+            },
+            {
+              "label": "D",
+              "text": "He’s wearing a jacket"
+            }
+          ],
+          "correctAnswer": "D",
+          "image": "/images/p002_img1.jpg",
+          "explanation": "Người đàn ông đang mặc áo khoác đi bộ vác bao trên vai (He's wearing a jacket), không nhặt túi, không đạp xe, không leo đá."
+        },
+        {
+          "id": "u01-exam-q2-2",
+          "number": 2,
+          "prompt": "Quan sát bức tranh số 2 và chọn câu mô tả chính xác nhất:",
+          "options": [
+            {
+              "label": "A",
+              "text": "A man is pushing a shopping cart"
+            },
+            {
+              "label": "B",
+              "text": "A man is paying for some groceries"
+            },
+            {
+              "label": "C",
+              "text": "Some merchandise is arranged on shelves"
+            },
+            {
+              "label": "D",
+              "text": "Some baskets are lined up on the floor"
+            }
+          ],
+          "correctAnswer": "C",
+          "image": "/images/p002_img2.jpg",
+          "explanation": "Hàng hóa được sắp xếp ngay ngắn trên kệ (Some merchandise is arranged on shelves). Người đàn ông cầm giỏ chứ không đẩy xe đẩy hay thanh toán."
+        },
+        {
+          "id": "u01-exam-q3-3",
+          "number": 3,
+          "prompt": "Quan sát bức tranh số 3 và chọn câu mô tả chính xác nhất:",
+          "options": [
+            {
+              "label": "A",
+              "text": "Items have been placed in a shopping cart"
+            },
+            {
+              "label": "B",
+              "text": "Some vegetables are on display in a store"
+            },
+            {
+              "label": "C",
+              "text": "Ceiling lights are being installed"
+            },
+            {
+              "label": "D",
+              "text": "Flowers are being planted in pots"
+            }
+          ],
+          "correctAnswer": "B",
+          "image": "/images/p002_img3.jpg",
+          "explanation": "Rau củ quả (tỏi tây, cà chua, dưa chuột) đang được trưng bày trong cửa hàng (Some vegetables are on display in a store)."
+        }
+      ]
+    },
+    {
+      "id": "u01-test-1",
+      "title": "Power Listening — Actual Test 1 (Track 3)",
+      "subtitle": "6 câu tranh Part 1 · Kèm gợi ý câu điền từ theo sách",
+      "kind": "part1",
+      "track": 3,
+      "instructions": "Mở Track 3, quan sát từng bức tranh kết hợp gợi ý trong sách và chọn đáp án đúng nhất.",
+      "questions": [
+        {
+          "id": "u01-t1-q1",
+          "number": 1,
+          "prompt": "Tranh số 1 — Nghe Track 3 và chọn đáp án mô tả đúng bức tranh:",
+          "image": "/images/p007_img1.jpg",
+          "options": [
+            {
+              "label": "A",
+              "text": "She’s …………….. the door"
+            },
+            {
+              "label": "B",
+              "text": "She’s ………. ………. the sofa"
+            },
+            {
+              "label": "C",
+              "text": "She’s ………. a piece of ………."
+            },
+            {
+              "label": "D",
+              "text": "She’s ………… a letter"
+            }
+          ],
+          "correctAnswer": "",
+          "hideOptionsDuringTest": false
+        },
+        {
+          "id": "u01-t1-q2",
+          "number": 2,
+          "prompt": "Tranh số 2 — Nghe Track 3 và chọn đáp án mô tả đúng bức tranh:",
+          "image": "/images/p008_img1.jpg",
+          "options": [
+            {
+              "label": "A",
+              "text": "There’s a ……… in the tower"
+            },
+            {
+              "label": "B",
+              "text": "There’s a towel ……… …………"
+            },
+            {
+              "label": "C",
+              "text": "There’s a ………….on the balcony"
+            },
+            {
+              "label": "D",
+              "text": "There’s a …….. next to the ………"
+            }
+          ],
+          "correctAnswer": "",
+          "hideOptionsDuringTest": false
+        },
+        {
+          "id": "u01-t1-q3",
+          "number": 3,
+          "prompt": "Tranh số 3 — Nghe Track 3 và chọn đáp án mô tả đúng bức tranh:",
+          "image": "/images/p008_img2.jpg",
+          "options": [
+            {
+              "label": "A",
+              "text": "He’s …………… a magazine"
+            },
+            {
+              "label": "B",
+              "text": "He’s ………. …….. a display case"
+            },
+            {
+              "label": "C",
+              "text": "He’s ………… ……… a vehicle"
+            },
+            {
+              "label": "D",
+              "text": "He’s ………… ………… a sign"
+            }
+          ],
+          "correctAnswer": "",
+          "hideOptionsDuringTest": false
+        },
+        {
+          "id": "u01-t1-q4",
+          "number": 4,
+          "prompt": "Tranh số 4 — Nghe Track 3 và chọn đáp án mô tả đúng bức tranh:",
+          "image": "/images/p008_img3.jpg",
+          "options": [
+            {
+              "label": "A",
+              "text": "They’re ……… ……… at a desk"
+            },
+            {
+              "label": "B",
+              "text": "They’re ……….. each other ………. \na computer"
+            },
+            {
+              "label": "C",
+              "text": "They’re …………… decorations"
+            },
+            {
+              "label": "D",
+              "text": "They’re …………… some furniture \nin room"
+            }
+          ],
+          "correctAnswer": "",
+          "hideOptionsDuringTest": false
+        },
+        {
+          "id": "u01-t1-q5",
+          "number": 5,
+          "prompt": "Tranh số 5 — Nghe Track 3 và chọn đáp án mô tả đúng bức tranh:",
+          "image": "/images/p009_img1.jpg",
+          "options": [
+            {
+              "label": "A",
+              "text": "He’s ………….. a car"
+            },
+            {
+              "label": "B",
+              "text": "He’s …………….. a wheelbarrow"
+            },
+            {
+              "label": "C",
+              "text": "He’s …………. air ………. a tire"
+            },
+            {
+              "label": "D",
+              "text": "He’s …………… boxes"
+            }
+          ],
+          "correctAnswer": "",
+          "hideOptionsDuringTest": false
+        },
+        {
+          "id": "u01-t1-q6",
+          "number": 6,
+          "prompt": "Tranh số 6 — Nghe Track 3 và chọn đáp án mô tả đúng bức tranh:",
+          "image": "/images/p009_img2.jpg",
+          "options": [
+            {
+              "label": "A",
+              "text": "They’re ……… …….. a path"
+            },
+            {
+              "label": "B",
+              "text": "They’re ………….. the grass"
+            },
+            {
+              "label": "C",
+              "text": "They’re ……… ……… their maps"
+            },
+            {
+              "label": "D",
+              "text": "They’re ……….. in a circle"
+            }
+          ],
+          "correctAnswer": "",
+          "hideOptionsDuringTest": false
+        }
+      ]
+    },
+    {
+      "id": "u01-test-2",
+      "title": "Power Listening — Actual Test 2 (Track 4)",
+      "subtitle": "6 câu tranh Part 1 · Kèm gợi ý câu điền từ theo sách",
+      "kind": "part1",
+      "track": 4,
+      "instructions": "Mở Track 4, quan sát từng bức tranh kết hợp gợi ý trong sách và chọn đáp án đúng nhất.",
+      "questions": [
+        {
+          "id": "u01-t2-q1",
+          "number": 1,
+          "prompt": "Tranh số 1 — Nghe Track 4 và chọn đáp án mô tả đúng bức tranh:",
+          "image": "/images/p009_img3.jpg",
+          "options": [
+            {
+              "label": "A",
+              "text": "They’re ……… ………. the screen"
+            },
+            {
+              "label": "B",
+              "text": "They’re …. …….. …….. each other"
+            },
+            {
+              "label": "C",
+              "text": "They’re ………. the desk"
+            },
+            {
+              "label": "D",
+              "text": "They’re ………….. the walls"
+            }
+          ],
+          "correctAnswer": "",
+          "hideOptionsDuringTest": false
+        },
+        {
+          "id": "u01-t2-q2",
+          "number": 2,
+          "prompt": "Tranh số 2 — Nghe Track 4 và chọn đáp án mô tả đúng bức tranh:",
+          "image": "/images/p010_img1.jpg",
+          "options": [
+            {
+              "label": "A",
+              "text": "She’s …………… some shoe boxes"
+            },
+            {
+              "label": "B",
+              "text": "She’s …………… a shoe"
+            },
+            {
+              "label": "C",
+              "text": "She’s ………. ………… a shelf"
+            },
+            {
+              "label": "D",
+              "text": "She’s ………….. a handbag"
+            }
+          ],
+          "correctAnswer": "",
+          "hideOptionsDuringTest": false
+        },
+        {
+          "id": "u01-t2-q3",
+          "number": 3,
+          "prompt": "Tranh số 3 — Nghe Track 4 và chọn đáp án mô tả đúng bức tranh:",
+          "image": "/images/p010_img2.jpg",
+          "options": [
+            {
+              "label": "A",
+              "text": "He’s ………….. a tool belt"
+            },
+            {
+              "label": "B",
+              "text": "He’s ……….. ……….. a house"
+            },
+            {
+              "label": "C",
+              "text": "He’s …………… some wood"
+            },
+            {
+              "label": "D",
+              "text": "He’s ………. ………… this hat"
+            }
+          ],
+          "correctAnswer": "",
+          "hideOptionsDuringTest": false
+        },
+        {
+          "id": "u01-t2-q4",
+          "number": 4,
+          "prompt": "Tranh số 4 — Nghe Track 4 và chọn đáp án mô tả đúng bức tranh:",
+          "image": "/images/p010_img3.jpg",
+          "options": [
+            {
+              "label": "A",
+              "text": "Trees are being …………….. down \nthe river"
+            },
+            {
+              "label": "B",
+              "text": "Buildings are ………………. the \nwater"
+            },
+            {
+              "label": "C",
+              "text": "Boats are ……….. ………… the \nbridge"
+            },
+            {
+              "label": "D",
+              "text": "Children are …………… in the fields"
+            }
+          ],
+          "correctAnswer": "",
+          "hideOptionsDuringTest": false
+        },
+        {
+          "id": "u01-t2-q5",
+          "number": 5,
+          "prompt": "Tranh số 5 — Nghe Track 4 và chọn đáp án mô tả đúng bức tranh:",
+          "image": "/images/p011_img1.jpg",
+          "options": [
+            {
+              "label": "A",
+              "text": "He’s …….. ………. a machine"
+            },
+            {
+              "label": "B",
+              "text": "He’s ……….. ………. his sleeves"
+            },
+            {
+              "label": "C",
+              "text": "He’s ………… an electrical cord"
+            },
+            {
+              "label": "D",
+              "text": "He’s ………….. his jacket"
+            }
+          ],
+          "correctAnswer": "",
+          "hideOptionsDuringTest": false
+        },
+        {
+          "id": "u01-t2-q6",
+          "number": 6,
+          "prompt": "Tranh số 6 — Nghe Track 4 và chọn đáp án mô tả đúng bức tranh:",
+          "image": "/images/p011_img2.jpg",
+          "options": [
+            {
+              "label": "A",
+              "text": "The women are ……………… a desk"
+            },
+            {
+              "label": "B",
+              "text": "A woman is …………. in a notebook"
+            },
+            {
+              "label": "C",
+              "text": "Some books are ………. ……… on \nthe floor"
+            },
+            {
+              "label": "D",
+              "text": "A customer is ………….. for some \nmerchandise"
+            }
+          ],
+          "correctAnswer": "",
+          "hideOptionsDuringTest": false
+        }
+      ]
+    },
+    {
+      "id": "u01-test-3",
+      "title": "Power Listening — Actual Test 3 (Track 5)",
+      "subtitle": "6 câu tranh Part 1 · Kèm gợi ý câu điền từ theo sách",
+      "kind": "part1",
+      "track": 5,
+      "instructions": "Mở Track 5, quan sát từng bức tranh kết hợp gợi ý trong sách và chọn đáp án đúng nhất.",
+      "questions": [
+        {
+          "id": "u01-t3-q1",
+          "number": 1,
+          "prompt": "Tranh số 1 — Nghe Track 5 và chọn đáp án mô tả đúng bức tranh:",
+          "image": "/images/p011_img3.jpg",
+          "options": [
+            {
+              "label": "A",
+              "text": "He’s …………….. a briefcase"
+            },
+            {
+              "label": "B",
+              "text": "He’s ……………….. a hat"
+            },
+            {
+              "label": "C",
+              "text": "He’s ………………. a plane"
+            },
+            {
+              "label": "D",
+              "text": "He’s ………………… the ground"
+            }
+          ],
+          "correctAnswer": "",
+          "hideOptionsDuringTest": false
+        },
+        {
+          "id": "u01-t3-q2",
+          "number": 2,
+          "prompt": "Tranh số 2 — Nghe Track 5 và chọn đáp án mô tả đúng bức tranh:",
+          "image": "/images/p012_img1.jpg",
+          "options": [
+            {
+              "label": "A",
+              "text": "The man is ……….. ……… a sheet \nof paper"
+            },
+            {
+              "label": "B",
+              "text": "The man is …………… a drawer open"
+            },
+            {
+              "label": "C",
+              "text": "The man is ……………. gifts"
+            },
+            {
+              "label": "D",
+              "text": "The man is ……………….. shelves"
+            }
+          ],
+          "correctAnswer": "",
+          "hideOptionsDuringTest": false
+        },
+        {
+          "id": "u01-t3-q3",
+          "number": 3,
+          "prompt": "Tranh số 3 — Nghe Track 5 và chọn đáp án mô tả đúng bức tranh:",
+          "image": "/images/p012_img2.jpg",
+          "options": [
+            {
+              "label": "A",
+              "text": "She’s …………….. a box"
+            },
+            {
+              "label": "B",
+              "text": "She’s …………….. a cart"
+            },
+            {
+              "label": "C",
+              "text": "She’s ………….. a floor"
+            },
+            {
+              "label": "D",
+              "text": "She’s …………….. a button"
+            }
+          ],
+          "correctAnswer": "",
+          "hideOptionsDuringTest": false
+        },
+        {
+          "id": "u01-t3-q4",
+          "number": 4,
+          "prompt": "Tranh số 4 — Nghe Track 5 và chọn đáp án mô tả đúng bức tranh:",
+          "image": "/images/p012_img3.jpg",
+          "options": [
+            {
+              "label": "A",
+              "text": "They’re ……………. in a shop"
+            },
+            {
+              "label": "B",
+              "text": "They’re ……………. some steps"
+            },
+            {
+              "label": "C",
+              "text": "They’re …………….. outdoors"
+            },
+            {
+              "label": "D",
+              "text": "They’re …………. bricks"
+            }
+          ],
+          "correctAnswer": "",
+          "hideOptionsDuringTest": false
+        },
+        {
+          "id": "u01-t3-q5",
+          "number": 5,
+          "prompt": "Tranh số 5 — Nghe Track 5 và chọn đáp án mô tả đúng bức tranh:",
+          "image": "/images/p013_img1.jpg",
+          "options": [
+            {
+              "label": "A",
+              "text": "The people are …………… the pies"
+            },
+            {
+              "label": "B",
+              "text": "The desserts are ………. ……………."
+            },
+            {
+              "label": "C",
+              "text": "The prices are ………….. …………."
+            },
+            {
+              "label": "D",
+              "text": "The pies are being ………….."
+            }
+          ],
+          "correctAnswer": "",
+          "hideOptionsDuringTest": false
+        },
+        {
+          "id": "u01-t3-q6",
+          "number": 6,
+          "prompt": "Tranh số 6 — Nghe Track 5 và chọn đáp án mô tả đúng bức tranh:",
+          "image": "/images/p013_img2.jpg",
+          "options": [
+            {
+              "label": "A",
+              "text": "A man is ……………. a picture"
+            },
+            {
+              "label": "B",
+              "text": "A man is ……….. ………. a purchase"
+            },
+            {
+              "label": "C",
+              "text": "A man is ………. ……... a photograph"
+            },
+            {
+              "label": "D",
+              "text": "A man is …………… a camera"
+            }
+          ],
+          "correctAnswer": "",
+          "hideOptionsDuringTest": false
+        }
+      ]
+    },
+    {
+      "id": "u01-test-4",
+      "title": "Power Listening — Actual Test 4 (Track 6)",
+      "subtitle": "6 câu tranh Part 1 · Kèm gợi ý câu điền từ theo sách",
+      "kind": "part1",
+      "track": 6,
+      "instructions": "Mở Track 6, quan sát từng bức tranh kết hợp gợi ý trong sách và chọn đáp án đúng nhất.",
+      "questions": [
+        {
+          "id": "u01-t4-q1",
+          "number": 1,
+          "prompt": "Tranh số 1 — Nghe Track 6 và chọn đáp án mô tả đúng bức tranh:",
+          "image": "/images/p013_img3.jpg",
+          "options": [
+            {
+              "label": "A",
+              "text": "She’s ……………. her hands"
+            },
+            {
+              "label": "B",
+              "text": "She’s ……………. gloves"
+            },
+            {
+              "label": "C",
+              "text": "She’s …………….. her hair"
+            },
+            {
+              "label": "D",
+              "text": "She’s …………… ……….. her coat"
+            }
+          ],
+          "correctAnswer": "",
+          "hideOptionsDuringTest": false
+        },
+        {
+          "id": "u01-t4-q2",
+          "number": 2,
+          "prompt": "Tranh số 2 — Nghe Track 6 và chọn đáp án mô tả đúng bức tranh:",
+          "image": "/images/p014_img1.jpg",
+          "options": [
+            {
+              "label": "A",
+              "text": "They’re ……….. ……….. cups"
+            },
+            {
+              "label": "B",
+              "text": "They’re ………….. a discussion"
+            },
+            {
+              "label": "C",
+              "text": "They’re ………… ………… their \nglasses"
+            },
+            {
+              "label": "D",
+              "text": "They’re …………. in a conference \nroom"
+            }
+          ],
+          "correctAnswer": "",
+          "hideOptionsDuringTest": false
+        },
+        {
+          "id": "u01-t4-q3",
+          "number": 3,
+          "prompt": "Tranh số 3 — Nghe Track 6 và chọn đáp án mô tả đúng bức tranh:",
+          "image": "/images/p014_img2.jpg",
+          "options": [
+            {
+              "label": "A",
+              "text": "A man is …………. a paper"
+            },
+            {
+              "label": "B",
+              "text": "A woman is ……….. notes"
+            },
+            {
+              "label": "C",
+              "text": "Some people are being ……….. to \ntheir seats"
+            },
+            {
+              "label": "D",
+              "text": "Some people are ………. …………. \nthe window"
+            }
+          ],
+          "correctAnswer": "",
+          "hideOptionsDuringTest": false
+        },
+        {
+          "id": "u01-t4-q4",
+          "number": 4,
+          "prompt": "Tranh số 4 — Nghe Track 6 và chọn đáp án mô tả đúng bức tranh:",
+          "image": "/images/p014_img3.jpg",
+          "options": [
+            {
+              "label": "A",
+              "text": "They’re ……… ………… notebooks"
+            },
+            {
+              "label": "B",
+              "text": "They’re ………….. for their plates"
+            },
+            {
+              "label": "C",
+              "text": "They’re ……… …….. …….. one \nanother"
+            },
+            {
+              "label": "D",
+              "text": "They’re ………… food and drinks"
+            }
+          ],
+          "correctAnswer": "",
+          "hideOptionsDuringTest": false
+        },
+        {
+          "id": "u01-t4-q5",
+          "number": 5,
+          "prompt": "Tranh số 5 — Nghe Track 6 và chọn đáp án mô tả đúng bức tranh:",
+          "image": "/images/p015_img1.jpg",
+          "options": [
+            {
+              "label": "A",
+              "text": "The …………. are in the …………"
+            },
+            {
+              "label": "B",
+              "text": "The airplanes are ………… at a high \naltitude"
+            },
+            {
+              "label": "C",
+              "text": "The airplanes are ……. ………."
+            },
+            {
+              "label": "D",
+              "text": "The airplanes are ……….. on the \nground"
+            }
+          ],
+          "correctAnswer": "",
+          "hideOptionsDuringTest": false
+        },
+        {
+          "id": "u01-t4-q6",
+          "number": 6,
+          "prompt": "Tranh số 6 — Nghe Track 6 và chọn đáp án mô tả đúng bức tranh:",
+          "image": "/images/p015_img2.jpg",
+          "options": [
+            {
+              "label": "A",
+              "text": "He’s ………….. into a bookcase"
+            },
+            {
+              "label": "B",
+              "text": "He’s ………. some furniture"
+            },
+            {
+              "label": "C",
+              "text": "He’s …………… a wire"
+            },
+            {
+              "label": "D",
+              "text": "He’s …………. a hole in a piece of \nwood"
+            }
+          ],
+          "correctAnswer": "",
+          "hideOptionsDuringTest": false
+        }
+      ]
+    },
+    {
+      "id": "u01-test-5",
+      "title": "Power Listening — Actual Test 5 (Track 7)",
+      "subtitle": "6 câu tranh Part 1 · Kèm gợi ý câu điền từ theo sách",
+      "kind": "part1",
+      "track": 7,
+      "instructions": "Mở Track 7, quan sát từng bức tranh kết hợp gợi ý trong sách và chọn đáp án đúng nhất.",
+      "questions": [
+        {
+          "id": "u01-t5-q1",
+          "number": 1,
+          "prompt": "Tranh số 1 — Nghe Track 7 và chọn đáp án mô tả đúng bức tranh:",
+          "image": "/images/p015_img3.jpg",
+          "options": [
+            {
+              "label": "A",
+              "text": "They’re …………. some photographs"
+            },
+            {
+              "label": "B",
+              "text": "They’re …………… a meeting"
+            },
+            {
+              "label": "C",
+              "text": "They’re ………… their watches"
+            },
+            {
+              "label": "D",
+              "text": "They’re ………….. ……………."
+            }
+          ],
+          "correctAnswer": "",
+          "hideOptionsDuringTest": false
+        },
+        {
+          "id": "u01-t5-q2",
+          "number": 2,
+          "prompt": "Tranh số 2 — Nghe Track 7 và chọn đáp án mô tả đúng bức tranh:",
+          "image": "/images/p016_img1.jpg",
+          "options": [
+            {
+              "label": "A",
+              "text": "The …………. has been ………….. \nby the window"
+            },
+            {
+              "label": "B",
+              "text": "The beds have been …………… \ntogether"
+            },
+            {
+              "label": "C",
+              "text": "There’s a ………… above each \n………"
+            },
+            {
+              "label": "D",
+              "text": "There’s a …………. ……………. the \nbeds"
+            }
+          ],
+          "correctAnswer": "",
+          "hideOptionsDuringTest": false
+        },
+        {
+          "id": "u01-t5-q3",
+          "number": 3,
+          "prompt": "Tranh số 3 — Nghe Track 7 và chọn đáp án mô tả đúng bức tranh:",
+          "image": "/images/p016_img2.jpg",
+          "options": [
+            {
+              "label": "A",
+              "text": "The woman is ………… ………… a \npainting"
+            },
+            {
+              "label": "B",
+              "text": "The woman is ……………… art in a \n……………."
+            },
+            {
+              "label": "C",
+              "text": "The woman is …………….. a picture"
+            },
+            {
+              "label": "D",
+              "text": "The woman and man are …………….. \nsome artwork"
+            }
+          ],
+          "correctAnswer": "",
+          "hideOptionsDuringTest": false
+        },
+        {
+          "id": "u01-t5-q4",
+          "number": 4,
+          "prompt": "Tranh số 4 — Nghe Track 7 và chọn đáp án mô tả đúng bức tranh:",
+          "image": "/images/p016_img3.jpg",
+          "options": [
+            {
+              "label": "A",
+              "text": "The crates are ……………."
+            },
+            {
+              "label": "B",
+              "text": "The vegetables are ………………."
+            },
+            {
+              "label": "C",
+              "text": "The goods are ……… ……………"
+            },
+            {
+              "label": "D",
+              "text": "The bottles have been …………….."
+            }
+          ],
+          "correctAnswer": "",
+          "hideOptionsDuringTest": false
+        },
+        {
+          "id": "u01-t5-q5",
+          "number": 5,
+          "prompt": "Tranh số 5 — Nghe Track 7 và chọn đáp án mô tả đúng bức tranh:",
+          "image": "/images/p017_img1.jpg",
+          "options": [
+            {
+              "label": "A",
+              "text": "The boat is ……. ……. …………."
+            },
+            {
+              "label": "B",
+              "text": "The boat is ……….. ……… at the \ndock"
+            },
+            {
+              "label": "C",
+              "text": "Some boats are …………… each \nother on the water"
+            },
+            {
+              "label": "D",
+              "text": "There are many ……… next to the \n…………."
+            }
+          ],
+          "correctAnswer": "",
+          "hideOptionsDuringTest": false
+        },
+        {
+          "id": "u01-t5-q6",
+          "number": 6,
+          "prompt": "Tranh số 6 — Nghe Track 7 và chọn đáp án mô tả đúng bức tranh:",
+          "image": "/images/p017_img2.jpg",
+          "options": [
+            {
+              "label": "A",
+              "text": "He’s …………. a tie"
+            },
+            {
+              "label": "B",
+              "text": "He’s …………. the chairs"
+            },
+            {
+              "label": "C",
+              "text": "He’s ……………… the table"
+            },
+            {
+              "label": "D",
+              "text": "He’s ………………. a document \n \n \n \n \n \n \n \n \n \n \n \nNOTEPAD:"
+            }
+          ],
+          "correctAnswer": "",
+          "hideOptionsDuringTest": false
+        }
+      ]
+    }
+  ],
+  "theoryCount": 2,
+  "exerciseSetCount": 6,
+  "totalQuestions": 33
+}

@@ -1,0 +1,1544 @@
+{
+  "id": "unit-12",
+  "lessonNumber": 12,
+  "title": "LESSON 12 – PHÂN TÍCH CÁC DẠNG ĐỌC HIỂU PART 7",
+  "shortTitle": "Part 7: Các dạng bài đọc & ETS Test 1 (54 câu)",
+  "skill": "reading",
+  "part": "Part 7",
+  "pageRange": "137–159",
+  "description": "Phân tích 5 dạng câu hỏi đọc hiểu Part 7, kỹ thuật Skimming/Scanning và luyện full 54 câu Part 7 (ETS Test 1) với giao diện 2 cột.",
+  "tracks": [],
+  "theory": [
+    {
+      "id": "u12-th-1",
+      "title": "Giới thiệu & Phân loại các dạng câu hỏi Part 7",
+      "badge": "Chiến thuật",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Part 7 gồm 54 câu hỏi (Q147–200) chia thành 29 câu đoạn đơn và 25 câu đoạn đôi/đoạn ba. Đây là phần chiếm nhiều điểm nhất bài thi Reading."
+        },
+        {
+          "type": "list",
+          "heading": "5 dạng câu hỏi trọng tâm trong Part 7",
+          "items": [
+            "1. Specific Questions (Thông tin chi tiết: Who, When, Where, How much...) -> dùng Scanning tìm tên riêng, số liệu, ngày tháng.",
+            "2. Main Idea / Purpose (Ý chính / Mục đích) -> đọc tiêu đề (Subject/Title) và 2–3 câu mở đầu; chú ý Paraphrasing.",
+            "3. NOT / TRUE Questions -> kiểm tra loại trừ từng phương án dựa vào từ khóa cụ thể.",
+            "4. Inference (Suy luận: implied, suggested, most likely) -> kết nối thông tin giữa các câu hoặc giữa 2–3 văn bản.",
+            "5. Synonym & Sentence Insertion (Từ đồng nghĩa & Điền câu vào vị trí [1], [2], [3], [4]) -> dựa vào ngữ cảnh trước và sau vị trí đó."
+          ]
+        },
+        {
+          "type": "tip",
+          "heading": "Phương pháp làm bài đọc hiểu hiệu quả",
+          "items": [
+            "Bước 1: Nhìn nhanh loại văn bản (Email, Notice, Chat, Form, Article) và tiêu đề.",
+            "Bước 2: Đọc câu hỏi trước để gạch chân từ khóa (keywords), sau đó dò ngược lên bài đọc.",
+            "Bước 3: Thứ tự câu hỏi thường đi theo trình tự từ trên xuống dưới của văn bản."
+          ]
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "u12-p7-single",
+      "title": "Part 7 — Đoạn đơn (Single Passages: Q147–175)",
+      "subtitle": "10 bài đọc · 29 câu hỏi đọc hiểu",
+      "kind": "part7",
+      "instructions": "Đọc kỹ văn bản (và hình ảnh/bảng biểu nếu có) bên trái để trả lời các câu hỏi bên phải.",
+      "passages": [
+        {
+          "id": "u12-p7-single-p1",
+          "title": "Question 147 – 148 refer to the following Web page.",
+          "questionRange": "Q147–148",
+          "content": "http://www.cmb.com \nCrescent Moon Bistro \nLocated along the eastern shore of Canawap Bay, the Crescent Moon Bistro is a unique \nvenue for birthday parties, weddings, corporate gatherings, and a host of other social \nevents. Our chefs work with you to craft a perfect menu, while our coordinators will see \nto it that your event is superbly organized. Rental pricing is based on the date, type of \nevent, and number of attendees. \nYou are welcome to tour our facility on October 10 from 11:00 AM. to 2:00 PM. Meet \nwith our coordinators and culinary staff, and sample items from our creative menu. \nAdmission is free, but registration is required. We are offering 25% off on any booking \nmade during this open house on October 10.",
+          "images": []
+        },
+        {
+          "id": "u12-p7-single-p2",
+          "title": "Question 149 – 150 refer to the following memo.",
+          "questionRange": "Q149–150",
+          "content": "To: Processing Plant Managers \nFrom: Sunlight Sugar Executive Board \nDate: June 15 \nSubject: News \nWe are pleased to announce that, following our strongest quarter in over three years, we \nwere ranked as the number-two sugar distributor in the region in the June 1 edition of \nSugar Industry Times. We are extremely grateful to all our employees, who helped make \nthis possible through their hard work and dedication. \nTo celebrate this achievement, we would like to recognize employees with a bonus to be \nadded to their July 15 paycheck. Plant managers at each location should inform staff at \nthe next plant meeting on July 1. Thank you for helping us achieve our goals.",
+          "images": []
+        },
+        {
+          "id": "u12-p7-single-p3",
+          "title": "Question 151 – 152 refer to the following memo",
+          "questionRange": "Q151–152",
+          "content": "Ella Santos [10:02 A.M.] \nGood morning. I purchased two tickets to Friday night’s performance. However, my \nbusiness trip was rescheduled, and I won’t be in London on Friday. Can I get a refund for \nthis purchase? \nMai Tong, Customer Service [10:04 A.M.] \nThank you for contacting us. Unfortunately, the Mosella Palladium’s policies do not \nallow refunds. We offer exchanges for tickets of equal or lesser value. You can view our \nentire season, which has a variety of music, dance, and theatre, at \nwww.mosellapalladium.co.uk. \nElla Santos [10:07 A.M.] \nI reviewed the season schedule before contacting you. Can you switch the tickets now, or \nmust I call your phone number? I’ve already made a selection. \nMai Tong, Customer Service [10:08 A.M.] \nI can help with that. What would you like to see instead? \nElla Santos [10:10 A.M.] \nI’d like two tickets to the Gaperstcin Orchestra on 22 October.",
+          "images": []
+        },
+        {
+          "id": "u12-p7-single-p4",
+          "title": "Question 153 – 154 refer to the following email.",
+          "questionRange": "Q153–154",
+          "content": "*E-mail* \nTo: Ted Lee ‹ted.lee@comconnecting.com› \nFrom: Agnaldo Paes ‹apaes@manosinc.com› \nDate: May 3 \nSubject: Interview \nDear Mr. Lee, \nThank you for your interest in the master electrician position here at Manos Contracting, \nInc. Your resume is very impressive, and I would like to schedule an in—person \ninterview sometime next week. Does next Tuesday afternoon work for you? I am usually \nin the office until 6 P.M. If Tuesday is not convenient, perhaps Wednesday morning \nwould be acceptable‘? Any time after 9 A.M. works for me. My office is on the second \nfloor of our main building, which is located at the end of Elkton Street. Since this is only \nour first meeting in the interview process. I do not expect it to last longer than one hour. I \nlook forward to hearing from you soon. \nSincerely. \nAgnaldo Paes \nAssistant Director of Human Resources \nManos Contracting. Inc.",
+          "images": [
+            "/images/p144_img1.jpg"
+          ]
+        },
+        {
+          "id": "u12-p7-single-p5",
+          "title": "Question 155 – 157 refer to the following Web page.",
+          "questionRange": "Q155–157",
+          "content": "",
+          "images": [
+            "/images/p144_img1.jpg",
+            "/images/p145_img1.jpg"
+          ]
+        },
+        {
+          "id": "u12-p7-single-p6",
+          "title": "Question 158 – 160 refer to the following letter.",
+          "questionRange": "Q158–160",
+          "content": "[1] -. We are happy to have you as part of the Kendinburgh Transit team. Prior to your receiving \ntraining on the vehicle you will be assigned to, we must ﬁrst ensure that your medical \ndocumentation is up-to-date. — [2] —. \nThe main priority of public transport is the safety of passengers and other motorists. Your ability \nto safely operate a bus in city traffic and changing weather conditions depends in part on your \ngood health. For this purpose, you will need to undergo a pre-employment physical checkup. To \nmake an appointment, please call (0500) 555 0140. — [3] —. Your examination will be \nperformed by a physician selected by Kendinburgh Transit, and you will not be charged for it. — \n[4] —. Please present the physicians report to your supervisor on your ﬁrst day. \nWe look forward to working with you. \nKristine Yerkes \nKendinburgh Transit",
+          "images": [
+            "/images/p145_img1.jpg"
+          ]
+        },
+        {
+          "id": "u12-p7-single-p7",
+          "title": "Question 161 – 163 refer to the following article.",
+          "questionRange": "Q161–163",
+          "content": "A Changing of the Guard at Rolidge Motors \nby Nathan Kekana \nDURBAN—Rolidge Motors has announced that Cara Walters will be the next CEO of \nthe Durban—based company. Ms. Walters succeeds Thomas Hsing, who has served in \nthe role for fifteen years and is retiring. Most recently, Ms. Walters was executive vice \npresident for Cermak & Holden Ltd., which she helped to grow into one of the largest \nelectronics firms in South Africa. \nThis marks Ms. Walters’ return to Rolidge Motors, where she began her career after \ngraduating from university. She completed the Rolidge Leadership Programme and \nstayed for seven years before moving on to Cermak & Holden. \n“Ms. Walters has both the leadership experience and inside knowledge of Rolidge Motors \nto make her tenure here successful.” remarked Mr. Hsing. “We are excited to have Ms. \nWalters join us.” added Matilde Bekwa, Rolidge Motors’ chairman of the board. “Her \nwork at Cermak & Holden has been remarkable, and we look forward to benefiting from \nher visionary leadership.\"",
+          "images": []
+        },
+        {
+          "id": "u12-p7-single-p8",
+          "title": "Question 164 – 167 refer to the following email.",
+          "questionRange": "Q164–167",
+          "content": "*E-mail* \nTo:  skim@jigyeapartments.com \nFrom: larue@waterservicesorg \nSubject:  Water Shut-off \nDate:  7 January \nDear Mr. Kim, \nBecause of a maintenance project, the water to Jigye Apartments will be turned off for several \nhours next Wednesday, 12 January. The interruption will begin at 11:00 A.M. Water service will \nbe restored by 5:00 P.M. Please inform all of your buildings tenants in advance about the \ninterruption, as well as these general guidelines: \n1. After the water is turned back on, air in the pipes may cause sudden bursts of water. You can \nfix this problem by running water slowly at first. \n2. For any other issues that occur after water service is returned, call our Customer Service desk \nat the number listed on our Web site for your speciﬁc area. \n3. Maintenance workers do their best to work quickly and ﬁnish as scheduled. \nThis service interruption is necessary to improve the quality of your water service in the future. \nWe apologize for any inconvenience and thank you for your patience. \nBest regards, \nPierrick de la Rue",
+          "images": []
+        },
+        {
+          "id": "u12-p7-single-p9",
+          "title": "Question 168 – 171 refer to the following memo.",
+          "questionRange": "Q168–171",
+          "content": "To: South Street Bank staff \nFrom: William Rees-Yates, Chief Executive Officer \nDate: May 12 \nI am pleased to announce that our bank is expanding. Thanks to our creative marketing and \naward-winning customer service, the demand for our services has been growing. — [1] —. We \nwill therefore be opening a branch in Leesburg this year. \nAlthough the new branch will not be in operation until July 1, it is already virtually ready to \nopen. — [2] —. There remain, however, a couple of job openings to be filled that can be viewed \nat www.southstreetbank.com/jobs. If any of our current staff are interested in transferring to the \nLeesburg branch, we encourage you to review the Vacancies soon and apply at the Web site \nlisted above. Please contact Human Resources with any questions. — [3] —. \nMeanwhile, our business continues to thrive and grow in other ways. — [4] —. We have recently \nbeen nominated for the Business of the Year award by the Chamber of Commerce. This is a \nsigniﬁcant achievement, due in no small part to the dedicated work of our outstanding team. On \nbehalf of our management team, thank you Very much and congratulations.",
+          "images": []
+        },
+        {
+          "id": "u12-p7-single-p10",
+          "title": "Question 172 – 175 refer to the following online chat discussion.",
+          "questionRange": "Q172–175",
+          "content": "Monday, 8 May \nGabriel Li (9:10 A.M.): \nGood morning, everyone. I want to remind you that Larkin Landscaping will be here at Derryco \ntomorrow morning to remove the trees from the front parking area. My workers will block off \nthe area before the contractor arrives, so you and your staff should plan to find parking elsewhere \nor use public transit. \nAva Abberton (9:11 A.M.): \nI have a client, Jan McGonagle, who will be driving in from Belfast to meet with me at 10:00 \nA.M. What should I tell her? Can she contact the facilities department? \nMartin Beattie (9:12 AM.): \nThere’s heavy rain in the forecast. Are you sure the tree work will go forward? \nGabriel Li (9:13 A.M.): \nYes, give Ms. McGonagle my mobile phone number and have her call me when she arrives. I \nwill direct her around the back. The spots there will be reserved for visitors only. \nGabriel Li (9:14 A.M.): And yes, Larkin assured me the crew comes out rain or shine. \nDaniel Deegan (9:15A.M.): \nRemember, too, that we can approve team members to work from home tomorrow. Just make \nsure that all conference calls are listed on the master schedule on the intranet. \nGabriel Li (9:16 AM.): Right. Thank you, all.",
+          "images": []
+        }
+      ],
+      "questions": [
+        {
+          "id": "u12-p7-single-p1-q147-1",
+          "number": 147,
+          "prompt": "What is being advertised?",
+          "options": [
+            {
+              "label": "A",
+              "text": "A vacation rental"
+            },
+            {
+              "label": "B",
+              "text": "A new hotel"
+            },
+            {
+              "label": "C",
+              "text": "An event space"
+            },
+            {
+              "label": "D",
+              "text": "A summer camp"
+            }
+          ],
+          "correctAnswer": "C",
+          "passageId": "u12-p7-single-p1"
+        },
+        {
+          "id": "u12-p7-single-p1-q148-2",
+          "number": 148,
+          "prompt": "What will be offered on October 10 ?",
+          "options": [
+            {
+              "label": "A",
+              "text": "A discounted reservation rate"
+            },
+            {
+              "label": "B",
+              "text": "A special concert"
+            },
+            {
+              "label": "C",
+              "text": "A famous recipe book"
+            },
+            {
+              "label": "D",
+              "text": "A class by a famous chef"
+            }
+          ],
+          "correctAnswer": "A",
+          "passageId": "u12-p7-single-p1"
+        },
+        {
+          "id": "u12-p7-single-p2-q149-1",
+          "number": 149,
+          "prompt": "What is indicated about Sunlight Sugar?",
+          "options": [
+            {
+              "label": "A",
+              "text": "It is changing the payday schedule."
+            },
+            {
+              "label": "B",
+              "text": "It publishes the Sugar Industry Times."
+            },
+            {
+              "label": "C",
+              "text": "It was established more than three years ago."
+            },
+            {
+              "label": "D",
+              "text": "It was previously the number one distributor of sugar."
+            }
+          ],
+          "correctAnswer": "C",
+          "passageId": "u12-p7-single-p2"
+        },
+        {
+          "id": "u12-p7-single-p2-q150-2",
+          "number": 150,
+          "prompt": "When will plant managers announce an employee bonus?",
+          "options": [
+            {
+              "label": "A",
+              "text": "On June 1"
+            },
+            {
+              "label": "B",
+              "text": "On June 15"
+            },
+            {
+              "label": "C",
+              "text": "On July 1"
+            },
+            {
+              "label": "D",
+              "text": "On July 15 ."
+            }
+          ],
+          "correctAnswer": "C",
+          "passageId": "u12-p7-single-p2"
+        },
+        {
+          "id": "u12-p7-single-p3-q151-1",
+          "number": 151,
+          "prompt": "What most likely is the Mosella Palladium?",
+          "options": [
+            {
+              "label": "A",
+              "text": "A sports stadium"
+            },
+            {
+              "label": "B",
+              "text": "A performance venue"
+            },
+            {
+              "label": "C",
+              "text": "A dance company"
+            },
+            {
+              "label": "D",
+              "text": "A theatrical group"
+            }
+          ],
+          "correctAnswer": "B",
+          "passageId": "u12-p7-single-p3"
+        },
+        {
+          "id": "u12-p7-single-p3-q152-2",
+          "number": 152,
+          "prompt": "At 10:08 A.M., what does Ms. Tong mean when she writes, ‘‘I can help with that”?",
+          "options": [
+            {
+              "label": "A",
+              "text": "She will send a brochure."
+            },
+            {
+              "label": "B",
+              "text": "She will arrange a phone call."
+            },
+            {
+              "label": "C",
+              "text": "She can process a refund."
+            },
+            {
+              "label": "D",
+              "text": "She can exchange some tickets."
+            }
+          ],
+          "correctAnswer": "D",
+          "passageId": "u12-p7-single-p3"
+        },
+        {
+          "id": "u12-p7-single-p4-q153-1",
+          "number": 153,
+          "prompt": "What is probably true about Mr. Lee?",
+          "options": [
+            {
+              "label": "A",
+              "text": "He is moving to a new town."
+            },
+            {
+              "label": "B",
+              "text": "He is an experienced electrician."
+            },
+            {
+              "label": "C",
+              "text": "He has recently received professional certification."
+            },
+            {
+              "label": "D",
+              "text": "He will be offered a job at the interview."
+            }
+          ],
+          "correctAnswer": "B",
+          "passageId": "u12-p7-single-p4"
+        },
+        {
+          "id": "u12-p7-single-p4-q154-2",
+          "number": 154,
+          "prompt": "When is Mr. Paes most likely NOT available for an interview?",
+          "options": [
+            {
+              "label": "A",
+              "text": "Tuesday at 3:15 P.M."
+            },
+            {
+              "label": "B",
+              "text": "Tuesday at 6:30 P.M."
+            },
+            {
+              "label": "C",
+              "text": "Wednesday at 9:30 A.M."
+            },
+            {
+              "label": "D",
+              "text": "Wednesday at 11 :30 A.M."
+            }
+          ],
+          "correctAnswer": "B",
+          "passageId": "u12-p7-single-p4"
+        },
+        {
+          "id": "u12-p7-single-p5-q155-1",
+          "number": 155,
+          "prompt": "What is true about Mazullo’s Bridgeport shop?",
+          "options": [
+            {
+              "label": "A",
+              "text": "It has recently expanded."
+            },
+            {
+              "label": "B",
+              "text": "It is under new management."
+            },
+            {
+              "label": "C",
+              "text": "It does not offer delivery."
+            },
+            {
+              "label": "D",
+              "text": "It was the first location to open."
+            }
+          ],
+          "correctAnswer": "D",
+          "passageId": "u12-p7-single-p5"
+        },
+        {
+          "id": "u12-p7-single-p5-q157-2",
+          "number": 157,
+          "prompt": "What is NOT included with a deep- dish pizza order?",
+          "options": [
+            {
+              "label": "A",
+              "text": "Garlic rolls"
+            },
+            {
+              "label": "B",
+              "text": "Pasta"
+            },
+            {
+              "label": "C",
+              "text": "Toppings"
+            },
+            {
+              "label": "D",
+              "text": "A beverage"
+            }
+          ],
+          "correctAnswer": "B",
+          "passageId": "u12-p7-single-p5"
+        },
+        {
+          "id": "u12-p7-single-p5-q156-3",
+          "number": 156,
+          "prompt": "What is indicated about Mazullo’s pizzas?",
+          "options": [
+            {
+              "label": "A",
+              "text": "They are reasonably priced."
+            },
+            {
+              "label": "B",
+              "text": "They are imported from Chicago."
+            },
+            {
+              "label": "C",
+              "text": "Their sauce is made from a family recipe."
+            },
+            {
+              "label": "D",
+              "text": "Their vegetable toppings come from Mazullo-owned farms."
+            }
+          ],
+          "correctAnswer": "C",
+          "passageId": "u12-p7-single-p5"
+        },
+        {
+          "id": "u12-p7-single-p6-q158-1",
+          "number": 158,
+          "prompt": "Who most likely is Mr. Stevenson?",
+          "options": [
+            {
+              "label": "A",
+              "text": "A driver"
+            },
+            {
+              "label": "B",
+              "text": "A mechanic"
+            },
+            {
+              "label": "C",
+              "text": "A medical assistant"
+            },
+            {
+              "label": "D",
+              "text": "A city official"
+            }
+          ],
+          "correctAnswer": "A",
+          "passageId": "u12-p7-single-p6"
+        },
+        {
+          "id": "u12-p7-single-p6-q160-2",
+          "number": 160,
+          "prompt": "In which of the positions marked [1], [2], [3], and [4] does the following sentence best belong? “To that end, we need you to complete one more task before beginning employment with us next month.\"",
+          "options": [
+            {
+              "label": "A",
+              "text": "[1]"
+            },
+            {
+              "label": "B",
+              "text": "[2]"
+            },
+            {
+              "label": "C",
+              "text": "[3]"
+            },
+            {
+              "label": "D",
+              "text": "[4]"
+            }
+          ],
+          "correctAnswer": "B",
+          "passageId": "u12-p7-single-p6"
+        },
+        {
+          "id": "u12-p7-single-p6-q159-3",
+          "number": 159,
+          "prompt": "What is Mr. Stevenson asked to do by phone?",
+          "options": [
+            {
+              "label": "A",
+              "text": "Extend his medical leave"
+            },
+            {
+              "label": "B",
+              "text": "Schedule an examination"
+            },
+            {
+              "label": "C",
+              "text": "Contact his supervisor"
+            },
+            {
+              "label": "D",
+              "text": "Inquire about weather conditions"
+            }
+          ],
+          "correctAnswer": "B",
+          "passageId": "u12-p7-single-p6"
+        },
+        {
+          "id": "u12-p7-single-p7-q161-1",
+          "number": 161,
+          "prompt": "What does the article mainly discuss?",
+          "options": [
+            {
+              "label": "A",
+              "text": "The benefits of a leadership training program"
+            },
+            {
+              "label": "B",
+              "text": "A successful electronics company"
+            },
+            {
+              "label": "C",
+              "text": "The appointment of a new CEO"
+            },
+            {
+              "label": "D",
+              "text": "A company opening in Durban"
+            }
+          ],
+          "correctAnswer": "C",
+          "passageId": "u12-p7-single-p7"
+        },
+        {
+          "id": "u12-p7-single-p7-q163-2",
+          "number": 163,
+          "prompt": "Which of Ms. Walters’ qualifications is mentioned by both Mr. Hsing and Ms. Bekwa?",
+          "options": [
+            {
+              "label": "A",
+              "text": "Her popularity among colleagues"
+            },
+            {
+              "label": "B",
+              "text": "Her innovations at Cermak & Holden"
+            },
+            {
+              "label": "C",
+              "text": "Her academic credentials"
+            },
+            {
+              "label": "D",
+              "text": "Her reputation as a business leader"
+            }
+          ],
+          "correctAnswer": "D",
+          "passageId": "u12-p7-single-p7"
+        },
+        {
+          "id": "u12-p7-single-p7-q162-3",
+          "number": 162,
+          "prompt": "What is indicated about Ms. Walters?",
+          "options": [
+            {
+              "label": "A",
+              "text": "She worked in several departments at Cermak & Holden."
+            },
+            {
+              "label": "B",
+              "text": "She was hired by Rolidge Motors after finishing university."
+            },
+            {
+              "label": "C",
+              "text": "She was a professor before starting her own company."
+            },
+            {
+              "label": "D",
+              "text": "She specializes in saving struggling companies."
+            }
+          ],
+          "correctAnswer": "B",
+          "passageId": "u12-p7-single-p7"
+        },
+        {
+          "id": "u12-p7-single-p8-q164-1",
+          "number": 164,
+          "prompt": "According to the e—mail, when can residents expect to use water again?",
+          "options": [
+            {
+              "label": "A",
+              "text": "At 7:00 A.M."
+            },
+            {
+              "label": "B",
+              "text": "At 11 :00 A.M."
+            },
+            {
+              "label": "C",
+              "text": "At 3:00 P.M."
+            },
+            {
+              "label": "D",
+              "text": "At 5:00 P.M."
+            }
+          ],
+          "correctAnswer": "D",
+          "passageId": "u12-p7-single-p8"
+        },
+        {
+          "id": "u12-p7-single-p8-q166-2",
+          "number": 166,
+          "prompt": "What potential issue does Mr. de la Rue mention?",
+          "options": [
+            {
+              "label": "A",
+              "text": "There could be an additional maintenance charge."
+            },
+            {
+              "label": "B",
+              "text": "There could be a leak in the main water line."
+            },
+            {
+              "label": "C",
+              "text": "There might be problems with the water flow."
+            },
+            {
+              "label": "D",
+              "text": "There might be a follow-up check in a week."
+            }
+          ],
+          "correctAnswer": "C",
+          "passageId": "u12-p7-single-p8"
+        },
+        {
+          "id": "u12-p7-single-p8-q165-3",
+          "number": 165,
+          "prompt": "Who most likely is Mr. Kim?",
+          "options": [
+            {
+              "label": "A",
+              "text": "A plumber"
+            },
+            {
+              "label": "B",
+              "text": "A building manager"
+            },
+            {
+              "label": "C",
+              "text": "A construction worker"
+            },
+            {
+              "label": "D",
+              "text": "A customer—service agent"
+            }
+          ],
+          "correctAnswer": "B",
+          "passageId": "u12-p7-single-p8"
+        },
+        {
+          "id": "u12-p7-single-p8-q167-4",
+          "number": 167,
+          "prompt": "What is indicated about the residents of Jigye Apartments?",
+          "options": [
+            {
+              "label": "A",
+              "text": "They should call a specific number with any concerns."
+            },
+            {
+              "label": "B",
+              "text": "They should try to decrease their water usage."
+            },
+            {
+              "label": "C",
+              "text": "They have complained to the Customer Service desk."
+            },
+            {
+              "label": "D",
+              "text": "They have scheduled a tenant meeting on January 12."
+            }
+          ],
+          "correctAnswer": "A",
+          "passageId": "u12-p7-single-p8"
+        },
+        {
+          "id": "u12-p7-single-p9-q168-1",
+          "number": 168,
+          "prompt": "What is the memo mainly about?",
+          "options": [
+            {
+              "label": "A",
+              "text": "A merger with another company"
+            },
+            {
+              "label": "B",
+              "text": "The hiring of several new staff"
+            },
+            {
+              "label": "C",
+              "text": "A temporary closing for renovations"
+            },
+            {
+              "label": "D",
+              "text": "The opening of a new branch"
+            }
+          ],
+          "correctAnswer": "D",
+          "passageId": "u12-p7-single-p9"
+        },
+        {
+          "id": "u12-p7-single-p9-q170-2",
+          "number": 170,
+          "prompt": "What is one achievement Mr. Rees-Yates mentions?",
+          "options": [
+            {
+              "label": "A",
+              "text": "An award nomination"
+            },
+            {
+              "label": "B",
+              "text": "A positive review in a local publication"
+            },
+            {
+              "label": "C",
+              "text": "An invitation to a popular event"
+            },
+            {
+              "label": "D",
+              "text": "An unexpected increase in investment"
+            }
+          ],
+          "correctAnswer": "A",
+          "passageId": "u12-p7-single-p9"
+        },
+        {
+          "id": "u12-p7-single-p9-q169-3",
+          "number": 169,
+          "prompt": "What are staff invited to do?",
+          "options": [
+            {
+              "label": "A",
+              "text": "Join a local business group"
+            },
+            {
+              "label": "B",
+              "text": "Attend a celebratory gathering"
+            },
+            {
+              "label": "C",
+              "text": "Review information on a Web site"
+            },
+            {
+              "label": "D",
+              "text": "Submit ideas for better customer service"
+            }
+          ],
+          "correctAnswer": "C",
+          "passageId": "u12-p7-single-p9"
+        },
+        {
+          "id": "u12-p7-single-p9-q171-4",
+          "number": 171,
+          "prompt": "In which of the positions marked [1], [2], [3], and [4] does the following sentence best belong? “Most Leesburg staff have already been recruited.”",
+          "options": [
+            {
+              "label": "A",
+              "text": "[1]"
+            },
+            {
+              "label": "B",
+              "text": "[2]"
+            },
+            {
+              "label": "C",
+              "text": "[3]"
+            },
+            {
+              "label": "D",
+              "text": "[4]"
+            }
+          ],
+          "correctAnswer": "B",
+          "passageId": "u12-p7-single-p9"
+        },
+        {
+          "id": "u12-p7-single-p10-q172-1",
+          "number": 172,
+          "prompt": "Who most likely is Mr. Li?",
+          "options": [
+            {
+              "label": "A",
+              "text": "A landscaping Crew member"
+            },
+            {
+              "label": "B",
+              "text": "A delivery coordinator"
+            },
+            {
+              "label": "C",
+              "text": "A warehouse worker"
+            },
+            {
+              "label": "D",
+              "text": "A facilities supervisor"
+            }
+          ],
+          "correctAnswer": "D",
+          "passageId": "u12-p7-single-p10"
+        },
+        {
+          "id": "u12-p7-single-p10-q174-2",
+          "number": 174,
+          "prompt": "What is likely to happen on May 9 ?",
+          "options": [
+            {
+              "label": "A",
+              "text": "Some Derryco employees will work at home."
+            },
+            {
+              "label": "B",
+              "text": "Derryco will be closed for business."
+            },
+            {
+              "label": "C",
+              "text": "Ms. McGonagle will stay in a local hotel."
+            },
+            {
+              "label": "D",
+              "text": "Mr. Deegan will cancel a conference call."
+            }
+          ],
+          "correctAnswer": "A",
+          "passageId": "u12-p7-single-p10"
+        },
+        {
+          "id": "u12-p7-single-p10-q173-3",
+          "number": 173,
+          "prompt": "Why will Ms. McGonagle contact Mr. Li?",
+          "options": [
+            {
+              "label": "A",
+              "text": "To schedule a visit with him"
+            },
+            {
+              "label": "B",
+              "text": "To obtain parking assistance"
+            },
+            {
+              "label": "C",
+              "text": "To get a list of directions to the office"
+            },
+            {
+              "label": "D",
+              "text": "To advise him of transit delays"
+            }
+          ],
+          "correctAnswer": "B",
+          "passageId": "u12-p7-single-p10"
+        },
+        {
+          "id": "u12-p7-single-p10-q175-4",
+          "number": 175,
+          "prompt": "At 9:14 A.M., what does Mr. Li mean when he writes, “the crew comes out rain or shine”?",
+          "options": [
+            {
+              "label": "A",
+              "text": "The weather forecast is probably wrong."
+            },
+            {
+              "label": "B",
+              "text": "The outdoor work will proceed as scheduled."
+            },
+            {
+              "label": "C",
+              "text": "Larkin Landscaping employs an outstanding group of workers."
+            },
+            {
+              "label": "D",
+              "text": "Derryco employees should prepare for bad weather."
+            }
+          ],
+          "correctAnswer": "B",
+          "passageId": "u12-p7-single-p10"
+        }
+      ]
+    },
+    {
+      "id": "u12-p7-multi",
+      "title": "Part 7 — Đoạn đôi & Đoạn ba (Q176–200)",
+      "subtitle": "5 bài đọc · 25 câu hỏi đọc hiểu",
+      "kind": "part7",
+      "instructions": "Đọc kỹ văn bản (và hình ảnh/bảng biểu nếu có) bên trái để trả lời các câu hỏi bên phải.",
+      "passages": [
+        {
+          "id": "u12-p7-multi-p1",
+          "title": "Question 176 – 180 refer to the following Web page and email.",
+          "questionRange": "Q176–180",
+          "content": "◁ ▷ ↻  http://www.sunriseaerospace.co.au/companynews \nSunrise Aerospace \nHOME COMPANY NEWS \nCONTACT REVIEWS \nWe are pleased to announce that our latest design, the Suppliss Seat, will be introduced \non Honshu Express’s Tokyo Osaka service route, which is scheduled to debut soon. Since \nlast February, our design team has worked closely with Honshu Express to produce a \ncomfortable seat that meets the most stringent safety standards. Like all our products, it is \nmade of lightweight yet durable materials, resulting in significant fuel-cost savings over \ntime. The prototype for the Suppliss Seat has received high marks from designers and \nwas nominated for a Henry Design Award in January. \n \nTo: Joseph Tama \nFrom: Yoshi Yamamoto \nSubject: Information \nDate: 18 March \nHello, Joseph, \nI hope that you are well. Many thanks for your quick turnaround since we tested the \nproduct with a small group of Consumers last month. The features your team added to the \ninitial design are perfect, particularly the optional footrests. We were also impressed with \nthe overall style and noticed how well the seats fit in with the contemporary look of our \nair carrier interiors. \nBy the way, the Tokyo—Osaka service route will go operational at the end of April. l’ll \nsend you the details next week so that you can post them on your Web site. \nThanks again, \nYoshi",
+          "images": []
+        },
+        {
+          "id": "u12-p7-multi-p2",
+          "title": "Question 181 – 185 refer to the following advertisement and email.",
+          "questionRange": "Q181–185",
+          "content": "Leasing Opportunities \nLa Gardina Mall offers a unique shopping experience in a beautiful setting of landscaped \ngardens, courtyards, and fountains. The mall features retail shops that range from well-known \nchain stores to one-of-a-kind boutiques, as well as a large variety of restaurants and cafes. \nWith 300,000 square meters of pedestrian-only retail space. La Gardina Mall attracts more than \nfour million visitors per year. It is a shopping and dining destination for local Bay Shore \nresidents and tourists alike. \nIf you would like more information about leasing retail or restaurant space at La Gardina, please \ncontact Cecilia Goncalves, our Leasing Administrator, at cgoncalves@lagardinacom. While most \nof our space is occupied by long-term lessees, a limited number of seasonal contracts (four \nmonths minimum) are available. \n \nTo: Cecilia Goncalves ‹cgoncalves@lagardina.com› \nFrom:  Marco Sabatini ‹msabatini@sabatinileather.com› \nDate: 25 March \nSubject:  Retail space \nAttachment:  List of products \nDear Ms. Goncalves: \nAs owner of Sabatini Leather Goods, I would like to express interest in a short-term leasing \nopportunity at La Gardina Mall. \nSabatini Leather Goods is a small company that manufactures and sells souvenir handbags and \nwallets. Our high-quality leather products are imprinted with the name of the tourist destination \nwhere they are sold. I have attached sortie images of our best-selling items from our most recent \ntemporary shop in Glastonbury, where we had our best sales performance in the company’s \nhistory. We have sold our products in 24 different locations so far, all with great success. \nWe have been looking for a place in Bay Shore for a while, and La Gardina Mall seems to be a \ngood fit. We would like a space of about 150 square meters for a three-month period over the \nsummer tourism season. Could you please call me at 555-0125 so that we can discuss this matter \nfurther? \nRespectfully, \nMarco Sabatini",
+          "images": [
+            "/images/p154_img1.jpg"
+          ]
+        },
+        {
+          "id": "u12-p7-multi-p3",
+          "title": "Question 186 – 190 refer to the following chat, email and article.",
+          "questionRange": "Q186–190",
+          "content": "To: Frieda Zuckerman \nFrom: Miles Sorrell \nDate: February 5  \nSubject: Logistical arrangements \nAttachment:  Photos \n \nDear Ms. Zuckerman: \n \nI regret to inform you that Tyche Fine Carpets, the supplier we selected for the carpets in \nThe Pavel Hotel’s lobby and lounge areas, will not have our chosen pattern available \nuntil after the hotel’s anticipated opening date of March 1. Attached are photographs of \nseveral alternative selections that I believe will work well with the décor. They are all \nmade of the same material as the previous selection, and the prices are comparable. With \nthe grand opening less than a month away, I need a decision from you as soon as \npossible. Even with this last-minute change, I am certain that The Pavel Hotel will \nprovide the ambience we have set out to create. \n \nThank you, \nMiles Sorrell",
+          "images": [
+            "/images/p154_img1.jpg",
+            "/images/p155_img1.jpg",
+            "/images/p156_img1.jpg"
+          ]
+        },
+        {
+          "id": "u12-p7-multi-p4",
+          "title": "Question 191 – 195 refer to the following memo, schedule and email.",
+          "questionRange": "Q191–195",
+          "content": "From: Optieris Office of Parking and Transportation \nTo: All Optieris staff \nDate: December 20 \nSubject: Upcoming enhancements to our shuttle bus system \nIn direct response to your helpful feedback, we would like to announce a number of \nimprovements to the shuttle system that connects the Optieris campus with the Morbrook and \nNesse train stations. The following changes will go into effect on January 2: \n(1) A third bus will be added to our fleet to increase service frequency as well as capacity in case \none bus is ever down for maintenance. Buses will now run every 15 minutes instead of 30 \nminutes. \n(2) A second campus stop will be added. Besides the current stop at the main administration \nbuilding on the east side of the Optieris campus, there will be a second stop to better \naccommodate all our staff. \n(3) A service will be added in the evening. It will depart the Optieris campus 30 minutes later \nthan the current last service of the day. \nThanks again for your input. For the sake of our environment, we are proud to facilitate your use \nof public transportation by making our shuttle bus service more convenient than ever. \n \n \n\n\n\n \n*E-mail* \nFrom: Soﬁa Edgren \nTo:  Sharani Khamis ‹s.khamis@optieris.com›  \nSubject:  Applicant interview at Optieris \nDate:  January 25  \nDear Ms. Khamis, \nThanks for inviting me to an interview with Mr. Rochon next week on the Optieris campus. I am \ncertainly excited to be a finalist for this position in quality control. I also appreciate your sending \nme the company shuttle bus schedule. I will take a train arriving at Nesse Station at 7:55 A.M. \nand then your shuttle bus upon arrival, which should get me to your West Campus at a \nreasonable time. \nSincerely, \nSoﬁa Edgren",
+          "images": [
+            "/images/p156_img1.jpg",
+            "/images/p158_img1.jpg"
+          ]
+        },
+        {
+          "id": "u12-p7-multi-p5",
+          "title": "Question 196 – 200 refer to the following invoice, review and email.",
+          "questionRange": "Q196–200",
+          "content": "◁ ▷ ↻  http://www.uopine.com/business/bright-now-home \nSeptember 18 \nI used Bright Now Home’s new in-store customer pickup for the first time this week. The \nservice was a big time-saver because my order was ready for me when I got to the store. \nSince I had already paid online, I didn’t have to wait in the regular line in the store. \nUnfortunately, I didn’t double-check my order before I left the store. When I arrived at \nthe house I was working on, I realized I had received only one of the two gallons of BN-\n101 paint I had ordered. I called the store immediately, and the manager arranged for me \nto pick up the missing gallon of paint at the location closest to where I was working. \nAlso, he gave me my money back for both gallons. I will deﬁnitely use this service again! \nJesse Beeby \n\n\n\n \n*Email* \nTo: Jesse Beeby \nFrom: Hattie Jones \nDate: September 19 \nSubject: Online Order \nMr. Beeby, \nWe are glad to have served your business recently. We saw the comments you posted about us \non uopine.com, and we are grateful to you. It was nice to hear that our ﬂagship location was so \nconvenient to your work site and that you were able to pick up your missing paint there. \nWe stand behind our products and services and look forward to seeing you again soon.After all, \nthe rainy season is almost here, so now is a great time to come in and get the tools you need for \nthose upcoming roof jobs! \nHattie Jones \nCustomer Service Manager \nBright Now Home",
+          "images": [
+            "/images/p158_img1.jpg"
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "id": "u12-p7-multi-p1-q176-1",
+          "number": 176,
+          "prompt": "What is the purpose of the Web page?",
+          "options": [
+            {
+              "label": "A",
+              "text": "To invite feedback about a service"
+            },
+            {
+              "label": "B",
+              "text": "To announce a business merger"
+            },
+            {
+              "label": "C",
+              "text": "To publicize a successful product"
+            },
+            {
+              "label": "D",
+              "text": "To nominate a product for an award"
+            }
+          ],
+          "correctAnswer": "C",
+          "passageId": "u12-p7-multi-p1"
+        },
+        {
+          "id": "u12-p7-multi-p1-q179-2",
+          "number": 179,
+          "prompt": "What does the e-mail indicate about the consumer tests?",
+          "options": [
+            {
+              "label": "A",
+              "text": "They have not yet been completed."
+            },
+            {
+              "label": "B",
+              "text": "They resulted in design changes."
+            },
+            {
+              "label": "C",
+              "text": "They took place on a specific route."
+            },
+            {
+              "label": "D",
+              "text": "They did not meet all safety standards."
+            }
+          ],
+          "correctAnswer": "B",
+          "passageId": "u12-p7-multi-p1"
+        },
+        {
+          "id": "u12-p7-multi-p1-q177-3",
+          "number": 177,
+          "prompt": "What type of industry does the design team support?",
+          "options": [
+            {
+              "label": "A",
+              "text": "Airline"
+            },
+            {
+              "label": "B",
+              "text": "Technology"
+            },
+            {
+              "label": "C",
+              "text": "Education"
+            },
+            {
+              "label": "D",
+              "text": "City transit systems"
+            }
+          ],
+          "correctAnswer": "A",
+          "passageId": "u12-p7-multi-p1"
+        },
+        {
+          "id": "u12-p7-multi-p1-q180-4",
+          "number": 180,
+          "prompt": "When will the Suppliss Seat come into regular use?",
+          "options": [
+            {
+              "label": "A",
+              "text": "In January"
+            },
+            {
+              "label": "B",
+              "text": "In February"
+            },
+            {
+              "label": "C",
+              "text": "In March"
+            },
+            {
+              "label": "D",
+              "text": "In April"
+            }
+          ],
+          "correctAnswer": "D",
+          "passageId": "u12-p7-multi-p1"
+        },
+        {
+          "id": "u12-p7-multi-p1-q178-5",
+          "number": 178,
+          "prompt": "What characteristic of the Suppliss Seat is NOT mentioned?",
+          "options": [
+            {
+              "label": "A",
+              "text": "It is lightweight."
+            },
+            {
+              "label": "B",
+              "text": "It supports the feet."
+            },
+            {
+              "label": "C",
+              "text": "It features a contemporary style."
+            },
+            {
+              "label": "D",
+              "text": "It has a reclining position."
+            }
+          ],
+          "correctAnswer": "D",
+          "passageId": "u12-p7-multi-p1"
+        },
+        {
+          "id": "u12-p7-multi-p2-q181-1",
+          "number": 181,
+          "prompt": "What is suggested about La Gardina Mall?",
+          "options": [
+            {
+              "label": "A",
+              "text": "It is located in Bay Shore."
+            },
+            {
+              "label": "B",
+              "text": "It is open only in the summer."
+            },
+            {
+              "label": "C",
+              "text": "It recently added many new shops."
+            },
+            {
+              "label": "D",
+              "text": "It features mainly fashion boutiques."
+            }
+          ],
+          "correctAnswer": "A",
+          "passageId": "u12-p7-multi-p2"
+        },
+        {
+          "id": "u12-p7-multi-p2-q184-2",
+          "number": 184,
+          "prompt": "What is indicated about Sabatini Leather Goods products?",
+          "options": [
+            {
+              "label": "A",
+              "text": "They are sold online."
+            },
+            {
+              "label": "B",
+              "text": "They are often discounted."
+            },
+            {
+              "label": "C",
+              "text": "They are marketed to tourists."
+            },
+            {
+              "label": "D",
+              "text": "They are manufactured in Glastonbury."
+            }
+          ],
+          "correctAnswer": "C",
+          "passageId": "u12-p7-multi-p2"
+        },
+        {
+          "id": "u12-p7-multi-p2-q182-3",
+          "number": 182,
+          "prompt": "In the advertisement, the word “occupied” in paragraph 3, line 3, is closest in meaning to",
+          "options": [
+            {
+              "label": "A",
+              "text": "filled"
+            },
+            {
+              "label": "B",
+              "text": "captured"
+            },
+            {
+              "label": "C",
+              "text": "kept busy"
+            },
+            {
+              "label": "D",
+              "text": "made steady"
+            }
+          ],
+          "correctAnswer": "A",
+          "passageId": "u12-p7-multi-p2"
+        },
+        {
+          "id": "u12-p7-multi-p2-q185-4",
+          "number": 185,
+          "prompt": "What will Mr. Sabatini and Ms. Goncalves most likely have to negotiate?",
+          "options": [
+            {
+              "label": "A",
+              "text": "The location of a store"
+            },
+            {
+              "label": "B",
+              "text": "The length of a contract"
+            },
+            {
+              "label": "C",
+              "text": "The size of a retail space"
+            },
+            {
+              "label": "D",
+              "text": "The cost of a monthly lease Questions"
+            }
+          ],
+          "correctAnswer": "B",
+          "passageId": "u12-p7-multi-p2"
+        },
+        {
+          "id": "u12-p7-multi-p2-q183-5",
+          "number": 183,
+          "prompt": "What is the main purpose of the e-mail?",
+          "options": [
+            {
+              "label": "A",
+              "text": "To promote a new botanical garden"
+            },
+            {
+              "label": "B",
+              "text": "To profile a popular company"
+            },
+            {
+              "label": "C",
+              "text": "To inquire about a potential business deal"
+            },
+            {
+              "label": "D",
+              "text": "To ask about job opportunities at a mall"
+            }
+          ],
+          "correctAnswer": "C",
+          "passageId": "u12-p7-multi-p2"
+        },
+        {
+          "id": "u12-p7-multi-p3-q186-1",
+          "number": 186,
+          "prompt": "What does the chart indicate about all the carpets in the Pleiades Collection?",
+          "options": [
+            {
+              "label": "A",
+              "text": "They will be available in 60 days."
+            },
+            {
+              "label": "B",
+              "text": "They are currently in stock."
+            },
+            {
+              "label": "C",
+              "text": "They have different weights."
+            },
+            {
+              "label": "D",
+              "text": "They are the same size."
+            }
+          ],
+          "correctAnswer": "C",
+          "passageId": "u12-p7-multi-p3"
+        },
+        {
+          "id": "u12-p7-multi-p3-q187-2",
+          "number": 187,
+          "prompt": "What carpet did Mr. Sorrell originally order?",
+          "options": [
+            {
+              "label": "A",
+              "text": "Artemis"
+            },
+            {
+              "label": "B",
+              "text": "Hera"
+            },
+            {
+              "label": "C",
+              "text": "Janus"
+            },
+            {
+              "label": "D",
+              "text": "Iris"
+            }
+          ],
+          "correctAnswer": "C",
+          "passageId": "u12-p7-multi-p3"
+        },
+        {
+          "id": "u12-p7-multi-p3-q188-3",
+          "number": 188,
+          "prompt": "What does Mr. Sorrell ask Ms. Zuckerman to do?",
+          "options": [
+            {
+              "label": "A",
+              "text": "Delay the hotel’s opening"
+            },
+            {
+              "label": "B",
+              "text": "Select a substitute item"
+            },
+            {
+              "label": "C",
+              "text": "Order some different furniture"
+            },
+            {
+              "label": "D",
+              "text": "Send photographs of the lobby"
+            }
+          ],
+          "correctAnswer": "B",
+          "passageId": "u12-p7-multi-p3"
+        },
+        {
+          "id": "u12-p7-multi-p3-q189-4",
+          "number": 189,
+          "prompt": "According to the article, what occupied the building prior to The Pavel Hotel?",
+          "options": [
+            {
+              "label": "A",
+              "text": "A library"
+            },
+            {
+              "label": "B",
+              "text": "A visitors center"
+            },
+            {
+              "label": "C",
+              "text": "A courthouse"
+            },
+            {
+              "label": "D",
+              "text": "A cafe"
+            }
+          ],
+          "correctAnswer": "C",
+          "passageId": "u12-p7-multi-p3"
+        },
+        {
+          "id": "u12-p7-multi-p3-q190-5",
+          "number": 190,
+          "prompt": "What is indicated about The Pavel Hotel?",
+          "options": [
+            {
+              "label": "A",
+              "text": "It opened on schedule."
+            },
+            {
+              "label": "B",
+              "text": "It was under construction for nine years."
+            },
+            {
+              "label": "C",
+              "text": "It is becoming a tourist destination."
+            },
+            {
+              "label": "D",
+              "text": "It is managed by Ms. Simpson."
+            }
+          ],
+          "correctAnswer": "A",
+          "passageId": "u12-p7-multi-p3"
+        },
+        {
+          "id": "u12-p7-multi-p4-q191-1",
+          "number": 191,
+          "prompt": "What reason is given for updating the shuttle bus system?",
+          "options": [
+            {
+              "label": "A",
+              "text": "Optieris employees provided feedback."
+            },
+            {
+              "label": "B",
+              "text": "The current bus fleet is getting old."
+            },
+            {
+              "label": "C",
+              "text": "More staff are coming to work by train."
+            },
+            {
+              "label": "D",
+              "text": "Optieris has built new facilities on its campus."
+            }
+          ],
+          "correctAnswer": "A",
+          "passageId": "u12-p7-multi-p4"
+        },
+        {
+          "id": "u12-p7-multi-p4-q194-2",
+          "number": 194,
+          "prompt": "Why will Ms. Edgren visit the Optieris campus?",
+          "options": [
+            {
+              "label": "A",
+              "text": "To finalize a contract between her company and Optieris"
+            },
+            {
+              "label": "B",
+              "text": "To run a quality-control check"
+            },
+            {
+              "label": "C",
+              "text": "To attend a training session"
+            },
+            {
+              "label": "D",
+              "text": "To pursue an employment opportunity"
+            }
+          ],
+          "correctAnswer": "D",
+          "passageId": "u12-p7-multi-p4"
+        },
+        {
+          "id": "u12-p7-multi-p4-q192-3",
+          "number": 192,
+          "prompt": "What will be one change to the bus system from January 2?",
+          "options": [
+            {
+              "label": "A",
+              "text": "Buses will create less air pollution."
+            },
+            {
+              "label": "B",
+              "text": "Buses will be more frequent."
+            },
+            {
+              "label": "C",
+              "text": "Each bus will follow a different route."
+            },
+            {
+              "label": "D",
+              "text": "The first morning bus will run earlier."
+            }
+          ],
+          "correctAnswer": "B",
+          "passageId": "u12-p7-multi-p4"
+        },
+        {
+          "id": "u12-p7-multi-p4-q195-4",
+          "number": 195,
+          "prompt": "What time does Ms. Edgren expect to get off her bus at Optieris’?",
+          "options": [
+            {
+              "label": "A",
+              "text": "At 7:57 A.M."
+            },
+            {
+              "label": "B",
+              "text": "At 8:12 A.M."
+            },
+            {
+              "label": "C",
+              "text": "At 8:27 A.M."
+            },
+            {
+              "label": "D",
+              "text": "At 8:42 A.M."
+            }
+          ],
+          "correctAnswer": "C",
+          "passageId": "u12-p7-multi-p4"
+        },
+        {
+          "id": "u12-p7-multi-p4-q193-5",
+          "number": 193,
+          "prompt": "What bus stop will be added to the route?",
+          "options": [
+            {
+              "label": "A",
+              "text": "Morbrook Station"
+            },
+            {
+              "label": "B",
+              "text": "Nesse Station"
+            },
+            {
+              "label": "C",
+              "text": "East Campus"
+            },
+            {
+              "label": "D",
+              "text": "West Campus"
+            }
+          ],
+          "correctAnswer": "D",
+          "passageId": "u12-p7-multi-p4"
+        },
+        {
+          "id": "u12-p7-multi-p5-q196-1",
+          "number": 196,
+          "prompt": "What most likely is Mr. Beeby’s job?",
+          "options": [
+            {
+              "label": "A",
+              "text": "Salesclerk"
+            },
+            {
+              "label": "B",
+              "text": "Housepainter"
+            },
+            {
+              "label": "C",
+              "text": "Delivery driver"
+            },
+            {
+              "label": "D",
+              "text": "Real estate agent"
+            }
+          ],
+          "correctAnswer": "B",
+          "passageId": "u12-p7-multi-p5"
+        },
+        {
+          "id": "u12-p7-multi-p5-q199-2",
+          "number": 199,
+          "prompt": "What is indicated about Bright Now Home?",
+          "options": [
+            {
+              "label": "A",
+              "text": "It has design experts in stores."
+            },
+            {
+              "label": "B",
+              "text": "It provides same—day delivery service."
+            },
+            {
+              "label": "C",
+              "text": "It sells supplies for building maintenance."
+            },
+            {
+              "label": "D",
+              "text": "It offers coupons on its Web site."
+            }
+          ],
+          "correctAnswer": "C",
+          "passageId": "u12-p7-multi-p5"
+        },
+        {
+          "id": "u12-p7-multi-p5-q197-3",
+          "number": 197,
+          "prompt": "What item did Mr. Beeby need more of?",
+          "options": [
+            {
+              "label": "A",
+              "text": "Coastland Gray"
+            },
+            {
+              "label": "B",
+              "text": "Linwall Gray"
+            },
+            {
+              "label": "C",
+              "text": "Brightwyn Green"
+            },
+            {
+              "label": "D",
+              "text": "Foxdell Green"
+            }
+          ],
+          "correctAnswer": "A",
+          "passageId": "u12-p7-multi-p5"
+        },
+        {
+          "id": "u12-p7-multi-p5-q200-4",
+          "number": 200,
+          "prompt": "What is one purpose of Ms. Jones’s email?",
+          "options": [
+            {
+              "label": "A",
+              "text": "To introduce a new service"
+            },
+            {
+              "label": "B",
+              "text": "To thank a customer"
+            },
+            {
+              "label": "C",
+              "text": "To announce a seasonal sale"
+            },
+            {
+              "label": "D",
+              "text": "To explain a policy change"
+            }
+          ],
+          "correctAnswer": "B",
+          "passageId": "u12-p7-multi-p5"
+        },
+        {
+          "id": "u12-p7-multi-p5-q198-5",
+          "number": 198,
+          "prompt": "Where did Mr. Beeby pick up the item",
+          "options": [
+            {
+              "label": "A",
+              "text": "At the northwest store"
+            },
+            {
+              "label": "B",
+              "text": "At the northeast store"
+            },
+            {
+              "label": "C",
+              "text": "At the southwest store"
+            },
+            {
+              "label": "D",
+              "text": "At the southeast store"
+            }
+          ],
+          "correctAnswer": "D",
+          "passageId": "u12-p7-multi-p5"
+        }
+      ]
+    }
+  ],
+  "theoryCount": 1,
+  "exerciseSetCount": 2,
+  "totalQuestions": 54
+}

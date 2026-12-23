@@ -1,0 +1,1336 @@
+{
+  "id": "unit-02",
+  "lessonNumber": 2,
+  "title": "LESSON 2 – VỊ TRÍ CỦA CÁC TỪ LOẠI TRONG TIẾNG ANH",
+  "shortTitle": "Part 5: Vị trí Danh từ, Tính từ & Trạng từ",
+  "skill": "reading",
+  "part": "Part 5",
+  "pageRange": "18–29",
+  "description": "Quy tắc nhận diện hậu tố và vị trí của Danh từ, Tính từ, Trạng từ trong câu kèm 48 câu trắc nghiệm giải thích chi tiết.",
+  "tracks": [],
+  "theory": [
+    {
+      "id": "u02-th-1",
+      "title": "1. Danh từ (Noun)",
+      "badge": "Ngữ pháp",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "heading": "Hậu tố nhận diện Danh từ",
+          "text": "Danh từ thường kết thúc bằng: -tion, -ment, -er, -or, -ism, -ity, -ness, -ance, -ence, -ar, -cy.\nVí dụ: distribution, information, development, teacher, actor, friendship, ability, happiness...\nMột số danh từ đặc biệt: building, planning, funding, representatives."
+        },
+        {
+          "type": "list",
+          "heading": "Vị trí của Danh từ trong câu",
+          "items": [
+            "Sau mạo từ (a, an, the) và từ chỉ định (this, that, these, those) + N",
+            "Sau tính từ sở hữu (my, your, her, his, its, our, their) + N",
+            "Đứng đầu câu làm chủ ngữ trước động từ: N + V",
+            "Đứng sau động từ thường hoặc to be làm tân ngữ/bổ ngữ: V + N",
+            "Đứng sau tính từ: Adj + N (beautiful voice, radical change)",
+            "Danh từ ghép (Compound noun): N + N (Maintenance Officer, Payroll Department, pay increase)",
+            "Sau giới từ (in, on, of, for, with, about...): Preposition + N / V-ing"
+          ]
+        },
+        {
+          "type": "tip",
+          "heading": "Danh từ đặc biệt đuôi -al và -tive cần thuộc lòng",
+          "items": [
+            "potential (tiềm năng), removal (sự xóa bỏ), renewal (sự gia hạn/đổi mới)",
+            "arrival (sự đến), proposal (đề xuất), approval (sự chấp thuận)",
+            "representative (người đại diện), executive (giám đốc điều hành), objective (mục tiêu)"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u02-th-2",
+      "title": "2. Tính từ (Adjective)",
+      "badge": "Ngữ pháp",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "heading": "Hậu tố nhận diện Tính từ",
+          "text": "Tính từ thường có đuôi: -ful, -less, -ble, -al, -ous, -ive, -ic, -ant, -ent, -ed (bị động/cảm xúc), -ing (chủ động/bản chất)."
+        },
+        {
+          "type": "list",
+          "heading": "Vị trí của Tính từ",
+          "items": [
+            "Đứng trước danh từ để bổ nghĩa: Adj + N",
+            "Đứng sau động từ liên kết (Linking verbs): be, become, remain, stay, feel, seem, look + Adj",
+            "Cấu trúc: find / make / keep / consider + O + Adj",
+            "Ưu tiên chọn tính từ gốc (-ive, -ous, -ble, -al...) khi 4 đáp án có cả V-ing, V-ed và tính từ gốc."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u02-th-3",
+      "title": "3. Trạng từ (Adverb)",
+      "badge": "Ngữ pháp",
+      "blocks": [
+        {
+          "type": "list",
+          "heading": "Vị trí của Trạng từ trong câu",
+          "items": [
+            "Đứng đầu câu, trước dấu phẩy: Luckily, he passed the exam.",
+            "Bổ nghĩa cho động từ (đứng trước hoặc sau V, hoặc giữa trợ động từ và V chính): She carefully drives / has increasingly turned.",
+            "Đứng trước tính từ để bổ nghĩa: be + Adv + Adj (extremely effective, clearly visible).",
+            "Đứng trước trạng từ khác: Adv + Adv (extremely carefully)."
+          ]
+        },
+        {
+          "type": "tip",
+          "heading": "Trạng từ đặc biệt (dạng giống tính từ hoặc đổi nghĩa khi thêm -ly)",
+          "items": [
+            "fast -> fast | early -> early | ill -> ill",
+            "hard (chăm chỉ) ≠ hardly (hầu như không)",
+            "late (muộn) ≠ lately (gần đây) | near (gần) ≠ nearly (gần như) | high (cao) ≠ highly (rất/đánh giá cao)"
+          ]
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "u02-noun",
+      "title": "Bài tập áp dụng 1: Danh từ (Noun)",
+      "subtitle": "6 câu trắc nghiệm có giải thích chi tiết tiếng Việt",
+      "kind": "part5",
+      "instructions": "Chọn đáp án đúng nhất điền vào chỗ trống theo quy tắc từ loại.",
+      "questions": [
+        {
+          "id": "u02-noun-q1",
+          "number": 1,
+          "prompt": "_________for the money management seminar will be forwarded to all the managers tomorrow.",
+          "options": [
+            {
+              "label": "A",
+              "text": "Invite"
+            },
+            {
+              "label": "B",
+              "text": "Invitations"
+            },
+            {
+              "label": "C",
+              "text": "Inviting"
+            },
+            {
+              "label": "D",
+              "text": "Invitation"
+            }
+          ],
+          "correctAnswer": "B",
+          "explanation": "Đáp án: B\nGiải thích: ĐỨNG ĐẦU CÂU CẦN N\nDO KHÔNG CÓ MẠO TỪ, CHỌN N số nhiều\nDịch: Lời mời cho hội thảo quản lý tiền sẽ được chuyển đến tất cả các nhà quản lý vào ngày mai."
+        },
+        {
+          "id": "u02-noun-q2",
+          "number": 2,
+          "prompt": "The effects of affordable housing ____ in rural areas will be discussed at the conference.",
+          "options": [
+            {
+              "label": "A",
+              "text": "develops"
+            },
+            {
+              "label": "B",
+              "text": "developing"
+            },
+            {
+              "label": "C",
+              "text": "development"
+            },
+            {
+              "label": "D",
+              "text": "developed"
+            }
+          ],
+          "correctAnswer": "C",
+          "explanation": "Đáp án: C\nGiải thích: Cần N trước giới từ sau adj/ Ving\nAffordable: hợp lý, phải chăng = reasonable\nDịch: Những tác động của phát triển nhà ở giá rẻ ở khu vực nông thôn sẽ được thảo luận tại hội nghị."
+        },
+        {
+          "id": "u02-noun-q3",
+          "number": 3,
+          "prompt": "When the____for this new safety policy was under consideration by the managers, a number of experts were asked for their comments.",
+          "options": [
+            {
+              "label": "A",
+              "text": "proposing"
+            },
+            {
+              "label": "B",
+              "text": "propose"
+            },
+            {
+              "label": "C",
+              "text": "proposes"
+            },
+            {
+              "label": "D",
+              "text": "proposal"
+            }
+          ],
+          "correctAnswer": "D",
+          "explanation": "Đáp án: D\nGiải thích: Sau the cần N\nconsideration/kənsidə'reiʃn/: sự xem xét\nexpert/ 'ekspɜ:t/: chuyên gia\ncomment/ˈkɒment/: lời bình luận \nproposal /prə'pouzl/ sự đề xuất \nDịch: Khi đề xuất cho chính sách an toàn mới này được các nhà quản lý xem xét, một số chuyên gia đã được hỏi ý kiến của họ."
+        },
+        {
+          "id": "u02-noun-q4",
+          "number": 4,
+          "prompt": "The president of Paterson Industrial Solutions has signed a number of important __________ this month",
+          "options": [
+            {
+              "label": "A",
+              "text": "contract"
+            },
+            {
+              "label": "B",
+              "text": "contracts"
+            },
+            {
+              "label": "C",
+              "text": "contracted"
+            },
+            {
+              "label": "D",
+              "text": "contracting"
+            }
+          ],
+          "correctAnswer": "B",
+          "explanation": "Đáp án: B\nGiải thích: Cần một danh từ đứng sau tính từ important. Chọn A hoặc B. Nhưng danh từ “contract” đếm được dùng số ít phải có danh từ hạn định đi kèm nên loại A\nA number of + danh từ đếm được số nhiều\nDịch: Chủ tịch của Paterson Industrial Solutions đã ký nhiều hợp đồng trong tháng này"
+        },
+        {
+          "id": "u02-noun-q5",
+          "number": 5,
+          "prompt": "The ______of Mr. Alex Hartham was to initiate a merger with Culford International.",
+          "options": [
+            {
+              "label": "A",
+              "text": "intention"
+            },
+            {
+              "label": "B",
+              "text": "intended"
+            },
+            {
+              "label": "C",
+              "text": "intentional"
+            },
+            {
+              "label": "D",
+              "text": "intending"
+            }
+          ],
+          "correctAnswer": "A",
+          "explanation": "Đáp án: A.\nGiải thích: Mạo từ + ---------+ giới từ, mà mạo từ + N nên vị trí dang cần điền là 1 N nên chọn A.\nDịch: Những ý định của ông Alex Hartham là đề xướng sự liên doanh với\nCulford International."
+        },
+        {
+          "id": "u02-noun-q6",
+          "number": 6,
+          "prompt": "The chief financial officer of Waterhouse InC. is expressing _________ concerning his predecessor's informative advice.",
+          "options": [
+            {
+              "label": "A",
+              "text": "appreciation"
+            },
+            {
+              "label": "B",
+              "text": "appreciative"
+            },
+            {
+              "label": "C",
+              "text": "appreciating"
+            },
+            {
+              "label": "D",
+              "text": "appreciates"
+            }
+          ],
+          "correctAnswer": "A",
+          "explanation": "EXPRESS là NGOẠI ĐỘNG TỪ => CẦN TÂN NGỮ.\n\nĐáp án A là DANH TỪ => CÓ THỂ ĐÓNG VAI TRÒ TÂN NGỮ.\n\nTạm dịch: Giám đốc tài chính của ABC Inc đang bày tỏ tỏ sự biết ơn lời khuyên hữu ích của các bậc tiền bối."
+        }
+      ]
+    },
+    {
+      "id": "u02-adj",
+      "title": "Bài tập áp dụng 2: Tính từ (Adjective)",
+      "subtitle": "6 câu trắc nghiệm có giải thích chi tiết tiếng Việt",
+      "kind": "part5",
+      "instructions": "Chọn đáp án đúng nhất điền vào chỗ trống theo quy tắc từ loại.",
+      "questions": [
+        {
+          "id": "u02-adj-q1",
+          "number": 1,
+          "prompt": "The conference’s keynote speaker addressed ….. impacts of digital technology on the current music industry.",
+          "options": [
+            {
+              "label": "A",
+              "text": "variety"
+            },
+            {
+              "label": "B",
+              "text": "variably"
+            },
+            {
+              "label": "C",
+              "text": "variation"
+            },
+            {
+              "label": "D",
+              "text": "various"
+            }
+          ],
+          "correctAnswer": "D",
+          "explanation": ""
+        },
+        {
+          "id": "u02-adj-q2",
+          "number": 2,
+          "prompt": "Director Jun Iwata auditioned twenty actors before making the ….. decision about whom to cast in the main role.",
+          "options": [
+            {
+              "label": "A",
+              "text": "final"
+            },
+            {
+              "label": "B",
+              "text": "finals"
+            },
+            {
+              "label": "C",
+              "text": "finally"
+            },
+            {
+              "label": "D",
+              "text": "finalize"
+            }
+          ],
+          "correctAnswer": "A",
+          "explanation": ""
+        },
+        {
+          "id": "u02-adj-q3",
+          "number": 3,
+          "prompt": "Because of a ….. increase in profits this quarter, Tyro Sportswear employees will receive their first-ever year-end bouns.",
+          "options": [
+            {
+              "label": "A",
+              "text": "dramatically"
+            },
+            {
+              "label": "B",
+              "text": "dramatize"
+            },
+            {
+              "label": "C",
+              "text": "dramatic"
+            },
+            {
+              "label": "D",
+              "text": "drama"
+            }
+          ],
+          "correctAnswer": "C",
+          "explanation": ""
+        },
+        {
+          "id": "u02-adj-q4",
+          "number": 4,
+          "prompt": "Doctor at Stephen Mallory Memorial Hospital claim thay cases of food poisoning caused by improper storage are becoming more …..",
+          "options": [
+            {
+              "label": "A",
+              "text": "frequented"
+            },
+            {
+              "label": "B",
+              "text": "frequently"
+            },
+            {
+              "label": "C",
+              "text": "frequent"
+            },
+            {
+              "label": "D",
+              "text": "frequency"
+            }
+          ],
+          "correctAnswer": "C",
+          "explanation": "* Sau stay, remain, become là 1 tính từ\n=> Đáp án C\n\nDịch : Các bác sĩ tại bệnh viện SMM tuyên bố rằng các trường hợp ngộ độc thực phẩm do lưu trữ không đúng cách đang trở nên thường xuyên hơn"
+        },
+        {
+          "id": "u02-adj-q5",
+          "number": 5,
+          "prompt": "Graduates from the Melrose College of Technology often make ….. contributions in several fields, including engineering, computer sciences, and astronomy.",
+          "options": [
+            {
+              "label": "A",
+              "text": "value"
+            },
+            {
+              "label": "B",
+              "text": "valuable"
+            },
+            {
+              "label": "C",
+              "text": "valuably"
+            },
+            {
+              "label": "D",
+              "text": "valuing"
+            }
+          ],
+          "correctAnswer": "B",
+          "explanation": "Key B \n\nADJ + N\n\nDịch : Sinh viên tốt nghiệp từ MCT thường có những đóng góp có giá trị trong nhiều lĩnh vực, bao gồm kỹ sư, khoa học máy tính và thiên văn học."
+        },
+        {
+          "id": "u02-adj-q6",
+          "number": 6,
+          "prompt": "Customers who purchase more than 500 dollars worth of items can request an HD cable box at no……….. charge.",
+          "options": [
+            {
+              "label": "A",
+              "text": "additional"
+            },
+            {
+              "label": "B",
+              "text": "addition"
+            },
+            {
+              "label": "C",
+              "text": "adding"
+            },
+            {
+              "label": "D",
+              "text": "additionally"
+            }
+          ],
+          "correctAnswer": "A",
+          "explanation": "Từ cần điền là một tính từ, do nó đứng trước một danh từ, bổ nghĩa cho danh từ đó. Mọi người nên học thuộc cụm \"at no additional/extra charge/fee/cost\" (không tính thêm phí)\n\nĐáp án đúng là (A).\n\nKhách hàng mua hàng hơn 500 USD có thể yêu cầu một hộp cáp HDTV không tính thêm phí."
+        }
+      ]
+    },
+    {
+      "id": "u02-adv",
+      "title": "Bài tập áp dụng 3: Trạng từ (Adverb)",
+      "subtitle": "6 câu trắc nghiệm có giải thích chi tiết tiếng Việt",
+      "kind": "part5",
+      "instructions": "Chọn đáp án đúng nhất điền vào chỗ trống theo quy tắc từ loại.",
+      "questions": [
+        {
+          "id": "u02-adv-q1",
+          "number": 1,
+          "prompt": "The city council ….. approved the highway extension project pending the results of an environmental review.",
+          "options": [
+            {
+              "label": "A",
+              "text": "conditions"
+            },
+            {
+              "label": "B",
+              "text": "conditioned"
+            },
+            {
+              "label": "C",
+              "text": "conditional"
+            },
+            {
+              "label": "D",
+              "text": "conditionally"
+            }
+          ],
+          "correctAnswer": "D",
+          "explanation": ""
+        },
+        {
+          "id": "u02-adv-q2",
+          "number": 2,
+          "prompt": "When handling large funds, bank employees are required to check the statements …. to make sure that everything is correct.",
+          "options": [
+            {
+              "label": "A",
+              "text": "careful"
+            },
+            {
+              "label": "B",
+              "text": "carefully"
+            },
+            {
+              "label": "C",
+              "text": "more careful"
+            },
+            {
+              "label": "D",
+              "text": "carefulness"
+            }
+          ],
+          "correctAnswer": "B",
+          "explanation": "KEY B.\nPhân tích: chúng ta thấy câu phía trước đã đủ thành phần nên điền ADV để bổ nghĩa, ở đây chúng ta có công thức require Sb to do st yêu cầu ai đó làm gì, ở câu trên đang chia bị động SB to be required to do St, do câu bị động đủ nghĩa nên điền ADV.\nCâu này dịch sơ thì thấy: trạng từ bổ nghĩa cho động từ check trước đó . kiểm tra một cách cẩn thận.\nTạm dịch: khi giải quyết các ngân quỹ lớn, các nhân viên ngân hàng đã yêu cầu kiểm tra bản báo cáo tài chính một cách cẩn thận để đảm bảo rằng mọi thứ đều diễn ra đúng."
+        },
+        {
+          "id": "u02-adv-q3",
+          "number": 3,
+          "prompt": "The two competing software program were determined to be …. effective in making tiling taxes from home an easy task.",
+          "options": [
+            {
+              "label": "A",
+              "text": "equal"
+            },
+            {
+              "label": "B",
+              "text": "equally"
+            },
+            {
+              "label": "C",
+              "text": "equaled"
+            },
+            {
+              "label": "D",
+              "text": "equality"
+            }
+          ],
+          "correctAnswer": "B",
+          "explanation": "KEY B.\nPhân tích: To be + ---------- + ADJ, phía sau có ADJ nên có thể điền ADV để bổ nghĩa nên chọn B.\nTạm dịch: Hai chương trình phần mềm đang cạnh tranh nhau đã xác định ảnh hưởng ngang bằng nhau trong việc đánh thuế nhà ở một nhiệm vụ dễ dàng."
+        },
+        {
+          "id": "u02-adv-q4",
+          "number": 4,
+          "prompt": "Once Mr. Mirren …. completes his studies and necessary training, he may come and work for our corporation.",
+          "options": [
+            {
+              "label": "A",
+              "text": "success"
+            },
+            {
+              "label": "B",
+              "text": "successful"
+            },
+            {
+              "label": "C",
+              "text": "successfully"
+            },
+            {
+              "label": "D",
+              "text": "successes"
+            }
+          ],
+          "correctAnswer": "C",
+          "explanation": "KEY C.\n\nPhân tích: S + -------- + V, phía sau có động từ nên cần điền 1 ADV để bổ nghĩa cho động từ \"completes\" nên chọn C.\n\nTạm dịch: Khi ông Mirren hoàn thành mỹ mãn những nghiên cứu và đào tạo cần thiết của ông ấy, ông ta có thể trở lại và làm việc cho tập đoàn của chúng ta."
+        },
+        {
+          "id": "u02-adv-q5",
+          "number": 5,
+          "prompt": "Prattchet Co. has …. turned to making most of its products from recycled materials.",
+          "options": [
+            {
+              "label": "A",
+              "text": "increasingly"
+            },
+            {
+              "label": "B",
+              "text": "increasing"
+            },
+            {
+              "label": "C",
+              "text": "increased"
+            },
+            {
+              "label": "D",
+              "text": "increase"
+            }
+          ],
+          "correctAnswer": "A",
+          "explanation": "KEY A.\nPhân tích: ----------- V, vị trí cần điền là 1 ADV để bổ nghĩa cho động từ turned.\nTạm dịch : Prattchet Co. ngay càng tăng chuyển sang hướng tạo ra hầu hết những sản phẩm của nó từ vật liệu tái chế."
+        },
+        {
+          "id": "u02-adv-q6",
+          "number": 6,
+          "prompt": "Ms. Maria Perreira is …. responsible for some of our company’s most successful marketing campaigns.",
+          "options": [
+            {
+              "label": "A",
+              "text": "large"
+            },
+            {
+              "label": "B",
+              "text": "largely"
+            },
+            {
+              "label": "C",
+              "text": "largest"
+            },
+            {
+              "label": "D",
+              "text": "large"
+            }
+          ],
+          "correctAnswer": "B",
+          "explanation": "KEY B.\n\nPhân tích: To be + --------- + ADJ, vị trí cần 1 ADV để bổ nghĩa cho tính từ \"responsible\" nên chọn B.\nCụm: responsible for (a) chịu trách nhiệm về gì\n\nTạm dịch: Bà Maria Pereira chịu trách nhiệm lớn trong chiến dịch tiếp thị thành công nhất của công ty chúng ta."
+        }
+      ]
+    },
+    {
+      "id": "u02-btvn",
+      "title": "Bài tập về nhà tổng hợp Từ loại (30 câu)",
+      "subtitle": "30 câu trắc nghiệm có giải thích chi tiết tiếng Việt",
+      "kind": "part5",
+      "instructions": "Chọn đáp án đúng nhất điền vào chỗ trống theo quy tắc từ loại.",
+      "questions": [
+        {
+          "id": "u02-btvn-q1",
+          "number": 1,
+          "prompt": "The _________ of a discount department store was delayed by the protests of several members of the community.",
+          "options": [
+            {
+              "label": "A",
+              "text": "construct"
+            },
+            {
+              "label": "B",
+              "text": "constructive"
+            },
+            {
+              "label": "C",
+              "text": "construction"
+            },
+            {
+              "label": "D",
+              "text": "constructed"
+            }
+          ],
+          "correctAnswer": "C",
+          "explanation": "KEY: C. \n\nVì trước chỗ trống là một mạo từ, sau đó lại chỉ có một giớitừ nên buộc phải điền một danh từ vào chỗ trống. \n\nDịch: Việc thi côngmột cửa hàng bộ phận giảm giá đã bị trì hoãn bởi hoạt động biểu tìnhcủa một vài thành viên trong cộng đồng"
+        },
+        {
+          "id": "u02-btvn-q2",
+          "number": 2,
+          "prompt": "Sales __________ are encouraged to familiarize themselves with the location of various merchandise in the department store.",
+          "options": [
+            {
+              "label": "A",
+              "text": "representational"
+            },
+            {
+              "label": "B",
+              "text": "represent"
+            },
+            {
+              "label": "C",
+              "text": "representative"
+            },
+            {
+              "label": "D",
+              "text": "representatives"
+            }
+          ],
+          "correctAnswer": "D",
+          "explanation": "KEY D.\nPhân tích: N --------- V, như vậy chúng ta thấy vị trí trước 1 động từ sẽ có liên quan đến chủ ngữ trong câu, mà to be là \"are\" chia số nhiều nên chủ ngữ của câu phải số nhiều nên vị trí cần 1N số nhiều.\n(A) representational (ADJ)\n(B) represent (v)\n(C) represents (v)\n(D) representatives (n) người đại diện.\nLưu ý: Có từ representative mặc dù nó có hậu tố tive thuộc ADJ nhưng nó 1 danh từ đặc biệt cần lưu ý.\nTạm dịch: Những người đại diện bán hàng được khuyên là nên tự họ làm quen vơi những khu vực hàng hóa đa dạng ở cửa hàng bách hóa.\nCụm: Sales representatives (phr) những người đại diện bán hàng."
+        },
+        {
+          "id": "u02-btvn-q3",
+          "number": 3,
+          "prompt": "If you need to hire ….. help for your growing business, our experts can assist with the hiring process from start to finish",
+          "options": [
+            {
+              "label": "A",
+              "text": "additions"
+            },
+            {
+              "label": "B",
+              "text": "additionally"
+            },
+            {
+              "label": "C",
+              "text": "additional"
+            },
+            {
+              "label": "D",
+              "text": "additions"
+            }
+          ],
+          "correctAnswer": "C",
+          "explanation": "Key C.\n\nTa có cấu trúc N1/cụm N1+ for /of+ N2/cụm N. Nên trước danh từ ta cần 1 ADJ. \n\nDịch: Nếu như bạn cần thêm bất kì sự giúp đỡ nào cho việc phát triển doanh nghiệp, chuyên gia của chúng tôi có thể hỗ trợ về quy trình tuyển dụng từ a đến z"
+        },
+        {
+          "id": "u02-btvn-q4",
+          "number": 4,
+          "prompt": "Amateur theatrical performances by locals and some appearances by renowned poets were …. reviewed by journalists in the Eberfein County Daily.",
+          "options": [
+            {
+              "label": "A",
+              "text": "positive"
+            },
+            {
+              "label": "B",
+              "text": "positively"
+            },
+            {
+              "label": "C",
+              "text": "positivity"
+            },
+            {
+              "label": "D",
+              "text": "positiveness"
+            }
+          ],
+          "correctAnswer": "B",
+          "explanation": "KEY B.\n\nPhân tích: To be + --------- + Ved, vị trí cần 1 ADV để bổ nghĩa cho động từ \"reviewed\" nên chọn B.\nTạm dịch: Buổi biễu diễn nghiệp dư của dân địa phương và một sự xuất hiện của nhà thơ nổi tiếng đã được đánh giá tích cực bới các nhà báo ở Eberfein Country Daily."
+        },
+        {
+          "id": "u02-btvn-q5",
+          "number": 5,
+          "prompt": "The __________ of our factory equipment is vital for the high quality of our manufactured goods.",
+          "options": [
+            {
+              "label": "A",
+              "text": "relied"
+            },
+            {
+              "label": "B",
+              "text": "reliable"
+            },
+            {
+              "label": "C",
+              "text": "reliably"
+            },
+            {
+              "label": "D",
+              "text": "reliability"
+            }
+          ],
+          "correctAnswer": "D",
+          "explanation": ""
+        },
+        {
+          "id": "u02-btvn-q6",
+          "number": 6,
+          "prompt": "Construstion of the new shopping center should be completed by the red of the year as long as economic conditions are …..",
+          "options": [
+            {
+              "label": "A",
+              "text": "favor"
+            },
+            {
+              "label": "B",
+              "text": "favors"
+            },
+            {
+              "label": "C",
+              "text": "favorable"
+            },
+            {
+              "label": "D",
+              "text": "favorably"
+            }
+          ],
+          "correctAnswer": "C",
+          "explanation": "key C \n\nTOBE + ADJ \n\ndịch : Xây dựng trung tâm mua sắm mới sẽ được hoàn thành vào cuối năm nếu điều kiện kinh tế thuận lợi"
+        },
+        {
+          "id": "u02-btvn-q7",
+          "number": 7,
+          "prompt": "At yesterday’s meeting, staff members were introduced to Peter McCabe, the recently ….. manager of the Dynasty Hotel in Washington D.C.",
+          "options": [
+            {
+              "label": "A",
+              "text": "appointing"
+            },
+            {
+              "label": "B",
+              "text": "appointment"
+            },
+            {
+              "label": "C",
+              "text": "appoint"
+            },
+            {
+              "label": "D",
+              "text": "appointed"
+            }
+          ],
+          "correctAnswer": "D",
+          "explanation": "KEY D.\nPhân tích: Đây thuộc dạng từ loại nên chỉ cần nhìn trước và sau chỗ trống\nMạo từ + adv + --------- + N, vị trí đang cần 1 tính từ để bổ nghĩa cho danh từ manager. Tuy nhiên, để ý trong câu không có đáp án có hậu tố tính từ => đây là dạng đang kiểm tra về phân từ, ở bài phân từ thì Ving và Ved có thể đóng vai trò ADJ, dùng Ving khi chỉ tính chủ động, dùng Ved chỉ tính bị động. Muốn biết được bị động hay chủ động ta lấy:\n- N làm chủ ngữ và dịch: Manager (người quản lý) và động từ \"appoint\" bổ nhiệm, mà người quản lý thì không thể nào tự bổ nhiệm được => phải được bổ nhiệm nên chọn 1 ADJ dạng Ved.\nTạm dịch: Trong buổi gặp mặt ngày hôm qua,toàn thể nhân viên đã được giới thiệu với Peter McCabe, quản lý được bổ nhiệm gần đây của khách sạn Dynasty ở thủ đô Washington D.C."
+        },
+        {
+          "id": "u02-btvn-q8",
+          "number": 8,
+          "prompt": "The research teams of Tyrell Telecommunications InC. possess ….. knownledge of many of the product put forth by the competition.",
+          "options": [
+            {
+              "label": "A",
+              "text": "extend"
+            },
+            {
+              "label": "B",
+              "text": "extends"
+            },
+            {
+              "label": "C",
+              "text": "extensive"
+            },
+            {
+              "label": "D",
+              "text": "extent"
+            }
+          ],
+          "correctAnswer": "C",
+          "explanation": "Đáp án: C. Cần adj\n\nDịch: Đội nghiên cứu của công ty viễn thông Tyrell sở hữu kiến thức chuyên sâu về nhiều dòng sản phẩm do sự cạnh tranh tạo ra."
+        },
+        {
+          "id": "u02-btvn-q9",
+          "number": 9,
+          "prompt": "The government sends teams of _________ to check the quality of the tap water in both urban and rural counties.",
+          "options": [
+            {
+              "label": "A",
+              "text": "inspected"
+            },
+            {
+              "label": "B",
+              "text": "inspectors"
+            },
+            {
+              "label": "C",
+              "text": "inspections"
+            },
+            {
+              "label": "D",
+              "text": "inspect"
+            }
+          ],
+          "correctAnswer": "B",
+          "explanation": "KEY B.\nPhân tích: Giới từ + ------------ + Giới từ, khi gặp dạng này thì điền 1 N, để đóng vai trò tân ngữ cho giới từ.\nA. inspected (v)\nB. inspectors (N) người kiểm tra\nC. inspections (N) sự kiểm tra\nD. inspect (v)\nNhư vậy có B và C đều là N nên dựa vào nghĩa, để ý phía trước có \"team of\" nhóm nên đây chắc chắn chỉ người nên chọn B.\nTạm dịch: Chính phủ gửi những đội người kiểm tra để kiểm tra chất lượng của nước\ncả khu vực thành thị và vùng xa."
+        },
+        {
+          "id": "u02-btvn-q10",
+          "number": 10,
+          "prompt": "Once you have your résumé with references and ____, please submit it to the HR Department on the 3rd floor.",
+          "options": [
+            {
+              "label": "A",
+              "text": "qualified"
+            },
+            {
+              "label": "B",
+              "text": "qualifications"
+            },
+            {
+              "label": "C",
+              "text": "qualify"
+            },
+            {
+              "label": "D",
+              "text": "qualifying"
+            }
+          ],
+          "correctAnswer": "B",
+          "explanation": "Key B \n\ncấu trúc song hành AND \n\ndịch : Một khi bạn đã có bản lý lịch của bạn với tài liệu tham khảo và bằng cấp, vui lòng gửi nó cho phòng nhân sự ở tầng 3."
+        },
+        {
+          "id": "u02-btvn-q11",
+          "number": 11,
+          "prompt": "_____ for reconstruction contracts has been getting stiffer over the years since it can generate enormously lucrative earnings.",
+          "options": [
+            {
+              "label": "A",
+              "text": "competitively"
+            },
+            {
+              "label": "B",
+              "text": "competition"
+            },
+            {
+              "label": "C",
+              "text": "competitive"
+            },
+            {
+              "label": "D",
+              "text": "competes"
+            }
+          ],
+          "correctAnswer": "B",
+          "explanation": "Giải thích: Vị trí này cần một danh từ đóng vai trò là chủ từ trong câu. Các em lưu ý rằng động từ \"has been getting\" được chia theo chủ từ số ít là \"Competition\", không chia theo \"for reconstruction contracts\". \"for reconstruction contracts\" là cụm giới từ đóng vai trò bổ ngữ để bổ nghĩa cho \"Competition\".\n\nĐáp án B là đáp án thích hợp.\n\nTạm dịch: Sự cạnh tranh cho các hợp đồng tái xây dựng càng gay gắt hơn trong những năm qua vì nó có thể tạo ra một nguồn thu nhập rất lớn."
+        },
+        {
+          "id": "u02-btvn-q12",
+          "number": 12,
+          "prompt": "Due to the approaching holiday season, Apline Board shop will now be ….. from 9 a.m to 5 p.m on weekends.",
+          "options": [
+            {
+              "label": "A",
+              "text": "open"
+            },
+            {
+              "label": "B",
+              "text": "opens"
+            },
+            {
+              "label": "C",
+              "text": "openings"
+            },
+            {
+              "label": "D",
+              "text": "to open"
+            }
+          ],
+          "correctAnswer": "A",
+          "explanation": "Cấu trúc will be open với open là adj nghĩa mở cửa kinh doanh\n\n\nTạm dịch: Vì mùa mua sắm trong đợt nghỉ lễ đến, nên cảnh sát khuyến cáo người mua hàng tránh để vật có giá trị trong xe.\n\nĐáp án A là đáp án thích hợp."
+        },
+        {
+          "id": "u02-btvn-q13",
+          "number": 13,
+          "prompt": "Registering and shelving new books and other media is now a ….. process since we are down to seven librarians.",
+          "options": [
+            {
+              "label": "A",
+              "text": "length"
+            },
+            {
+              "label": "B",
+              "text": "lengthen"
+            },
+            {
+              "label": "C",
+              "text": "lengthy"
+            },
+            {
+              "label": "D",
+              "text": "lengthens"
+            }
+          ],
+          "correctAnswer": "C",
+          "explanation": "KEY C.\nPhân tích: Mạo từ (a) ------------ N (process), vị trí chắc chắn là cần 1 ADJ bổ nghĩa cho N.\n(A) length (n) chiều dài\n(B) lengthen (v)\n(C) lengthy (adj) dài\n(D) lengthens (v)\nNên dựa vào đó chọn C.\nTạm dịch: Việc đăng ký và xếp vào ngăn cho các cuốn sách mới và các phương tiện\ntruyền thông khác bây giờ là một quá trình lâu dài vì chúng tôi phải qua đến bảy cán bộ thư viện."
+        },
+        {
+          "id": "u02-btvn-q14",
+          "number": 14,
+          "prompt": "In order to brand your business, you’d better include your ……… in every letter you send to customers, which helps remind them of whom they do business with.",
+          "options": [
+            {
+              "label": "A",
+              "text": "signing"
+            },
+            {
+              "label": "B",
+              "text": "signed"
+            },
+            {
+              "label": "C",
+              "text": "signature"
+            },
+            {
+              "label": "D",
+              "text": "to sign"
+            }
+          ],
+          "correctAnswer": "C",
+          "explanation": "Key C\n\nTa có your là tính từ sở hữu nên theo sau nó phải là N (danh từ) nên đáp án phù hợp là C (signature\" chữ ký).\n\nĐể quảng bá cho thương hiệu cho doanh nghiệp của bạn, tốt hơn bạn nên có chữ kí trong mỗi lá thư gửi cho khách hàng, giúp nhắc nhở họ về người mà họ đang kinh doanh cùng."
+        },
+        {
+          "id": "u02-btvn-q15",
+          "number": 15,
+          "prompt": "Road and street signs must be ………… visible even in the distance in order for drivers to know where they are heading.",
+          "options": [
+            {
+              "label": "A",
+              "text": "clearness"
+            },
+            {
+              "label": "B",
+              "text": "clear"
+            },
+            {
+              "label": "C",
+              "text": "clearly"
+            },
+            {
+              "label": "D",
+              "text": "clearest"
+            }
+          ],
+          "correctAnswer": "C",
+          "explanation": "C, \n\nvì trang từ Clearly đứng trước bổ nghĩa cho tính từ visible\n\nCác biển báo đường bộ và đường phố phải được nhìn thấy rõ ràng ngay cả trong khoảng cách để cho người lái xe biết được họ đang đi đâu"
+        },
+        {
+          "id": "u02-btvn-q16",
+          "number": 16,
+          "prompt": "Ms. Quong is a promising bookkeeper at our firm, as she completes ________ assigned to her with precision and quickness.",
+          "options": [
+            {
+              "label": "A",
+              "text": "working"
+            },
+            {
+              "label": "B",
+              "text": "worker"
+            },
+            {
+              "label": "C",
+              "text": "work"
+            },
+            {
+              "label": "D",
+              "text": "worked"
+            }
+          ],
+          "correctAnswer": "C",
+          "explanation": "KEY C.\nPhân tích: S + V ngoại + -----------, vị trí cần 1 N đóng vai trò tân ngữ của ngoại động từ.\n(A) working (ADJ)\n(B) worker (n) công nhân\n(C) work (n) công việc\n(D) worked (adj )\nNên có B và C là N nhưng B là N đếm được bắt buộc phải có mạo từ đứng trước khi nó số ít nên loại B, đáp án phù hợp là C.\nCòn phía sau có động từ \"assigned\" đó là dạng rút gọn mệnh đề quan hệ.\nMs. Quong is a promising bookkeeper at our firm, as she completeswork [which is assigned to her with precision and quickness] khi rút gọn người ta bỏ đại từ quan hệ và to be nên còn Ved như trên.\nTạm dịch: Ms. Quong là một nhân viên kế toán đầy truyển vọng ở công ty chúng tôi\n, cô ấy hoàn thành công việc được giao với độ chính xác và sự nhanh nhẹn cao."
+        },
+        {
+          "id": "u02-btvn-q17",
+          "number": 17,
+          "prompt": "Much of the expected boost in revenue is related to a transaction tax which has yet to receive final……… from Congress.",
+          "options": [
+            {
+              "label": "A",
+              "text": "approving"
+            },
+            {
+              "label": "B",
+              "text": "approved"
+            },
+            {
+              "label": "C",
+              "text": "approval"
+            },
+            {
+              "label": "D",
+              "text": "approves"
+            }
+          ],
+          "correctAnswer": "C",
+          "explanation": ""
+        },
+        {
+          "id": "u02-btvn-q18",
+          "number": 18,
+          "prompt": "New owners of Century Regal’s condiminiums are advided to become more ….. with the amenities and services available to residents.",
+          "options": [
+            {
+              "label": "A",
+              "text": "familiarity"
+            },
+            {
+              "label": "B",
+              "text": "familiarly"
+            },
+            {
+              "label": "C",
+              "text": "familiar"
+            },
+            {
+              "label": "D",
+              "text": "familiarize"
+            }
+          ],
+          "correctAnswer": "C",
+          "explanation": "KEY C.\nPhân tích: become + ADJ (bởi vì become là 1 linking verb, mà linking verb + ADJ nên chọn C).\nTạm dịch: Chủ sở hữu mới của nhà chung cư thế kỷ Regal được khuyên để trở nên quen thuộc hơn với các tiện nghi và dịch vụ có sẵn cho cư dân."
+        },
+        {
+          "id": "u02-btvn-q19",
+          "number": 19,
+          "prompt": "The elegant hotel known for its fabulous amenities is………. located near the local airport.",
+          "options": [
+            {
+              "label": "A",
+              "text": "convenience"
+            },
+            {
+              "label": "B",
+              "text": "convenient"
+            },
+            {
+              "label": "C",
+              "text": "conveniently"
+            },
+            {
+              "label": "D",
+              "text": "conveniences"
+            }
+          ],
+          "correctAnswer": "C",
+          "explanation": "Giữa to và V3/ed chúng ta có thể điền vào một adv, adv này bổ nghĩa cho động từ phía sau.\nĐáp án C là đáp án thích hợp.\nTạm dịch: Khách sạn thanh lịch được biết đến với những tiện nghi tuyệt vời được tọa lạc ở thuận lợi gần sân bay của địa phương."
+        },
+        {
+          "id": "u02-btvn-q20",
+          "number": 20,
+          "prompt": "Mr. Lloyd has approved a _________ for the construction of a new research facility on the other side of the city.",
+          "options": [
+            {
+              "label": "A",
+              "text": "proposal"
+            },
+            {
+              "label": "B",
+              "text": "proposed"
+            },
+            {
+              "label": "C",
+              "text": "propose"
+            },
+            {
+              "label": "D",
+              "text": "proposing"
+            }
+          ],
+          "correctAnswer": "A",
+          "explanation": "KEY A.\nPhân tích: Mạo từ + N, nên vị trí cần 1 danh từ.\n(A) proposal (n) sự đề xuất\n(B) proposed (v)\n(C) propose (v)\n(D) proposing (v)\nMặc dù từ proposal có hậu tố \"al\" thuộc ADJ nhưng nó là 1 danh từ đặc biệt hãy lưu ý từ này.\nTạm dịch: Ông Lloyd đã chấp thuận sự đề xuất về việc xây dựng nhà máy nghiên cứu mới trên mặt bằng của thành phố khác."
+        },
+        {
+          "id": "u02-btvn-q21",
+          "number": 21,
+          "prompt": "You can …………. rebuild your credit by taking steps to repair your credit rating as soon as possible.",
+          "options": [
+            {
+              "label": "A",
+              "text": "easy"
+            },
+            {
+              "label": "B",
+              "text": "easier"
+            },
+            {
+              "label": "C",
+              "text": "easily"
+            },
+            {
+              "label": "D",
+              "text": "easiness"
+            }
+          ],
+          "correctAnswer": "C",
+          "explanation": "Key C đuôi ly cuối là trạng từ.\n\"rebuild\" là động từ nên cần 1 trạng từ trước nó để bỗ nghĩa. Ngoài ra, cụm :as soon as possible: nghĩa là càng sớm càng tốt, credit sb/st to sb/st: tin rằng có cái gì."
+        },
+        {
+          "id": "u02-btvn-q22",
+          "number": 22,
+          "prompt": "You will have a full week at the resort of your………., departing on July 20 and arriving back in Tokyo on July 26.",
+          "options": [
+            {
+              "label": "A",
+              "text": "choose"
+            },
+            {
+              "label": "B",
+              "text": "choice"
+            },
+            {
+              "label": "C",
+              "text": "choices"
+            },
+            {
+              "label": "D",
+              "text": "chose"
+            }
+          ],
+          "correctAnswer": "C",
+          "explanation": "* Sau tính từ sở hữu cần một danh từ --> loại A và D\n- Bạn sẽ có một tuần tại khu nghỉ dưỡng mà bạn chọn <Bạn sẽ chọn khu nghỉ dưỡng, và đó là MỘT lựa chọn của bạn> -> ta sử dụng danh từ số ít\n=> B is correct"
+        },
+        {
+          "id": "u02-btvn-q23",
+          "number": 23,
+          "prompt": "There are some ….. jod ads in the company newsletter in case any employee might know someone who can fill those positions.",
+          "options": [
+            {
+              "label": "A",
+              "text": "updated"
+            },
+            {
+              "label": "B",
+              "text": "update"
+            },
+            {
+              "label": "C",
+              "text": "updating"
+            },
+            {
+              "label": "D",
+              "text": "update"
+            }
+          ],
+          "correctAnswer": "A",
+          "explanation": "KEY A.\nPhân tích: Some + ---------- + cụm N, vị trí phía sau có cụm N vì vậy cần 1 ADJ đóng vai trò bổ nghĩa cho cụm N.\nTuy nhiên, chúng ta thấy trong câu không có tính từ gốc nên đây dạng bài tập liên quan đến phân từ. Về phân từ có 2 loại:\n+ Phân từ hiện tại: Ving đóng vai trò như ADJ (chủ động)\n+ Phân từ quá khứ: Ved đóng vai trò như ADJ (bị động)\nNên để làm được chúng ta lấy \"job ads\" làm S của câu để dịch và lấy gốc động từ \"update\" để dịch xem nó chủ hay bị.\njob ads (quảng cáo công việc) => cập nhật, nhìn sơ qua chúng ta thấy quảng cáo không thể tự nó cập nhật được nên không thể dùng Ving, mà tính bị động chọn Ved đóng vai trò ADJ.\nTạm dịch: Có một số công việc quảng cáo được cập nhật trong các bản tin của công ty để nếu trường hợp bất cứ nhân viên có thể biết một người nào đó có thể thích hợp\nvới những vị trí đó."
+        },
+        {
+          "id": "u02-btvn-q24",
+          "number": 24,
+          "prompt": "Shareholders votes that Deborah LaSaIIe is …. suited for the position of chief operating officer given her expefience.",
+          "options": [
+            {
+              "label": "A",
+              "text": "ideal"
+            },
+            {
+              "label": "B",
+              "text": "ideally"
+            },
+            {
+              "label": "C",
+              "text": "idealized"
+            },
+            {
+              "label": "D",
+              "text": "ideality"
+            }
+          ],
+          "correctAnswer": "B",
+          "explanation": "KEY B.\nPhân tích: Be + -------- + Ved, vị trí cần điền 1 ADV để bổ nghĩa cho động từ \"suited\" nên chọn B.\nTạm dịch: Những cổ đông đã tán thành Deborah LasaIIe là lý tưởng phù hợp cho vị\ntrí giám đốc điều hành, dựa vào kinh nghiệm của cô ấy."
+        },
+        {
+          "id": "u02-btvn-q25",
+          "number": 25,
+          "prompt": "Mr. Garry Noxon in accounting was ………… warned about having too many numerical errors in the budget report.",
+          "options": [
+            {
+              "label": "A",
+              "text": "repeat"
+            },
+            {
+              "label": "B",
+              "text": "repeatedly"
+            },
+            {
+              "label": "C",
+              "text": "repeater"
+            },
+            {
+              "label": "D",
+              "text": "repetition"
+            }
+          ],
+          "correctAnswer": "",
+          "explanation": ""
+        },
+        {
+          "id": "u02-btvn-q26",
+          "number": 26,
+          "prompt": "The __________ of foods at Ricotta Supermarkets makes it a popular choice among consumers who enjoy preparing international cuisine.",
+          "options": [
+            {
+              "label": "A",
+              "text": "various"
+            },
+            {
+              "label": "B",
+              "text": "vary"
+            },
+            {
+              "label": "C",
+              "text": "variety"
+            },
+            {
+              "label": "D",
+              "text": "varied"
+            }
+          ],
+          "correctAnswer": "C",
+          "explanation": "KEY C.\nPhân tích: Mạo từ + N, nên vị trí ở trên đang cần 1 danh từ.\n(A) various (Adj)\n(B) vary (v)\n(C) variety (n)\n(D) varied (adj) sự đa dạng\nNên dựa vào đó chọn C\nTạm dịch: Sự đa dạng của các loại thực phẩm tại siêu thị Ricotta làm cho nó trở thành một lựa chọn phổ biến trong số những người tiêu dùng có được sự chuẩn\nbị của ẩm thực quốc tế.\nCấu trúc: among + Ns (từ 3 đối tượng trở lên mang nghĩa là ở giữa)."
+        },
+        {
+          "id": "u02-btvn-q27",
+          "number": 27,
+          "prompt": "The Research and Development Department has come to the conclusion that customers purchase kitchen appliances more ………… compared to twenty years ago.",
+          "options": [
+            {
+              "label": "A",
+              "text": "attention"
+            },
+            {
+              "label": "B",
+              "text": "attentive"
+            },
+            {
+              "label": "C",
+              "text": "attentively"
+            },
+            {
+              "label": "D",
+              "text": "attentiveness"
+            }
+          ],
+          "correctAnswer": "C",
+          "explanation": "KEY C\nGiải thích:\n(A) attention ( n )\n(B) attentive ( adj )\n(C) attentively ( adv )\n(D) attentiveness (n )\nĐây là một câu xác định về từ loại, cần 1 adv bổ nghĩa cho động từ “purchase”\nDịch:\nBộ phận nghiên cứu và phát triển đã đưa ra kết luận rằng khách hàng mua vật dụng nhà bếp có sự chú tâm hơn so với 20 năm trước."
+        },
+        {
+          "id": "u02-btvn-q28",
+          "number": 28,
+          "prompt": "The new zoning laws should …. improve the traffic congestion problem developing in the suburbs.",
+          "options": [
+            {
+              "label": "A",
+              "text": "great"
+            },
+            {
+              "label": "B",
+              "text": "greatness"
+            },
+            {
+              "label": "C",
+              "text": "greatly"
+            },
+            {
+              "label": "D",
+              "text": "greatest"
+            }
+          ],
+          "correctAnswer": "C",
+          "explanation": "Key C\n\nModal verb + adv + V0\n\nDịch: Luật chia vùng mới nên cải thiện tốt vấn đề ách tắc giao thông cái mà đang phát triển ở vùng ngoại ô."
+        },
+        {
+          "id": "u02-btvn-q29",
+          "number": 29,
+          "prompt": "Underwood Enery Service InC. offers ….. benefits to full-time employees, including dental insurance.",
+          "options": [
+            {
+              "label": "A",
+              "text": "attraction"
+            },
+            {
+              "label": "B",
+              "text": "attractive"
+            },
+            {
+              "label": "C",
+              "text": "attract"
+            },
+            {
+              "label": "D",
+              "text": "attracted"
+            }
+          ],
+          "correctAnswer": "A",
+          "explanation": "Phâm tích: Thấy câu 4 đáp án chỉ khác đuôi nên đây bài tập liên quan từ loại nên chỉ cần xem và phân tích trước và sau chỗ trống.\nV ngoại (offer) + -----------+ N (benefits), nên vị trí cần 1 ADJ để bổ nghĩa cho danh từ \"benefits\" để đóng vai trò tân ngữ cho ngoại động từ \"offers\".\n(A) attraction (n)\n(B) attractive (adj)\n(C) attract (v)\n(D) attracted (v)\nNên loại đáp án A, C, D. Nhiều bạn lại phân vân đáp án D vì Ved cũng có thể tính chất 1 ADJ nhưng lúc nào cũng ưu tiên tính từ gốc hơn.\nPhân tích thêm: câu này có rút gọn mệnh đề quan hệ: Underwood Energy Services Inc. offers attractive beneﬁts to full-time employees, [which include dental insurance]. Khi rút gọn người ta bỏ đại từ quan hệ và do động từ include chủ động nên chuyển thành Ving.\nTạm dịch: Underwood Energy Services Inc cung cấp những phúc lợi hấp dẫn cho\nngười lao động toàn thời gian, bao gồm cả bảo hiểm nha khoa."
+        },
+        {
+          "id": "u02-btvn-q30",
+          "number": 30,
+          "prompt": "The CEO …. Appointed James Farley as vice president of Arctic Mining Ventures Co.t.",
+          "options": [
+            {
+              "label": "A",
+              "text": "formalize"
+            },
+            {
+              "label": "B",
+              "text": "formally"
+            },
+            {
+              "label": "C",
+              "text": "formal"
+            },
+            {
+              "label": "D",
+              "text": "formality"
+            }
+          ],
+          "correctAnswer": "B",
+          "explanation": "KEY B.\nPhân tích: S + --------- + V, vị trí cần 1 ADV để bổ nghĩa cho động từ \"appointed\" nên chọn B.\nTạm dịch: Tổng giám đốc điều hành chính thức bổ nhiệm James Farley làm phó chủ tịch của công ty khai thác Bắc Cực"
+        }
+      ]
+    }
+  ],
+  "theoryCount": 3,
+  "exerciseSetCount": 4,
+  "totalQuestions": 48
+}

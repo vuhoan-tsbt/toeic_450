@@ -1,0 +1,1614 @@
+{
+  "id": "unit-06",
+  "lessonNumber": 6,
+  "title": "LESSON 6 – PART 5: ĐỘNG TỪ VÀ ĐẠI TỪ",
+  "shortTitle": "Part 5: Động từ (Thì/Bị động) & Đại từ",
+  "skill": "reading",
+  "part": "Part 5",
+  "pageRange": "76–86",
+  "description": "Quy trình 3 bước xử lý bài tập chia động từ, chủ động/bị động, hệ thống đại từ và bộ bài tập kèm lời giải tiếng Việt chi tiết.",
+  "tracks": [],
+  "theory": [
+    {
+      "id": "u06-th-1",
+      "title": "Phần I: Động từ — 3 bước làm bài Part 5",
+      "badge": "Ngữ pháp",
+      "blocks": [
+        {
+          "type": "list",
+          "heading": "Quy trình 3 bước",
+          "items": [
+            "Bước 1 — Kiểm tra câu đã có động từ chính chưa: Động từ chính nằm ở 12 thì cơ bản, Modal verb + Vo, hoặc câu mệnh lệnh (Please + Vo). Nếu câu ĐÃ có động từ chính và không có liên từ nối -> cần động từ phụ (V-ing, V-ed, to Vo).",
+            "Bước 2 — Xác định Chủ động hay Bị động: Sau chỗ trống có danh từ/tân ngữ -> thường là Chủ động; sau chỗ trống là giới từ (by, in, to, for...) hoặc hết câu -> thường là Bị động (đúng ~90%).",
+            "Bước 3 — Chia thì & Hòa hợp Chủ ngữ – Động từ (số ít / số nhiều)."
+          ]
+        },
+        {
+          "type": "tip",
+          "heading": "Động từ đặc biệt cần nhớ",
+          "items": [
+            "Động từ thường KHÔNG dùng bị động: receive, undergo, open, meet, specialize, result, inquire, consist, operate, dine.",
+            "Enclosed / Attached đứng đầu câu luôn chia BỊ ĐỘNG (Enclosed is...).",
+            "Located thường chia BỊ ĐỘNG (is located in...)."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u06-th-2",
+      "title": "Phần II: Hệ thống Đại từ trong TOEIC",
+      "badge": "Bảng công thức",
+      "blocks": [
+        {
+          "type": "table",
+          "heading": "Bảng 5 loại đại từ cốt lõi",
+          "headers": [
+            "Chủ ngữ (S)",
+            "Tân ngữ (O)",
+            "Tính từ SH (+ N)",
+            "Đại từ SH (= TTSH+N)",
+            "Đại từ phản thân"
+          ],
+          "rows": [
+            [
+              "I",
+              "me",
+              "my",
+              "mine",
+              "myself"
+            ],
+            [
+              "you",
+              "you",
+              "your",
+              "yours",
+              "yourself / yourselves"
+            ],
+            [
+              "he",
+              "him",
+              "his",
+              "his",
+              "himself"
+            ],
+            [
+              "she",
+              "her",
+              "her",
+              "hers",
+              "herself"
+            ],
+            [
+              "it",
+              "it",
+              "its",
+              "—",
+              "itself"
+            ],
+            [
+              "we",
+              "us",
+              "our",
+              "ours",
+              "ourselves"
+            ],
+            [
+              "they",
+              "them",
+              "their",
+              "theirs",
+              "themselves"
+            ]
+          ]
+        },
+        {
+          "type": "tip",
+          "heading": "Mẹo chọn nhanh Đại từ",
+          "items": [
+            "Trước động từ -> chọn Chủ ngữ (S). Sau động từ hoặc giới từ -> chọn Tân ngữ (O).",
+            "Trước danh từ -> chọn Tính từ sở hữu (my, your, our, their, his, her, its).",
+            "Đại từ phản thân (-self/-selves): đứng cuối câu nhấn mạnh hoặc đi với 'by + -self' (tự làm một mình), hoặc khi S và O là cùng một đối tượng."
+          ]
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "u06-verbs",
+      "title": "Phần I: Bài tập Động từ (Verbs)",
+      "subtitle": "29 câu trắc nghiệm kèm giải thích tiếng Việt chi tiết",
+      "kind": "part5",
+      "instructions": "Xác định cấu trúc câu và chọn đáp án chính xác nhất.",
+      "questions": [
+        {
+          "id": "u06-verbs-q1",
+          "number": 1,
+          "prompt": "Applicants for the managerial position........................... to possess high levels of motivation along with basic computer skills.",
+          "options": [
+            {
+              "label": "A",
+              "text": "are required"
+            },
+            {
+              "label": "B",
+              "text": "require"
+            },
+            {
+              "label": "C",
+              "text": "requires"
+            },
+            {
+              "label": "D",
+              "text": "has required"
+            }
+          ],
+          "correctAnswer": "A",
+          "explanation": "* MẸO LÀM NHANH:\n- Nếu phía sau chỗ trống có danh từ/cụm N/tân ngữ (KHÁC GIỚI TỪ) ==> Chủ động (12 THÌ)\n- Sau chỗ trống là “by” hoặc “to Vo” (NÓI CHUNG LÀ GIỚI TỪ) là dấu hiệu của Bị động (luôn có V3/Ved)\n==> CHÚ Ý VÀ LOẠI BỎ các đáp án nhiễu có dạng: Ving, to Vo ==> Loại do ko nằm trong 12 thì.\n==> Nhìn đằng sau chỗ trống là “ To V”\n==> Chia bị động\n==> Đáp án A"
+        },
+        {
+          "id": "u06-verbs-q2",
+          "number": 2,
+          "prompt": "The NYSO will make musical history next week on October 10, 2007. An official announcement ------ by Maria Simpson, the former music director, yesterday.",
+          "options": [
+            {
+              "label": "A",
+              "text": "made"
+            },
+            {
+              "label": "B",
+              "text": "will be made"
+            },
+            {
+              "label": "C",
+              "text": "was made"
+            },
+            {
+              "label": "D",
+              "text": "had made"
+            }
+          ],
+          "correctAnswer": "C",
+          "explanation": "* MẸO LÀM NHANH:\n- Nếu phía sau chỗ trống có danh từ/cụm N/tân ngữ (KHÁC GIỚI TỪ) ==> Chủ động (12 THÌ)\n- Sau chỗ trống là “by” hoặc “to Vo” (NÓI CHUNG LÀ GIỚI TỪ) là dấu hiệu của Bị động (luôn có V3/Ved)\n==> CHÚ Ý VÀ LOẠI BỎ các đáp án nhiễu có dạng: Ving, to Vo ==> Loại do ko nằm trong 12 thì.\n==> Nhìn đằng sau chỗ trống là “ GIỚI TỪ (by)”\n==> Chia bị động\n==> yesterday ==> QKĐ ==>Bị động của thi QKĐ\n==> Đáp án C"
+        },
+        {
+          "id": "u06-verbs-q3",
+          "number": 3,
+          "prompt": "Employment application forms completed applicants must be ……….. to Mr. Keith by Friday at noon.",
+          "options": [
+            {
+              "label": "A",
+              "text": "submitting"
+            },
+            {
+              "label": "B",
+              "text": "submitted"
+            },
+            {
+              "label": "C",
+              "text": "submit"
+            },
+            {
+              "label": "D",
+              "text": "submission"
+            }
+          ],
+          "correctAnswer": "A",
+          "explanation": "* MẸO LÀM NHANH:\n- Nếu phía sau chỗ trống có danh từ/cụm N/tân ngữ (KHÁC GIỚI TỪ) ==> Chủ động (12 THÌ)\n- Sau chỗ trống là “by” hoặc “to Vo” (NÓI CHUNG LÀ GIỚI TỪ) là dấu hiệu của Bị động (luôn có V3/Ved)\n==> CHÚ Ý VÀ LOẠI BỎ các đáp án nhiễu có dạng: Ving, to Vo ==> Loại do ko nằm trong 12 thì.\n==> Nhìn đằng sau chỗ trống là “ GIỚI TỪ (to)”\n==> Chia bị động\n==> Đáp án B\n4. ………. please find the documents that contain confidential data on the visibility of operations.\n(A) Enclosed\n(B) Enclose\n(C) Enclosure\n(D) Enclosing\n* NOTE:\n- Một số động từ THƯỜNG không sử dụng bị động: receive, undergo, open, meet, specialize, result, inquire, consist, operate, dine,….\n- Enclosed = Attacted : Đứng đầu câu luôn chia BỊ ĐỘNG\n==> Đáp án A"
+        },
+        {
+          "id": "u06-verbs-q5",
+          "number": 5,
+          "prompt": "The corporate monitoring committee -----------an inspection in any violation of security codes in a week.",
+          "options": [
+            {
+              "label": "A",
+              "text": "has been starting"
+            },
+            {
+              "label": "B",
+              "text": "will be starting"
+            },
+            {
+              "label": "C",
+              "text": "is started"
+            },
+            {
+              "label": "D",
+              "text": "is being started"
+            }
+          ],
+          "correctAnswer": "B",
+          "explanation": "* MẸO LÀM NHANH:\n- Nếu phía sau chỗ trống có danh từ/cụm N/tân ngữ (KHÁC GIỚI TỪ) ==> Chủ động (12 THÌ)\n- Sau chỗ trống là “by” hoặc “to Vo” (NÓI CHUNG LÀ GIỚI TỪ) là dấu hiệu của Bị động (luôn có V3/Ved)\n==> CHÚ Ý VÀ LOẠI BỎ các đáp án nhiễu có dạng: Ving, to Vo ==> Loại do ko nằm trong 12 thì.\n==> Nhìn đằng sau chỗ trống là “danh từ/cụm N/tân ngữ (KHÁC GIỚI TỪ) ”\n==> Chia chủ động\n==> in a week: trong 1 tuần tới ==> chỉ tương lai ==> CHỦ ĐỘNG thì TƯƠNG LAI\n==> Đáp án B"
+        },
+        {
+          "id": "u06-verbs-q6",
+          "number": 6,
+          "prompt": "A complete list of our hotel amenities will be ….... to you upon request",
+          "options": [
+            {
+              "label": "A",
+              "text": "Send"
+            },
+            {
+              "label": "B",
+              "text": "Sent"
+            },
+            {
+              "label": "D",
+              "text": "To send"
+            },
+            {
+              "label": "D",
+              "text": "Sending"
+            }
+          ],
+          "correctAnswer": "B",
+          "explanation": "* MẸO LÀM NHANH:\n- Nếu phía sau chỗ trống có danh từ/cụm N/tân ngữ (KHÁC GIỚI TỪ) ==> Chủ động (12 THÌ)\n- Sau chỗ trống là “by” hoặc “to Vo” (NÓI CHUNG LÀ GIỚI TỪ) là dấu hiệu của Bị động (luôn có V3/Ved)\n==> CHÚ Ý VÀ LOẠI BỎ các đáp án nhiễu có dạng: Ving, to Vo ==> Loại do ko nằm trong 12 thì.\n==> Nhìn đằng sau chỗ trống là “ GIỚI TỪ (to)”\n==> Chia bị động\n==> Đáp án B"
+        },
+        {
+          "id": "u06-verbs-q7",
+          "number": 7,
+          "prompt": "Tonight's performance is ------- to raise awareness about our city's urban renewal initiative.",
+          "options": [
+            {
+              "label": "A",
+              "text": "intend"
+            },
+            {
+              "label": "B",
+              "text": "intended"
+            },
+            {
+              "label": "C",
+              "text": "intention"
+            },
+            {
+              "label": "D",
+              "text": "intentional"
+            }
+          ],
+          "correctAnswer": "B",
+          "explanation": "* MẸO LÀM NHANH:\n- Nếu phía sau chỗ trống có danh từ/cụm N/tân ngữ (KHÁC GIỚI TỪ) ==> Chủ động (12 THÌ)\n- Sau chỗ trống là “by” hoặc “to Vo” (NÓI CHUNG LÀ GIỚI TỪ) là dấu hiệu của Bị động (luôn có V3/Ved)\n==> CHÚ Ý VÀ LOẠI BỎ các đáp án nhiễu có dạng: Ving, to Vo ==> Loại do ko nằm trong 12 thì.\n==> Nhìn đằng sau chỗ trống là “ To V”\n==> Chia bị động\n==> Đáp án B"
+        },
+        {
+          "id": "u06-verbs-q8",
+          "number": 8,
+          "prompt": "Employees are encouraged to sign up early for workshops, as the number of participants is ----- -- to 50 per session. Provided that seats remain available, employees can easily",
+          "options": [
+            {
+              "label": "A",
+              "text": "limit"
+            },
+            {
+              "label": "B",
+              "text": "limited"
+            },
+            {
+              "label": "C",
+              "text": "limiting"
+            },
+            {
+              "label": "D",
+              "text": "limitation"
+            }
+          ],
+          "correctAnswer": "B",
+          "explanation": "* MẸO LÀM NHANH:\n- Nếu phía sau chỗ trống có danh từ/cụm N/tân ngữ (KHÁC GIỚI TỪ) ==> Chủ động (12 THÌ)\n- Sau chỗ trống là “by” hoặc “to Vo” (NÓI CHUNG LÀ GIỚI TỪ) là dấu hiệu của Bị động (luôn có V3/Ved)\n==> CHÚ Ý VÀ LOẠI BỎ các đáp án nhiễu có dạng: Ving, to Vo ==> Loại do ko nằm trong 12 thì.\n==> Nhìn đằng sau chỗ trống là “ GIỚI TỪ (to)”\n==> Chia bị động\n==> Đáp án B"
+        },
+        {
+          "id": "u06-verbs-q9",
+          "number": 9,
+          "prompt": "Several staff heads ….. a better understanding of the importance of motivation and teamwork from the last workshop.",
+          "options": [
+            {
+              "label": "A",
+              "text": "gaining"
+            },
+            {
+              "label": "B",
+              "text": "will gain"
+            },
+            {
+              "label": "C",
+              "text": "gained"
+            },
+            {
+              "label": "D",
+              "text": "were gained"
+            }
+          ],
+          "correctAnswer": "C",
+          "explanation": "* MẸO LÀM NHANH:\n- Nếu phía sau chỗ trống có danh từ/cụm N/tân ngữ (KHÁC GIỚI TỪ) ==> Chủ động (12 THÌ)\n- Sau chỗ trống là “by” hoặc “to Vo” (NÓI CHUNG LÀ GIỚI TỪ) là dấu hiệu của Bị động (luôn có V3/Ved)\n==> CHÚ Ý VÀ LOẠI BỎ các đáp án nhiễu có dạng: Ving, to Vo ==> Loại do ko nằm trong 12 thì.\n==> Nhìn đằng sau chỗ trống là “danh từ/cụm N/tân ngữ (KHÁC GIỚI TỪ) ”\n==> Chia chủ động\n==> last workshop ==> CHỦ ĐỘNG của thì QKĐ\n==> Đáp án C"
+        },
+        {
+          "id": "u06-verbs-q10",
+          "number": 10,
+          "prompt": "The falling price of Chinese-made electronics last year ----- -- a number of companies to plan innovations to their products.",
+          "options": [
+            {
+              "label": "A",
+              "text": "causing"
+            },
+            {
+              "label": "B",
+              "text": "causes"
+            },
+            {
+              "label": "C",
+              "text": "has caused"
+            },
+            {
+              "label": "D",
+              "text": "is caused"
+            }
+          ],
+          "correctAnswer": "C",
+          "explanation": "* MẸO LÀM NHANH:\n- Nếu phía sau chỗ trống có danh từ/cụm N/tân ngữ (KHÁC GIỚI TỪ) ==> Chủ động (12 THÌ)\n- Sau chỗ trống là “by” hoặc “to Vo” (NÓI CHUNG LÀ GIỚI TỪ) là dấu hiệu của Bị động (luôn có V3/Ved)\n==> CHÚ Ý VÀ LOẠI BỎ các đáp án nhiễu có dạng: Ving, to Vo ==> Loại do ko nằm trong 12 thì.\n==> Nhìn đằng sau chỗ trống là “danh từ/cụm N/tân ngữ (KHÁC GIỚI TỪ) ”\n==> Chia chủ động\n==> last year ==> chọn thì HTHT vì chỉ có thì HTHT là thì bắt đầu trong quá khứ kéo dài đến hiện tại cho KQ ở hiện tại.\n==> Đáp án C"
+        },
+        {
+          "id": "u06-verbs-q11",
+          "number": 11,
+          "prompt": "Once the cause of the flooding on the ground level has been ----- , the warehouse can resume operations.",
+          "options": [
+            {
+              "label": "A",
+              "text": "find"
+            },
+            {
+              "label": "B",
+              "text": "finding"
+            },
+            {
+              "label": "C",
+              "text": "found"
+            },
+            {
+              "label": "D",
+              "text": "being found"
+            }
+          ],
+          "correctAnswer": "C",
+          "explanation": "- has been + Ving: HTHTTD ==> CHỦ ĐỘNG ==> PHẢI CÓ “danh từ/cụm N/tân ngữ (KHÁC GIỚI TỪ) ”\n- has been + V3/Ved: BỊ ĐỘNG CỦA THÌ HTHT\n* MẸO LÀM NHANH:\n- Nếu phía sau chỗ trống có danh từ/cụm N/tân ngữ (KHÁC GIỚI TỪ) ==> Chủ động (12 THÌ)\n- Sau chỗ trống là “by” hoặc “to Vo” (NÓI CHUNG LÀ GIỚI TỪ) là dấu hiệu của Bị động (luôn có V3/Ved)\n==> CHÚ Ý VÀ LOẠI BỎ các đáp án nhiễu có dạng: Ving, to Vo ==> Loại do ko nằm trong 12 thì.\n==> Nhìn đằng sau chỗ trống KHÔNG CÓ là “danh từ/cụm N/tân ngữ (KHÁC GIỚI TỪ) ”\n==> Chia BỊ ĐỘNG.\n==> Đáp án C"
+        },
+        {
+          "id": "u06-verbs-q12",
+          "number": 12,
+          "prompt": "The newest prototype ……… to give the engineers at Nova Enterprises a marked advantage over their competition.",
+          "options": [
+            {
+              "label": "A",
+              "text": "expects"
+            },
+            {
+              "label": "B",
+              "text": "is expected"
+            },
+            {
+              "label": "C",
+              "text": "expected"
+            },
+            {
+              "label": "D",
+              "text": "had expected"
+            }
+          ],
+          "correctAnswer": "B",
+          "explanation": "* MẸO LÀM NHANH:\n- Nếu phía sau chỗ trống có danh từ/cụm N/tân ngữ (KHÁC GIỚI TỪ) ==> Chủ động (12 THÌ)\n- Sau chỗ trống là “by” hoặc “to Vo” (NÓI CHUNG LÀ GIỚI TỪ) là dấu hiệu của Bị động (luôn có V3/Ved)\n==> CHÚ Ý VÀ LOẠI BỎ các đáp án nhiễu có dạng: Ving, to Vo ==> Loại do ko nằm trong 12 thì.\n==> Nhìn đằng sau chỗ trống là “ To V”\n==> Chia bị động\n==> Đáp án B"
+        },
+        {
+          "id": "u06-verbs-q13",
+          "number": 13,
+          "prompt": "A company picnic is -----— for September, when most staff will be back from vacations, although no date has yet been selected.",
+          "options": [
+            {
+              "label": "A",
+              "text": "plan"
+            },
+            {
+              "label": "B",
+              "text": "planning"
+            },
+            {
+              "label": "C",
+              "text": "planned"
+            },
+            {
+              "label": "D",
+              "text": "plans"
+            }
+          ],
+          "correctAnswer": "C",
+          "explanation": "* MẸO LÀM NHANH:\n- Nếu phía sau chỗ trống có danh từ/cụm N/tân ngữ (KHÁC GIỚI TỪ) ==> Chủ động (12 THÌ)\n- Sau chỗ trống là “by” hoặc “to Vo” (NÓI CHUNG LÀ GIỚI TỪ) là dấu hiệu của Bị động (luôn có V3/Ved)\n==> CHÚ Ý VÀ LOẠI BỎ các đáp án nhiễu có dạng: Ving, to Vo ==> Loại do ko nằm trong 12 thì.\n==> Nhìn đằng sau chỗ trống là “ GIỚI TỪ (for)”\n==> Chia bị động\n==> Đáp án C"
+        },
+        {
+          "id": "u06-verbs-q14",
+          "number": 14,
+          "prompt": "Do not hesitate to contact us if you have any questions regarding your security package. Operators are available 24 hours a day to assist you with any concerns that you may have. Your business is valuable to us and we want you to be ----- -- with our service",
+          "options": [
+            {
+              "label": "A",
+              "text": "satisfied"
+            },
+            {
+              "label": "B",
+              "text": "satisfying"
+            },
+            {
+              "label": "C",
+              "text": "satisfaction"
+            },
+            {
+              "label": "D",
+              "text": "satisfactory"
+            }
+          ],
+          "correctAnswer": "A",
+          "explanation": "* MẸO LÀM NHANH:\n- Nếu phía sau chỗ trống có danh từ/cụm N/tân ngữ (KHÁC GIỚI TỪ) ==> Chủ động (12 THÌ)\n- Sau chỗ trống là “by” hoặc “to Vo” (NÓI CHUNG LÀ GIỚI TỪ) là dấu hiệu của Bị động (luôn có V3/Ved)\n==> CHÚ Ý VÀ LOẠI BỎ các đáp án nhiễu có dạng: Ving, to Vo ==> Loại do ko nằm trong 12 thì.\n==> Nhìn đằng sau chỗ trống là “ GIỚI TỪ (with)”\n==> Chia bị động\n==> Đáp án A"
+        },
+        {
+          "id": "u06-verbs-q15",
+          "number": 15,
+          "prompt": "The Wallace Goldberg Committee of Environmental Awareness unanimously _____ the technical team of Walpole Enterprises for their annual award.",
+          "options": [
+            {
+              "label": "A",
+              "text": "select"
+            },
+            {
+              "label": "B",
+              "text": "selecting"
+            },
+            {
+              "label": "C",
+              "text": "selected"
+            },
+            {
+              "label": "D",
+              "text": "was selected"
+            }
+          ],
+          "correctAnswer": "C",
+          "explanation": "* MẸO LÀM NHANH:\n- Nếu phía sau chỗ trống có danh từ/cụm N/tân ngữ (KHÁC GIỚI TỪ) ==> Chủ động (12 THÌ)\n- Sau chỗ trống là “by” hoặc “to Vo” (NÓI CHUNG LÀ GIỚI TỪ) là dấu hiệu của Bị động (luôn có V3/Ved)\n==> CHÚ Ý VÀ LOẠI BỎ các đáp án nhiễu có dạng: Ving, to Vo ==> Loại do ko nằm trong 12 thì.\n==> Nhìn đằng sau chỗ trống là “danh từ/cụm N/tân ngữ (KHÁC GIỚI TỪ) ”\n==> Chia chủ động\n==> CHỦ NGỮ LÀ “The Wallace Goldberg Committee” => SÔ ÍT\n==> LOẠI A\n==> Đáp án C"
+        },
+        {
+          "id": "u06-verbs-q16",
+          "number": 16,
+          "prompt": "Bullet Hole Press specializes in the publication of horror, mystery, and psychological thrillers, so no other genres will be ---------",
+          "options": [
+            {
+              "label": "A",
+              "text": "publish"
+            },
+            {
+              "label": "B",
+              "text": "published"
+            },
+            {
+              "label": "C",
+              "text": "publication"
+            },
+            {
+              "label": "D",
+              "text": "publishing"
+            }
+          ],
+          "correctAnswer": "B",
+          "explanation": "* MẸO LÀM NHANH:\n- will be + Ving: TL tiếp diễn ==> CHỦ ĐỘNG ==> PHẢI CÓ “danh từ/cụm N/tân ngữ (KHÁC GIỚI TỪ) ”\n- will be + Ve/Ved: BỊ ĐỘNG CỦA THÌ TLĐ\n- Nếu phía sau chỗ trống có danh từ/cụm N/tân ngữ (KHÁC GIỚI TỪ) ==> Chủ động (12 THÌ)\n- Sau chỗ trống là “by” hoặc “to Vo” (NÓI CHUNG LÀ GIỚI TỪ) là dấu hiệu của Bị động (luôn có V3/Ved)\n==> CHÚ Ý VÀ LOẠI BỎ các đáp án nhiễu có dạng: Ving, to Vo ==> Loại do ko nằm trong 12 thì.\n==> Nhìn đằng sau chỗ trống KHÔNG CÓ là “danh từ/cụm N/tân ngữ (KHÁC GIỚI TỪ) ”\n==> Chia BỊ ĐỘNG.\n==> Đáp án B"
+        },
+        {
+          "id": "u06-verbs-q17",
+          "number": 17,
+          "prompt": "Even though construction ------- by unexpected electrical storms, the new office building was still finished in a timely manner.",
+          "options": [
+            {
+              "label": "A",
+              "text": "interrupts"
+            },
+            {
+              "label": "B",
+              "text": "to interrup"
+            },
+            {
+              "label": "C",
+              "text": "was interrupted"
+            },
+            {
+              "label": "D",
+              "text": "be interrupted"
+            }
+          ],
+          "correctAnswer": "C",
+          "explanation": "* MẸO LÀM NHANH:\n- Nếu phía sau chỗ trống có danh từ/cụm N/tân ngữ (KHÁC GIỚI TỪ) ==> Chủ động (12 THÌ)\n- Sau chỗ trống là “by” hoặc “to Vo” (NÓI CHUNG LÀ GIỚI TỪ) là dấu hiệu của Bị động (luôn có V3/Ved)\n==> CHÚ Ý VÀ LOẠI BỎ các đáp án nhiễu có dạng: Ving, to Vo ==> Loại do ko nằm trong 12 thì.\n==> Nhìn đằng sau chỗ trống là “ GIỚI TỪ (by)”\n==> Chia bị động\n==> Đáp án C"
+        },
+        {
+          "id": "u06-verbs-q18",
+          "number": 18,
+          "prompt": "Rather than the usual hosted dinner and drinks, we will be ------- tonight at the Mandarin Garden at 2025 Shattuok Ave, near the comer of Elm Street.",
+          "options": [
+            {
+              "label": "A",
+              "text": "dine"
+            },
+            {
+              "label": "B",
+              "text": "dined"
+            },
+            {
+              "label": "C",
+              "text": "dining"
+            },
+            {
+              "label": "D",
+              "text": "dinner"
+            }
+          ],
+          "correctAnswer": "C",
+          "explanation": "* NOTE:\n- Một số động từ THƯỜNG không sử dụng bị động: receive, undergo, open, meet, specialize, result, inquire, consist, operate, dine,….\n- will be + Ving: TL tiếp diễn ==> CHỦ ĐỘNG ==> PHẢI CÓ “danh từ/cụm N/tân ngữ (KHÁC GIỚI TỪ) ”\n- will be + Ve/Ved: BỊ ĐỘNG CỦA THÌ TLĐ\n==> Từ này không chi BỊ ĐỘNG\n==> Đáp án C"
+        },
+        {
+          "id": "u06-verbs-q19",
+          "number": 19,
+          "prompt": "Thank you for taking time to meet with me this week. I was impressed by your company’s level of professionalism and the number of resources that you provide. I ------- that you were willing to go over my personal career plan and provide",
+          "options": [
+            {
+              "label": "A",
+              "text": "appreciated"
+            },
+            {
+              "label": "B",
+              "text": "appreciating"
+            },
+            {
+              "label": "C",
+              "text": "will appreciate"
+            },
+            {
+              "label": "D",
+              "text": "was appreciated"
+            }
+          ],
+          "correctAnswer": "A",
+          "explanation": "==> S là I (tôi)\n==> S là người\n==> Chia CHỦ ĐỘNG\n==> THÌ QKĐ vì câu này chia thì QKĐ\n==> Đáp án A"
+        },
+        {
+          "id": "u06-verbs-q20",
+          "number": 20,
+          "prompt": "In its first two years, the festival was held on Mothers’ Day, but organizers decided attendance would improve if the event were shifted to later in the summer. Attendance is ----- -- to be around 4,000.",
+          "options": [
+            {
+              "label": "A",
+              "text": "projected"
+            },
+            {
+              "label": "B",
+              "text": "projects"
+            },
+            {
+              "label": "C",
+              "text": "projecting"
+            },
+            {
+              "label": "D",
+              "text": "project"
+            }
+          ],
+          "correctAnswer": "A",
+          "explanation": "* MẸO LÀM NHANH:\n- Nếu phía sau chỗ trống có danh từ/cụm N/tân ngữ (KHÁC GIỚI TỪ) ==> Chủ động (12 THÌ)\n- Sau chỗ trống là “by” hoặc “to Vo” (NÓI CHUNG LÀ GIỚI TỪ) là dấu hiệu của Bị động (luôn có V3/Ved)\n==> CHÚ Ý VÀ LOẠI BỎ các đáp án nhiễu có dạng: Ving, to Vo ==> Loại do ko nằm trong 12 thì.\n==> Nhìn đằng sau chỗ trống là “ to V”\n==> Chia bị động\n==> Đáp án A"
+        },
+        {
+          "id": "u06-verbs-q21",
+          "number": 21,
+          "prompt": "Whether you ----- -- discussions or are new to leading discussions, we trust that this guide will be helpful.",
+          "options": [
+            {
+              "label": "A",
+              "text": "has been led"
+            },
+            {
+              "label": "B",
+              "text": "have been led"
+            },
+            {
+              "label": "C",
+              "text": "has led"
+            },
+            {
+              "label": "D",
+              "text": "have led"
+            }
+          ],
+          "correctAnswer": "D",
+          "explanation": "* MẸO LÀM NHANH:\n- Nếu phía sau chỗ trống có danh từ/cụm N/tân ngữ (KHÁC GIỚI TỪ) ==> Chủ động (12 THÌ)\n- Sau chỗ trống là “by” hoặc “to Vo” (NÓI CHUNG LÀ GIỚI TỪ) là dấu hiệu của Bị động (luôn có V3/Ved)\n==> CHÚ Ý VÀ LOẠI BỎ các đáp án nhiễu có dạng: Ving, to Vo ==> Loại do ko nằm trong 12 thì.\n==> Nhìn đằng sau chỗ trống là “danh từ/cụm N/tân ngữ (KHÁC GIỚI TỪ) ”\n==> Chia chủ động\n==> Chủ ngữ là you\n==> Đáp án D"
+        },
+        {
+          "id": "u06-verbs-q22",
+          "number": 22,
+          "prompt": "Girls Inc. of Orange County is ----- -- to protecting your online privacy and providing a safe",
+          "options": [
+            {
+              "label": "A",
+              "text": "committing"
+            },
+            {
+              "label": "B",
+              "text": "commitment"
+            },
+            {
+              "label": "C",
+              "text": "commit"
+            },
+            {
+              "label": "D",
+              "text": "committed"
+            }
+          ],
+          "correctAnswer": "D",
+          "explanation": "* MẸO LÀM NHANH:\n- Nếu phía sau chỗ trống có danh từ/cụm N/tân ngữ (KHÁC GIỚI TỪ) ==> Chủ động (12 THÌ)\n- Sau chỗ trống là “by” hoặc “to Vo” (NÓI CHUNG LÀ GIỚI TỪ) là dấu hiệu của Bị động (luôn có V3/Ved)\n==> CHÚ Ý VÀ LOẠI BỎ các đáp án nhiễu có dạng: Ving, to Vo ==> Loại do ko nằm trong 12 thì.\n==> Nhìn đằng sau chỗ trống là “ GIỚI TỪ (to)”\n==> Chia bị động\n==> Đáp án D"
+        },
+        {
+          "id": "u06-verbs-q23",
+          "number": 23,
+          "prompt": "I have been informed that Dr. Ikes decided that she ----- -- the medical conference being held next week.",
+          "options": [
+            {
+              "label": "A",
+              "text": "will not be attended"
+            },
+            {
+              "label": "B",
+              "text": "will not have been attending"
+            },
+            {
+              "label": "C",
+              "text": "would not be attending"
+            },
+            {
+              "label": "D",
+              "text": "would not have been attended"
+            }
+          ],
+          "correctAnswer": "C",
+          "explanation": "* MẸO LÀM NHANH:\n- Nếu phía sau chỗ trống có danh từ/cụm N/tân ngữ (KHÁC GIỚI TỪ) ==> Chủ động (12 THÌ)\n- Sau chỗ trống là “by” hoặc “to Vo” (NÓI CHUNG LÀ GIỚI TỪ) là dấu hiệu của Bị động (luôn có V3/Ved)\n==> CHÚ Ý VÀ LOẠI BỎ các đáp án nhiễu có dạng: Ving, to Vo ==> Loại do ko nằm trong 12 thì.\n==> Nhìn đằng sau chỗ trống là “danh từ/cụm N/tân ngữ (KHÁC GIỚI TỪ) ”\n==> Chia CHỦ ĐỘNG.\n==> THÌ QKĐ vì câu này chia QK\n==> Đáp án C"
+        },
+        {
+          "id": "u06-verbs-q24",
+          "number": 24,
+          "prompt": "Nelson Data Research announced that it ----- -- 60 researchers to meet the new sales target.",
+          "options": [
+            {
+              "label": "A",
+              "text": "recruit"
+            },
+            {
+              "label": "B",
+              "text": "is recruiting"
+            },
+            {
+              "label": "C",
+              "text": "to recruit"
+            },
+            {
+              "label": "D",
+              "text": "was recruited"
+            }
+          ],
+          "correctAnswer": "B",
+          "explanation": "* MẸO LÀM NHANH:\n- Nếu phía sau chỗ trống có danh từ/cụm N/tân ngữ (KHÁC GIỚI TỪ) ==> Chủ động (12 THÌ)\n- Sau chỗ trống là “by” hoặc “to Vo” (NÓI CHUNG LÀ GIỚI TỪ) là dấu hiệu của Bị động (luôn có V3/Ved)\n==> CHÚ Ý VÀ LOẠI BỎ các đáp án nhiễu có dạng: Ving, to Vo ==> Loại do ko nằm trong 12 thì.\n==> Nhìn đằng sau chỗ trống là “danh từ/cụm N/tân ngữ (KHÁC GIỚI TỪ) ”\n==> Chia CHỦ ĐỘNG.\n==> LOẠI A vì nếu là A thì “recruits”\n==> Đáp án B"
+        },
+        {
+          "id": "u06-verbs-q25",
+          "number": 25,
+          "prompt": "The bricks have to be ----- -- by Friday in order to finish the project on time.",
+          "options": [
+            {
+              "label": "A",
+              "text": "order"
+            },
+            {
+              "label": "B",
+              "text": "orders"
+            },
+            {
+              "label": "C",
+              "text": "ordered"
+            },
+            {
+              "label": "D",
+              "text": "ordering"
+            }
+          ],
+          "correctAnswer": "C",
+          "explanation": "* MẸO LÀM NHANH:\n- Nếu phía sau chỗ trống có danh từ/cụm N/tân ngữ (KHÁC GIỚI TỪ) ==> Chủ động (12 THÌ)\n- Sau chỗ trống là “by” hoặc “to Vo” (NÓI CHUNG LÀ GIỚI TỪ) là dấu hiệu của Bị động (luôn có V3/Ved)\n==> CHÚ Ý VÀ LOẠI BỎ các đáp án nhiễu có dạng: Ving, to Vo ==> Loại do ko nằm trong 12 thì.\n==> Nhìn đằng sau chỗ trống là “ GIỚI TỪ (by)”\n==> Chia bị động\n==> Đáp án C"
+        },
+        {
+          "id": "u06-verbs-q26",
+          "number": 26,
+          "prompt": "In order to show their appreciation for our service, they have generously offered to provide us with thirty sets of tickets to an NBA league game this Sunday at 1:00 P.M. These tickets ----- -- on a first-come, first-served basis to our employees.",
+          "options": [
+            {
+              "label": "A",
+              "text": "distribute"
+            },
+            {
+              "label": "B",
+              "text": "are distributing"
+            },
+            {
+              "label": "C",
+              "text": "will be distributed"
+            },
+            {
+              "label": "D",
+              "text": "have been distributed"
+            }
+          ],
+          "correctAnswer": "C",
+          "explanation": "* MẸO LÀM NHANH:\n- Nếu phía sau chỗ trống có danh từ/cụm N/tân ngữ (KHÁC GIỚI TỪ) ==> Chủ động (12 THÌ)\n- Sau chỗ trống là “by” hoặc “to Vo” (NÓI CHUNG LÀ GIỚI TỪ) là dấu hiệu của Bị động (luôn có V3/Ved)\n==> CHÚ Ý VÀ LOẠI BỎ các đáp án nhiễu có dạng: Ving, to Vo ==> Loại do ko nằm trong 12 thì.\n==> Nhìn đằng sau chỗ trống là “ GIỚI TỪ (by)”\n==> Chia bị động\n==> CHIA THÌ TLĐ vì CÂU NÀY HÀNH ĐỘNG CHƯA XẢY RA “they have generously offered to provide us with thirty sets of tickets to an NBA league game this Sunday at 1:00 P.M”\n==> Đáp án C"
+        },
+        {
+          "id": "u06-verbs-q27",
+          "number": 27,
+          "prompt": "A new innovative program is ..........to be released, though some system failures happened at the beginning of the inspection.",
+          "options": [
+            {
+              "label": "A",
+              "text": "expecting"
+            },
+            {
+              "label": "B",
+              "text": "expected"
+            },
+            {
+              "label": "C",
+              "text": "expects"
+            },
+            {
+              "label": "D",
+              "text": "expect"
+            }
+          ],
+          "correctAnswer": "B",
+          "explanation": "* MẸO LÀM NHANH:\n- Nếu phía sau chỗ trống có danh từ/cụm N/tân ngữ (KHÁC GIỚI TỪ) ==> Chủ động (12 THÌ)\n- Sau chỗ trống là “by” hoặc “to Vo” (NÓI CHUNG LÀ GIỚI TỪ) là dấu hiệu của Bị động (luôn có V3/Ved)\n==> CHÚ Ý VÀ LOẠI BỎ các đáp án nhiễu có dạng: Ving, to Vo ==> Loại do ko nằm trong 12 thì.\n==> Nhìn đằng sau chỗ trống là “ to V”\n==> Chia bị động\n==> Đáp án B"
+        },
+        {
+          "id": "u06-verbs-q28",
+          "number": 28,
+          "prompt": "People who use the parking area..................to read all regulations on parking policies carefully.",
+          "options": [
+            {
+              "label": "A",
+              "text": "encouraged"
+            },
+            {
+              "label": "B",
+              "text": "are encouraged"
+            },
+            {
+              "label": "C",
+              "text": "had encouraged"
+            },
+            {
+              "label": "D",
+              "text": "to be encouraged"
+            }
+          ],
+          "correctAnswer": "B",
+          "explanation": "* MẸO LÀM NHANH:\n- Nếu phía sau chỗ trống có danh từ/cụm N/tân ngữ (KHÁC GIỚI TỪ) ==> Chủ động (12 THÌ)\n- Sau chỗ trống là “by” hoặc “to Vo” (NÓI CHUNG LÀ GIỚI TỪ) là dấu hiệu của Bị động (luôn có V3/Ved)\n==> CHÚ Ý VÀ LOẠI BỎ các đáp án nhiễu có dạng: Ving, to Vo ==> Loại do ko nằm trong 12 thì.\n==> Nhìn đằng sau chỗ trống là “ to V”\n==> Chia bị động\n==> Đáp án B"
+        },
+        {
+          "id": "u06-verbs-q29",
+          "number": 29,
+          "prompt": "All the terms of the agreement must be clear so that the meaning and intent won’t be……by either party.",
+          "options": [
+            {
+              "label": "A",
+              "text": "misinterpret"
+            },
+            {
+              "label": "B",
+              "text": "misinterpretation"
+            },
+            {
+              "label": "C",
+              "text": "misinterpreted"
+            },
+            {
+              "label": "D",
+              "text": "misinterpreting"
+            }
+          ],
+          "correctAnswer": "C",
+          "explanation": "* MẸO LÀM NHANH:\n- Nếu phía sau chỗ trống có danh từ/cụm N/tân ngữ (KHÁC GIỚI TỪ) ==> Chủ động (12 THÌ)\n- Sau chỗ trống là “by” hoặc “to Vo” (NÓI CHUNG LÀ GIỚI TỪ) là dấu hiệu của Bị động (luôn có V3/Ved)\n==> CHÚ Ý VÀ LOẠI BỎ các đáp án nhiễu có dạng: Ving, to Vo ==> Loại do ko nằm trong 12 thì.\n==> Nhìn đằng sau chỗ trống là “ GIỚI TỪ (by)”\n==> Chia bị động\n==> Đáp án C"
+        },
+        {
+          "id": "u06-verbs-q30",
+          "number": 30,
+          "prompt": "We ------- a comprehensive factory automation program to meet your company's needs.",
+          "options": [
+            {
+              "label": "A",
+              "text": "will create"
+            },
+            {
+              "label": "B",
+              "text": "was created"
+            },
+            {
+              "label": "C",
+              "text": "having created"
+            },
+            {
+              "label": "D",
+              "text": "had been created"
+            }
+          ],
+          "correctAnswer": "A",
+          "explanation": "* MẸO LÀM NHANH:\n- Nếu phía sau chỗ trống có danh từ/cụm N/tân ngữ (KHÁC GIỚI TỪ) ==> Chủ động (12 THÌ)\n- Sau chỗ trống là “by” hoặc “to Vo” (NÓI CHUNG LÀ GIỚI TỪ) là dấu hiệu của Bị động (luôn có V3/Ved)\n==> CHÚ Ý VÀ LOẠI BỎ các đáp án nhiễu có dạng: Ving, to Vo ==> Loại do ko nằm trong 12 thì.\n==> Nhìn đằng sau chỗ trống là “danh từ/cụm N/tân ngữ (KHÁC GIỚI TỪ) ”\n==> Chia CHỦ ĐỘNG\n==> Đáp án A"
+        }
+      ]
+    },
+    {
+      "id": "u06-pronouns",
+      "title": "Phần II: Bài tập Đại từ (Pronouns)",
+      "subtitle": "30 câu trắc nghiệm kèm giải thích tiếng Việt chi tiết",
+      "kind": "part5",
+      "instructions": "Xác định cấu trúc câu và chọn đáp án chính xác nhất.",
+      "questions": [
+        {
+          "id": "u06-pronouns-q1",
+          "number": 1,
+          "prompt": "Ms. Kim asks that the marketing team e-mail the final draft to ------- before 5 p.m.",
+          "options": [
+            {
+              "label": "A",
+              "text": "her"
+            },
+            {
+              "label": "B",
+              "text": "she"
+            },
+            {
+              "label": "C",
+              "text": "hers"
+            },
+            {
+              "label": "D",
+              "text": "herself"
+            }
+          ],
+          "correctAnswer": "A",
+          "explanation": "C1:\n==> NHÌN ĐẰNG SAU KHÔNG CÓ DANH TỪ\n==> Loại TTSH\n==> Her vừa là TÂN NGỮ vừa là TTSH\n==> Loại trường hợp TTSH\n==> NHÌN ĐẰNG SAU KHÔNG CÓ ĐỘNG TỪ\n==> Loại CHỦ NGỮ\n==> Loại B\n==> ĐTSH = TTSH + N\n==> THAY THẾ CHO DANH TỪ NÀO ĐÓ ĐÃ NHẮC ĐẾN PHÍA TRƯỚC\n==> ĐTSH = TTSH + N = Her + the final draft\n==> Loại C vì k hợp nghĩa\n==> Đại từ phản thân (herself/himself/ myself.....) đứng làm tân ngữ khi cả chủ từ tác động lên hành động lẫn tân ngữ cùng 1 người\n==> ở đây người gửi mail là the marketing team chứ không phải \" her\" nên ko chọn D\n==> Cần 1 TÂN NGỮ\n==> Đáp án A\nC2:\n==> MẸO LÀM NHANH THƯỜNG ĐÚNG 80 90%: Trong đáp án mà băn khoăn giữa TÂN NGỮ và ĐTPT (sau khi đã loại được TTSH và CHỦ NGỮ rồi)\n==> Xem trong câu có bao nhiêu N chỉ người\n==> Nếu trong câu có 2 N chỉ người ==> Chọn TÂN NGỮ\n==> Nếu trong câu có 1 N chỉ người ==> Chọn ngay ĐTPT\n==> Trong câu này ta băn khoăn giữa 2 đáp án (A: Tân ngữ) và (D: Đại từ phản thân)\n==> Mà trong câu có 2 N chỉ người (the marketing team) và (Mr. Kim)\n==> Chọn ngay TÂN NGỮ\n==> Đáp án A"
+        },
+        {
+          "id": "u06-pronouns-q2",
+          "number": 2,
+          "prompt": "As demand for ----- -- wheat-based products falls, local producers earn less and the total income of the country declines.",
+          "options": [
+            {
+              "label": "A",
+              "text": "they"
+            },
+            {
+              "label": "B",
+              "text": "their"
+            },
+            {
+              "label": "C",
+              "text": "themselves"
+            },
+            {
+              "label": "D",
+              "text": "theirs"
+            }
+          ],
+          "correctAnswer": "B",
+          "explanation": "==> MẸO LÀM NHANH: TTSH + N ==> NHÌN ĐẰNG SAU CHỖ TRỐNG LÀ N/CỤM N (wheat-based products) ==> CHỌN TTSH\n==> Đáp án B"
+        },
+        {
+          "id": "u06-pronouns-q3",
+          "number": 3,
+          "prompt": "The company is experiencing significant growth and is looking to add a new member to ----- -- staff immediately.",
+          "options": [
+            {
+              "label": "A",
+              "text": "they"
+            },
+            {
+              "label": "B",
+              "text": "them"
+            },
+            {
+              "label": "C",
+              "text": "their"
+            },
+            {
+              "label": "D",
+              "text": "themselves"
+            }
+          ],
+          "correctAnswer": "C",
+          "explanation": "==> MẸO LÀM NHANH: TTSH + N ==> NHÌN ĐẰNG SAU CHỖ TRỐNG LÀ N/CỤM N (staff) ==> CHỌN TTSH\n==> Đáp án C"
+        },
+        {
+          "id": "u06-pronouns-q4",
+          "number": 4,
+          "prompt": "Travelers are advised to send ------- requests for which room they would like at the hotel as soon as possible.",
+          "options": [
+            {
+              "label": "A",
+              "text": "themselves"
+            },
+            {
+              "label": "B",
+              "text": "they"
+            },
+            {
+              "label": "C",
+              "text": "their"
+            },
+            {
+              "label": "D",
+              "text": "them"
+            }
+          ],
+          "correctAnswer": "C",
+          "explanation": "- Request vừa là DANH TỪ vừa là ĐỘNG TỪ\n- Vì trước chỗ trống là ĐỘNG TỪ send\n==> Request là N\n==> Chọn TTSH\n==> Đáp án C"
+        },
+        {
+          "id": "u06-pronouns-q5",
+          "number": 5,
+          "prompt": "Ms. Miriam is getting ready to go on ------- business trip to Japan.",
+          "options": [
+            {
+              "label": "A",
+              "text": "her"
+            },
+            {
+              "label": "B",
+              "text": "hers"
+            },
+            {
+              "label": "C",
+              "text": "herself"
+            },
+            {
+              "label": "D",
+              "text": "she"
+            }
+          ],
+          "correctAnswer": "A",
+          "explanation": "==> MẸO LÀM NHANH: TTSH + N ==> NHÌN ĐẰNG SAU CHỖ TRỐNG LÀ N/CỤM N (business trip) ==> CHỌN TTSH\n==> Đáp án A"
+        },
+        {
+          "id": "u06-pronouns-q6",
+          "number": 6,
+          "prompt": "Don’t hesitate to approach Mr. Yennings if you would like to ask ------- about the upcoming conference.",
+          "options": [
+            {
+              "label": "A",
+              "text": "he"
+            },
+            {
+              "label": "B",
+              "text": "his"
+            },
+            {
+              "label": "C",
+              "text": "him"
+            },
+            {
+              "label": "D",
+              "text": "himself"
+            }
+          ],
+          "correctAnswer": "C",
+          "explanation": "==> MẸO LÀM NHANH: Cấu trúc: ASK + SomeBody(TÂN NGỮ) + about/to V\n==> Đáp án C"
+        },
+        {
+          "id": "u06-pronouns-q7",
+          "number": 7,
+          "prompt": "Three weeks after Ms. Kanes was hired , ------- had to move to Singapore.",
+          "options": [
+            {
+              "label": "A",
+              "text": "she"
+            },
+            {
+              "label": "B",
+              "text": "hers"
+            },
+            {
+              "label": "C",
+              "text": "herself"
+            },
+            {
+              "label": "D",
+              "text": "her own"
+            }
+          ],
+          "correctAnswer": "A",
+          "explanation": "==> MẸO LÀM NHANH: Đằng sau chỗ trống là V\n==> Cần 1 CHỦ NGỮ\n==> Đáp án A"
+        },
+        {
+          "id": "u06-pronouns-q8",
+          "number": 8,
+          "prompt": "The report shows that builders reserve the right to control the volume of the construction project on……… own.",
+          "options": [
+            {
+              "label": "A",
+              "text": "their"
+            },
+            {
+              "label": "B",
+              "text": "theirs"
+            },
+            {
+              "label": "C",
+              "text": "they"
+            },
+            {
+              "label": "D",
+              "text": "them"
+            }
+          ],
+          "correctAnswer": "A",
+          "explanation": "==> MẸO LÀM NHANH: On + TTSH + own\n==> Đáp án A"
+        },
+        {
+          "id": "u06-pronouns-q9",
+          "number": 9,
+          "prompt": "Drivers are asked to park their cars by ------ rather than using a valet parking system",
+          "options": [
+            {
+              "label": "A",
+              "text": "they"
+            },
+            {
+              "label": "B",
+              "text": "their"
+            },
+            {
+              "label": "C",
+              "text": "them"
+            },
+            {
+              "label": "D",
+              "text": "themselves"
+            }
+          ],
+          "correctAnswer": "D",
+          "explanation": "==> MẸO LÀM NHANH: By + ĐTPT\n==> Đáp án D"
+        },
+        {
+          "id": "u06-pronouns-q10",
+          "number": 10,
+          "prompt": "Dr. Elizabeth Kay was by ….. until the arrival of Dr. Ian DeSilva at 8:30 a.m.",
+          "options": [
+            {
+              "label": "A",
+              "text": "her"
+            },
+            {
+              "label": "B",
+              "text": "herself"
+            },
+            {
+              "label": "C",
+              "text": "she"
+            },
+            {
+              "label": "D",
+              "text": "hers"
+            }
+          ],
+          "correctAnswer": "B",
+          "explanation": "==> MẸO LÀM NHANH: By + ĐTPT\n==> Đáp án B"
+        },
+        {
+          "id": "u06-pronouns-q11",
+          "number": 11,
+          "prompt": "Those who have questions concerning fringe benefits are advised to consult ------ employee handbook.",
+          "options": [
+            {
+              "label": "A",
+              "text": "their"
+            },
+            {
+              "label": "B",
+              "text": "they"
+            },
+            {
+              "label": "C",
+              "text": "themselves"
+            },
+            {
+              "label": "D",
+              "text": "theirs"
+            }
+          ],
+          "correctAnswer": "A",
+          "explanation": "==> MẸO LÀM NHANH: TTSH + N ==> NHÌN ĐẰNG SAU CHỖ TRỐNG LÀ N/CỤM N (employee) ==> CHỌN TTSH\n==> Đáp án A"
+        },
+        {
+          "id": "u06-pronouns-q12",
+          "number": 12,
+          "prompt": "Mr. Kun Spenza appears to be the only person in our team who can finish the survey by ......................",
+          "options": [
+            {
+              "label": "A",
+              "text": "he"
+            },
+            {
+              "label": "B",
+              "text": "him"
+            },
+            {
+              "label": "C",
+              "text": "his"
+            },
+            {
+              "label": "D",
+              "text": "himself"
+            }
+          ],
+          "correctAnswer": "D",
+          "explanation": "==> MẸO LÀM NHANH: By + ĐTPT\n==> Đáp án D"
+        },
+        {
+          "id": "u06-pronouns-q13",
+          "number": 13,
+          "prompt": "It seems that laborers in underdeveloped countries would rather have their children help................................at work than enroll them in school.",
+          "options": [
+            {
+              "label": "A",
+              "text": "they"
+            },
+            {
+              "label": "B",
+              "text": "them"
+            },
+            {
+              "label": "C",
+              "text": "themselves"
+            },
+            {
+              "label": "D",
+              "text": "their"
+            }
+          ],
+          "correctAnswer": "B",
+          "explanation": "C1:\n==> NHÌN ĐẰNG SAU KHÔNG CÓ DANH TỪ\n==> Loại TTSH\n==> Loại D\n==> NHÌN ĐẰNG SAU KHÔNG CÓ ĐỘNG TỪ\n==> Loại CHỦ NGỮ\n==> Loại A\n==> Loại C vì k hợp nghĩa\n== > Sau “help” chỉ có thể là TÂN NGỮ hoặc ĐẠI TỪ PHẢN THÂN\n==> Nếu chọn ĐTPT thì câu sẽ là trở thành “their children help themselves” ==> Dường như người lao động ở các nước kém phát triển muốn con cái mình giúp CHÍNH CON CÁI MÌNH nơi làm việc hơn là đến trường.\n==> Không hợp nghĩa\n==> Cần 1 TÂN NGỮ (them = laborers)\n==> Đáp án B\nC2:\n==> MẸO LÀM NHANH THƯỜNG ĐÚNG 80 90%: Trong đáp án mà băn khoăn giữa TÂN NGỮ và ĐTPT (sau khi đã loại được TTSH và CHỦ NGỮ rồi)\n==> Xem trong câu có bao nhiêu N chỉ người\n==> Nếu trong câu có 2 N chỉ người ==> Chọn TÂN NGỮ\n==> Nếu trong câu có 1 N chỉ người ==> Chọn ngay ĐTPT\n==> Trong câu này ta băn khoăn giữa 2 đáp án (B: Tân ngữ) và (C: Đại từ phản thân)\n==> Mà trong câu có 2 N chỉ người (their children) và (laborers)\n==> Chọn ngay TÂN NGỮ\n==> Đáp án B"
+        },
+        {
+          "id": "u06-pronouns-q14",
+          "number": 14,
+          "prompt": "Thank you for offering me a position with the company I wish to work for, and I really appreciate the efforts you’ve made on--------behalf.",
+          "options": [
+            {
+              "label": "A",
+              "text": "I"
+            },
+            {
+              "label": "B",
+              "text": "my"
+            },
+            {
+              "label": "C",
+              "text": "me"
+            },
+            {
+              "label": "D",
+              "text": "mine"
+            }
+          ],
+          "correctAnswer": "D",
+          "explanation": "==> MẸO LÀM NHANH: On TTSH Behalf: Thay mặt\n==> Đáp án B\n15 Considering the failure of .............system to other adequate support, we might have to provide refunds to our customers.\nA. us\nB. ours\nC. ourselves\nD.our\n==> MẸO LÀM NHANH: TTSH + N ==> NHÌN ĐẰNG SAU CHỖ TRỐNG LÀ N/CỤM N (system) ==> CHỌN TTSH\n==> Đáp án D"
+        },
+        {
+          "id": "u06-pronouns-q16",
+          "number": 16,
+          "prompt": "Our skilled and expertenced service representatives will be able to resolve any problems you might encounter by.....................",
+          "options": [
+            {
+              "label": "A",
+              "text": "himself"
+            },
+            {
+              "label": "B",
+              "text": "herself"
+            },
+            {
+              "label": "C",
+              "text": "itself"
+            },
+            {
+              "label": "D",
+              "text": "themselves"
+            }
+          ],
+          "correctAnswer": "D",
+          "explanation": "==> MẸO LÀM NHANH: By + ĐTPT\n==> Chủ thể ở đây là: “Our skilled and expertenced service representatives”\n==> Số nhiều nên loại ABC (Số ít)\n==> Đáp án D"
+        },
+        {
+          "id": "u06-pronouns-q17",
+          "number": 17,
+          "prompt": "Ms. Cordova was struggling to successfully complete the task assigned to her by ------",
+          "options": [
+            {
+              "label": "A",
+              "text": "herself"
+            },
+            {
+              "label": "B",
+              "text": "he"
+            },
+            {
+              "label": "C",
+              "text": "hers"
+            },
+            {
+              "label": "D",
+              "text": "she"
+            }
+          ],
+          "correctAnswer": "A",
+          "explanation": "==> MẸO LÀM NHANH: By + ĐTPT\n==> Đáp án A"
+        },
+        {
+          "id": "u06-pronouns-q18",
+          "number": 18,
+          "prompt": "Most of the employees are entitled to a maximum of one hour for a lunch break, depending on… assigned work schedule.",
+          "options": [
+            {
+              "label": "A",
+              "text": "ours"
+            },
+            {
+              "label": "B",
+              "text": "their"
+            },
+            {
+              "label": "C",
+              "text": "theirs"
+            },
+            {
+              "label": "D",
+              "text": "ourselves"
+            }
+          ],
+          "correctAnswer": "B",
+          "explanation": "==> MẸO LÀM NHANH: Giới từ + TTSH + N/Cụm N (assigned work)\n==> Vì sau GIỚI TỪ (For) + N/Ving ==> Sau “ON” chắc chắn là “CỤM N”\n==> Chọn TTSH\n==> Đáp án B"
+        },
+        {
+          "id": "u06-pronouns-q19",
+          "number": 19,
+          "prompt": "The report shows that builders reserve the right to control the volume of the construction project on……… own.",
+          "options": [
+            {
+              "label": "A",
+              "text": "their"
+            },
+            {
+              "label": "B",
+              "text": "theirs"
+            },
+            {
+              "label": "C",
+              "text": "they"
+            },
+            {
+              "label": "D",
+              "text": "them"
+            }
+          ],
+          "correctAnswer": "A",
+          "explanation": "==> MẸO LÀM NHANH: On + TTSH + own\n==> Đáp án A"
+        },
+        {
+          "id": "u06-pronouns-q20",
+          "number": 20,
+          "prompt": "The company is going to carry out the proposal based on the information provided in your letter of intent, so please submit …………application under this note.",
+          "options": [
+            {
+              "label": "A",
+              "text": "you"
+            },
+            {
+              "label": "B",
+              "text": "your"
+            },
+            {
+              "label": "C",
+              "text": "yourself"
+            },
+            {
+              "label": "D",
+              "text": "yours"
+            }
+          ],
+          "correctAnswer": "B",
+          "explanation": "==> MẸO LÀM NHANH: TTSH + N ==> NHÌN ĐẰNG SAU CHỖ TRỐNG LÀ N/CỤM N (system) ==> CHỌN TTSH\n==> Đáp án B"
+        },
+        {
+          "id": "u06-pronouns-q21",
+          "number": 21,
+          "prompt": "As soon as the shipment of computer equipment comes in, …….will ship it to you promptly.",
+          "options": [
+            {
+              "label": "A",
+              "text": "we"
+            },
+            {
+              "label": "B",
+              "text": "us"
+            },
+            {
+              "label": "C",
+              "text": "our"
+            },
+            {
+              "label": "D",
+              "text": "ourselves"
+            }
+          ],
+          "correctAnswer": "A",
+          "explanation": "==> MẸO LÀM NHANH: Đằng sau chỗ trống là V\n==> Cần 1 CHỦ NGỮ\n==> Đáp án A"
+        },
+        {
+          "id": "u06-pronouns-q22",
+          "number": 22,
+          "prompt": "The head of the marketing attributed success in the overseas market to ……. motivated and hard-working employees.",
+          "options": [
+            {
+              "label": "A",
+              "text": "them"
+            },
+            {
+              "label": "B",
+              "text": "they"
+            },
+            {
+              "label": "C",
+              "text": "itself"
+            },
+            {
+              "label": "D",
+              "text": "its"
+            }
+          ],
+          "correctAnswer": "D",
+          "explanation": "==> MẸO LÀM NHANH: Giới từ + TTSH + N/Cụm N (motivated and hard-working employees)\n==> Vì sau GIỚI TỪ (TO) + N/Ving ==> Sau “TO” chắc chắn là “CỤM N”\n==> Chọn TTSH\n==> Đáp án D"
+        },
+        {
+          "id": "u06-pronouns-q23",
+          "number": 23,
+          "prompt": "------ habitually answers incoming phone calls and signs for packages while in the office.",
+          "options": [
+            {
+              "label": "A",
+              "text": "She"
+            },
+            {
+              "label": "B",
+              "text": "Her"
+            },
+            {
+              "label": "C",
+              "text": "Hers"
+            },
+            {
+              "label": "D",
+              "text": "Herself"
+            }
+          ],
+          "correctAnswer": "A",
+          "explanation": "==> MẸO LÀM NHANH: Đằng sau chỗ trống là V\n==> Cần 1 CHỦ NGỮ\n==> Đáp án A"
+        },
+        {
+          "id": "u06-pronouns-q23",
+          "number": 23,
+          "prompt": "Drivers are required to carry ------ liability insurance policy at all times in their cars in case of an accident.",
+          "options": [
+            {
+              "label": "A",
+              "text": "their"
+            },
+            {
+              "label": "B",
+              "text": "theirs"
+            },
+            {
+              "label": "C",
+              "text": "they"
+            },
+            {
+              "label": "D",
+              "text": "themselves"
+            }
+          ],
+          "correctAnswer": "A",
+          "explanation": "==> MẸO LÀM NHANH: TTSH + N ==> NHÌN ĐẰNG SAU CHỖ TRỐNG LÀ N/CỤM N (liability insurance polic) ==> CHỌN TTSH\n==> Đáp án A"
+        },
+        {
+          "id": "u06-pronouns-q24",
+          "number": 24,
+          "prompt": "PT Electronics has proved………capable of achieving impressive revenues just in the first quarter.",
+          "options": [
+            {
+              "label": "A",
+              "text": "it"
+            },
+            {
+              "label": "B",
+              "text": "themselves"
+            },
+            {
+              "label": "C",
+              "text": "those"
+            },
+            {
+              "label": "D",
+              "text": "itself"
+            }
+          ],
+          "correctAnswer": "D",
+          "explanation": "==> MẸO LÀM NHANH: prove ĐTPT\n==> Chủ thể là VẬT\n==> Đáp án D"
+        },
+        {
+          "id": "u06-pronouns-q25",
+          "number": 25,
+          "prompt": "In order for ----- -- to provide the necessary benefits, dentists associated with the university’s insurance policies must be shown a valid student ID card.",
+          "options": [
+            {
+              "label": "A",
+              "text": "those"
+            },
+            {
+              "label": "B",
+              "text": "them"
+            },
+            {
+              "label": "C",
+              "text": "their"
+            },
+            {
+              "label": "D",
+              "text": "that"
+            }
+          ],
+          "correctAnswer": "B",
+          "explanation": "==> MẸO LÀM NHANH: in order for + Tân ngữ\n==> Đáp án B"
+        },
+        {
+          "id": "u06-pronouns-q26",
+          "number": 26,
+          "prompt": "Mr. Whatley unintentionally took Ms. Potvin’s timetable, thinking it was…..",
+          "options": [
+            {
+              "label": "A",
+              "text": "him"
+            },
+            {
+              "label": "B",
+              "text": "himself"
+            },
+            {
+              "label": "C",
+              "text": "his"
+            },
+            {
+              "label": "D",
+              "text": "he"
+            }
+          ],
+          "correctAnswer": "C",
+          "explanation": "==> NHÌN ĐẰNG SAU KHÔNG CÓ ĐỘNG TỪ\n==> Loại CHỦ NGỮ\n==> Loại D\n==> B là Đại từ phản thân,chỉ dùng khi muốn nhấn mạnh việc ông ấy làm một mình.\n(Hay trong câu có 2 N chỉ người ==> loại ngay ĐTPT)\n==> Loại B\n==> A là đại từ tân ngữ của he, không thể nói “timetable” là ông ấy được\n==> Loại A\n==> NHÌN ĐẰNG SAU KHÔNG CÓ DANH TỪ\n==> Loại TTSH\n==> His vừa là ĐTSH vừa là TTSH\n==> Loại trường hợp TTSH\n==> ĐTSH = TTSH + N\n==> THAY THẾ CHO DANH TỪ NÀO ĐÓ ĐÃ NHẮC ĐẾN PHÍA TRƯỚC\n==> ĐTSH = TTSH + N = His timetable\n==> Đáp án C (Ông Whatley vô tình cầm lấy thời gian biểu của bà Potvin vì nghĩ rằng nó là cái thời gian biểu của ông ấy)"
+        },
+        {
+          "id": "u06-pronouns-q27",
+          "number": 27,
+          "prompt": "When interviewed, Beverley Kirkpatrick explained that an inquisitive as a child made ------ interested in studying journalism.",
+          "options": [
+            {
+              "label": "A",
+              "text": "she"
+            },
+            {
+              "label": "B",
+              "text": "her"
+            },
+            {
+              "label": "C",
+              "text": "hers"
+            },
+            {
+              "label": "D",
+              "text": "herself"
+            }
+          ],
+          "correctAnswer": "B",
+          "explanation": "==> MẸO LÀM NHANH: find/make + O + adj\n==> Đáp án B"
+        },
+        {
+          "id": "u06-pronouns-q28",
+          "number": 28,
+          "prompt": "Even with our detailed website, many customers prefer to visit our store locations and see the products for ------",
+          "options": [
+            {
+              "label": "A",
+              "text": "they"
+            },
+            {
+              "label": "B",
+              "text": "their"
+            },
+            {
+              "label": "C",
+              "text": "theirs"
+            },
+            {
+              "label": "D",
+              "text": "themselves"
+            }
+          ],
+          "correctAnswer": "D",
+          "explanation": "==> NHÌN ĐẰNG SAU KHÔNG CÓ ĐỘNG TỪ\n==> Loại CHỦ NGỮ\n==> Loại A\n==> NHÌN ĐẰNG SAU KHÔNG CÓ DANH TỪ\n==> Loại TTSH\n==> Loại B\n==> ĐTSH = TTSH + N\n==> THAY THẾ CHO DANH TỪ NÀO ĐÓ ĐÃ NHẮC ĐẾN PHÍA TRƯỚC\n==> ĐTSH = TTSH + N = their products\n==> KHÔNG AI NÓI LÀ: Thậm chí với trang web chi tiết của chúng tôi, nhiều khách hàng vẫn thích đến địa điểm của hàng và xem những sản phẩm CHO NHỮNG SẢN PHẨM CỦA HỌ cả :3\n==> Đáp án D (Thậm chí với trang web chi tiết của chúng tôi, nhiều khách hàng vẫn thích đến địa điểm của hàng và tự xem những sản phẩm của họ)"
+        },
+        {
+          "id": "u06-pronouns-q29",
+          "number": 29,
+          "prompt": "The Blackwell KV, part of our newest series of headphones, is the most advanced model of ------- kind.",
+          "options": [
+            {
+              "label": "A",
+              "text": "its"
+            },
+            {
+              "label": "B",
+              "text": "our"
+            },
+            {
+              "label": "C",
+              "text": "your"
+            },
+            {
+              "label": "D",
+              "text": "their"
+            }
+          ],
+          "correctAnswer": "A",
+          "explanation": "==> MẸO LÀM NHANH: Giới từ + TTSH + N/Cụm N\n==> Vì sau GIỚI TỪ (of) + N/Ving (kind)\n==> kind là DANH TỪ\n==> Chọn TTSH\n==> vì chủ thể hành động là: “The Blackwell KV”\n==> là VẬT\n==> Đáp án A"
+        },
+        {
+          "id": "u06-pronouns-q30",
+          "number": 30,
+          "prompt": "It is a common misconception that running anti-virus software programs and keeping them up to date is enough to protect ------- from viruses.",
+          "options": [
+            {
+              "label": "A",
+              "text": "your"
+            },
+            {
+              "label": "B",
+              "text": "yours"
+            },
+            {
+              "label": "C",
+              "text": "you"
+            },
+            {
+              "label": "D",
+              "text": "you're"
+            }
+          ],
+          "correctAnswer": "C",
+          "explanation": "==> MẸO LÀM NHANH: protect ĐTPT/TÂN NGỮ from/against\n==> Đáp án C"
+        }
+      ]
+    }
+  ],
+  "theoryCount": 2,
+  "exerciseSetCount": 2,
+  "totalQuestions": 59
+}

@@ -1,0 +1,1982 @@
+{
+  "id": "unit-08",
+  "lessonNumber": 8,
+  "title": "LESSON 8 – PART 5: LIÊN TỪ & LUYỆN GIẢI ĐỀ PART 5",
+  "shortTitle": "Part 5: Liên từ, Câu điều kiện & 2 đề ETS",
+  "skill": "reading",
+  "part": "Part 5",
+  "pageRange": "94–110",
+  "description": "Hệ thống liên từ đẳng lập/kết hợp/phụ thuộc, câu điều kiện & đảo ngữ kèm bài tập liên từ và 2 đề Part 5 (60 câu).",
+  "tracks": [],
+  "theory": [
+    {
+      "id": "u08-th-1",
+      "title": "1. Liên từ đẳng lập & Liên từ kết hợp",
+      "badge": "Ngữ pháp",
+      "blocks": [
+        {
+          "type": "image",
+          "heading": "Sơ đồ Liên từ (Trang 94)",
+          "image": "/images/p094_img1.jpg"
+        },
+        {
+          "type": "table",
+          "heading": "Liên từ đẳng lập (FANBOYS) & Liên từ cặp đôi",
+          "headers": [
+            "Nhóm",
+            "Cấu trúc",
+            "Nghĩa & Cách dùng"
+          ],
+          "rows": [
+            [
+              "Đẳng lập",
+              "For / And / Nor / But / Or / Yet / So",
+              "Nối 2 thành phần ngang hàng (từ với từ, mệnh đề với mệnh đề)"
+            ],
+            [
+              "Cặp đôi",
+              "both A and B",
+              "vừa A vừa B (động từ số nhiều)"
+            ],
+            [
+              "Cặp đôi",
+              "either A or B / neither A nor B",
+              "hoặc A hoặc B / không A cũng không B (V chia theo B)"
+            ],
+            [
+              "Cặp đôi",
+              "not only A but also B",
+              "không những A mà còn B"
+            ],
+            [
+              "Cặp đôi",
+              "whether A or B",
+              "liệu rằng A hay B"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u08-th-2",
+      "title": "2. Liên từ phụ thuộc vs Giới từ (Rất hay thi TOEIC)",
+      "badge": "Trọng tâm",
+      "blocks": [
+        {
+          "type": "table",
+          "heading": "Phân biệt Liên từ (+ Mệnh đề S+V) và Giới từ (+ Cụm N/V-ing)",
+          "headers": [
+            "Ý nghĩa",
+            "Liên từ (+ S + V)",
+            "Giới từ (+ N / V-ing)"
+          ],
+          "rows": [
+            [
+              "Nguyên nhân (Vì)",
+              "because, since, as, now that",
+              "because of, due to, owing to, on account of"
+            ],
+            [
+              "Tương phản (Mặc dù)",
+              "although, though, even though",
+              "despite, in spite of"
+            ],
+            [
+              "Thời gian (Trong khi)",
+              "while, when, as soon as, until",
+              "during, throughout, within, by"
+            ],
+            [
+              "Điều kiện (Nếu)",
+              "if, unless, provided that, as long as",
+              "in case of, without"
+            ]
+          ]
+        },
+        {
+          "type": "tip",
+          "heading": "Đảo ngữ Câu điều kiện (Trang 97–98)",
+          "items": [
+            "Loại 1: Should + S + Vo, S + will/can + Vo (thay cho If S + V(s/es)...)",
+            "Loại 2: Were + S + (to Vo / Adj / N), S + would/could + Vo",
+            "Loại 3: Had + S + (not) + V3/ed, S + would/could + have + V3/ed"
+          ]
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "u08-conj",
+      "title": "Bài tập Liên từ (Trang 94–95)",
+      "subtitle": "20 câu trắc nghiệm có đáp án chuẩn",
+      "kind": "part5",
+      "instructions": "Chọn liên từ hoặc giới từ phù hợp về mặt ngữ pháp và ngữ nghĩa.",
+      "questions": [
+        {
+          "id": "u08-conj-q1",
+          "number": 1,
+          "prompt": "You are to submit ___ your medical records and registration form to the admisnistrative office.",
+          "options": [
+            {
+              "label": "A",
+              "text": "as well as"
+            },
+            {
+              "label": "B",
+              "text": "as soon as"
+            },
+            {
+              "label": "C",
+              "text": "either"
+            },
+            {
+              "label": "D",
+              "text": "both"
+            }
+          ],
+          "correctAnswer": "D",
+          "explanation": ""
+        },
+        {
+          "id": "u08-conj-q2",
+          "number": 2,
+          "prompt": "Ms. Fenwick not only composed the report ___ produced the visual aids which were so useful during the meeting.",
+          "options": [
+            {
+              "label": "A",
+              "text": "But"
+            },
+            {
+              "label": "B",
+              "text": "However"
+            },
+            {
+              "label": "C",
+              "text": "Also"
+            },
+            {
+              "label": "D",
+              "text": "And"
+            }
+          ],
+          "correctAnswer": "A",
+          "explanation": "KEY A.\nPhân tích: chúng ta thấy câu phía trước đã đủ thành phần nên điền ADV để bổ nghĩa, ở đây chúng ta có công thức require Sb to do st yêu cầu ai đó làm gì, ở câu trên đang chia bị động SB to be required to do St, do câu bị động đủ nghĩa nên điền ADV.\nCâu này dịch sơ thì thấy: trạng từ bổ nghĩa cho động từ check trước đó . kiểm tra một cách cẩn thận.\nTạm dịch: khi giải quyết các ngân quỹ lớn, các nhân viên ngân hàng đã yêu cầu kiểm tra bản báo cáo tài chính một cách cẩn thận để đảm bảo rằng mọi thứ đều diễn ra đúng."
+        },
+        {
+          "id": "u08-conj-q3",
+          "number": 3,
+          "prompt": "______ Mr. Fowler or Ms. Bloch will have to travel to London for the symposium on textile manufacturing.",
+          "options": [
+            {
+              "label": "A",
+              "text": "Both"
+            },
+            {
+              "label": "B",
+              "text": "Each"
+            },
+            {
+              "label": "C",
+              "text": "Either"
+            },
+            {
+              "label": "D",
+              "text": "Neither"
+            }
+          ],
+          "correctAnswer": "C",
+          "explanation": "KEY C\n.\nPhân tích: Either A or B\n\nTạm dịch: Hoặc Mr. Fowler hoặc Mr. Bloch sẽ phải đi tới London cho hội nghị chuyên đề sản xuất dệt may."
+        },
+        {
+          "id": "u08-conj-q4",
+          "number": 4,
+          "prompt": "Furniture from our supply centers can only be ordered ___ directly over the phone or online.",
+          "options": [
+            {
+              "label": "A",
+              "text": "And"
+            },
+            {
+              "label": "B",
+              "text": "either"
+            },
+            {
+              "label": "C",
+              "text": "both"
+            },
+            {
+              "label": "D",
+              "text": "yet"
+            }
+          ],
+          "correctAnswer": "B",
+          "explanation": "KEY B.\n\n\nỞ đây \" online\" là adv , phía trước cũng là adv\nChọn either khi 2 vế cùng loại với nhau\n\nDịch: những đồ nội thất đó có thể đặt hàng trực tiếp mà cũng có thể đặt online ... lun"
+        },
+        {
+          "id": "u08-conj-q5",
+          "number": 5,
+          "prompt": "Orders for specialty flower arrangement from Thyme Orchid can be placed ___ the phone or online.",
+          "options": [
+            {
+              "label": "A",
+              "text": "If"
+            },
+            {
+              "label": "B",
+              "text": "In"
+            },
+            {
+              "label": "C",
+              "text": "Either"
+            },
+            {
+              "label": "D",
+              "text": "On"
+            }
+          ],
+          "correctAnswer": "A",
+          "explanation": "KEY A.\neither A or B. A và B phải cùng từ loại và chức năng.\nA = the phone = cụm danh từ\nB = online = trạng từ\nA và B không cùng từ loai nên loại phương án C.\nChọn D là hợp nghĩa\n\nDịch: Đặt hàng các lẵng hoa đặc biệt from cửa hàng này có thể đặt qua điện thoại hoặc online"
+        },
+        {
+          "id": "u08-conj-q6",
+          "number": 6,
+          "prompt": "Alvinson Clothiers’ branch in Milan has been open since last August ___ is quickly becoming our busiest location.",
+          "options": [
+            {
+              "label": "A",
+              "text": "And"
+            },
+            {
+              "label": "B",
+              "text": "Also"
+            },
+            {
+              "label": "C",
+              "text": "Or"
+            },
+            {
+              "label": "D",
+              "text": "Either"
+            }
+          ],
+          "correctAnswer": "A",
+          "explanation": "KEY A\n\nDịch: chi nhánh ở milan đượcmở cửa từ tháng 8 năm ngoái và nhanh chóng trở thành địa điểm đông đúc nhất của chúng tôi"
+        },
+        {
+          "id": "u08-conj-q7",
+          "number": 7,
+          "prompt": "All employees are required to attend ___ the morning and the afternoon sessions of the training workshop on Friday.",
+          "options": [
+            {
+              "label": "A",
+              "text": "When"
+            },
+            {
+              "label": "B",
+              "text": "Both"
+            },
+            {
+              "label": "C",
+              "text": "Which"
+            },
+            {
+              "label": "D",
+              "text": "Some"
+            }
+          ],
+          "correctAnswer": "B",
+          "explanation": "Dựa vào nghĩa của câu và đáp án đã cho để chọn đáp án thích hợp:\n- when: khi mà, khi nào\n- both...and...:: cả cái này lẫn cái kia, vừa... vừa...\n- which: mà\n- some: một vài\n\nTạm dịch: Tất cả các nhân viên được yêu cầu tham dự các buổi tập huấn cả sáng và chiều thứ sáu.\n\nĐáp án B là đáp án thích hợp."
+        },
+        {
+          "id": "u08-conj-q8",
+          "number": 8,
+          "prompt": "We seek to hire employees who either have experience in the field ___ have completed an HVAC training course at an approved institution.",
+          "options": [
+            {
+              "label": "A",
+              "text": "If"
+            },
+            {
+              "label": "B",
+              "text": "But"
+            },
+            {
+              "label": "C",
+              "text": "So"
+            },
+            {
+              "label": "D",
+              "text": "Or"
+            }
+          ],
+          "correctAnswer": "D",
+          "explanation": "Key D. \n\nSau chỗ trống là 1 vị ngữ,sau either cũng vậy-----> mới xét either or nhé.\n\nChúng tôi tìm thuê những công nhân hoặc có kinh nghiệm trong lĩnh vực này hoặc đã hoàn thành khóa huấn luyện HVAC tại cơ quan được phê duyệt."
+        },
+        {
+          "id": "u08-conj-q9",
+          "number": 9,
+          "prompt": "The Sunderland building has ___ a garage nor a parking lot, so tenants must find spaces to leave their vehicles by themselves.",
+          "options": [
+            {
+              "label": "A",
+              "text": "Every"
+            },
+            {
+              "label": "B",
+              "text": "Neither"
+            },
+            {
+              "label": "C",
+              "text": "All"
+            },
+            {
+              "label": "D",
+              "text": "Either"
+            }
+          ],
+          "correctAnswer": "B",
+          "explanation": "KEY B.\n\nPhân tích: neither A nor B\n\nTạm dịch: Tòa nhà này không có garage cũng không có chỗ đậu xa nên cư dân thuê nhà phải đi tìm chỗ khác để tự đỗ xe của họ."
+        },
+        {
+          "id": "u08-conj-q10",
+          "number": 10,
+          "prompt": "All the forms you submit must be postmarked no later than the specified date ___ they will be considered untimely.",
+          "options": [
+            {
+              "label": "A",
+              "text": "Or else"
+            },
+            {
+              "label": "B",
+              "text": "Besides"
+            },
+            {
+              "label": "C",
+              "text": "On account of"
+            },
+            {
+              "label": "D",
+              "text": "Either"
+            }
+          ],
+          "correctAnswer": "",
+          "explanation": ""
+        },
+        {
+          "id": "u08-conj-q11",
+          "number": 11,
+          "prompt": "Two forms of currently valid identification, including ___ a driver’s license or a passport, must be presented.",
+          "options": [
+            {
+              "label": "A",
+              "text": "Neither"
+            },
+            {
+              "label": "B",
+              "text": "Whether"
+            },
+            {
+              "label": "C",
+              "text": "Either"
+            },
+            {
+              "label": "D",
+              "text": "Both"
+            }
+          ],
+          "correctAnswer": "C",
+          "explanation": "Key C\n\nEither A or B\n\nDịch: Hại mẫu đơn của giấy phép bao gồm giấy phép lái xe hoặc hộ chiếu phải được xuất trình"
+        },
+        {
+          "id": "u08-conj-q12",
+          "number": 12,
+          "prompt": "Shoppers may bring a total of five clothing items ___ two accessories into the fitting room at a time",
+          "options": [
+            {
+              "label": "A",
+              "text": "While"
+            },
+            {
+              "label": "B",
+              "text": "So"
+            },
+            {
+              "label": "C",
+              "text": "Though"
+            },
+            {
+              "label": "D",
+              "text": "And"
+            }
+          ],
+          "correctAnswer": "D",
+          "explanation": "Key D\n- Giải thích\nChỗ trống cần điền là một liên từ hợp nghĩa để tạo cấu trúc song song.\nAnd hợp nghĩa\n- Dịch\nNhững người mua hàng có thể mang tổng cộng 5 mặt hàng quần áo và 2 phụ kiện vào căn phòng thử đồ ở cùng thời điểm."
+        },
+        {
+          "id": "u08-conj-q13",
+          "number": 13,
+          "prompt": "------- he is usually quiet around the office,Mr. Heineman is known for his witty and engaging public speeches.",
+          "options": [
+            {
+              "label": "A",
+              "text": "Although"
+            },
+            {
+              "label": "B",
+              "text": "Otherwise"
+            },
+            {
+              "label": "C",
+              "text": "Despite"
+            },
+            {
+              "label": "D",
+              "text": "Instead"
+            }
+          ],
+          "correctAnswer": "A",
+          "explanation": "Giải thích: Dịch nghĩa.\n- Although + mệnh đề (conj): mặc dù\n- Otherwise (adv): nếu không thì\n- Despite + Noun/V-ing (prep): mặc dù\n- Instead (prep): thay vì\nTạm dịch: MẶC DÙ Mr. Heineman thường ít nói khi ở cơ quan, nhưng anh ta lại nổi tiếng về các bài phát biểu thú vị và dí dỏm của mình.\nĐáp án: A."
+        },
+        {
+          "id": "u08-conj-q14",
+          "number": 14,
+          "prompt": "Our most recent survey was sent to clients just last week, ------- it is too soon to send another one.",
+          "options": [
+            {
+              "label": "A",
+              "text": "when"
+            },
+            {
+              "label": "B",
+              "text": "since"
+            },
+            {
+              "label": "C",
+              "text": "so"
+            },
+            {
+              "label": "D",
+              "text": "finally"
+            }
+          ],
+          "correctAnswer": "C",
+          "explanation": "Key C\n\nDich: Những khảo sát gần đây của chúng ta chỉ vừa được gửi tới khách hàng từ tuần trước, vì vậy nó quá sớm để gửi tiếp."
+        },
+        {
+          "id": "u08-conj-q15",
+          "number": 15,
+          "prompt": "This sewing workshop is ideal for beginner tailors ------- professionals who would like to refresh their knowledge.",
+          "options": [
+            {
+              "label": "A",
+              "text": "but"
+            },
+            {
+              "label": "B",
+              "text": "either"
+            },
+            {
+              "label": "C",
+              "text": "as well as"
+            },
+            {
+              "label": "D",
+              "text": "additionally"
+            }
+          ],
+          "correctAnswer": "B",
+          "explanation": "Phân tích: Loại D vì trạng từ additionally không đứng ngay trước danh từ. Muốn chọn B thì câu trên phải như “either beginner tailors or professionals” (xét về ngữ pháp). Loại A vì không hợp nghĩa.\nA as well as B: A cũng như B\nTạm dịch: Buổi hội thảo về may mặc này rất phù hợp cho những thợ may mới bắt đầu cũng như những người chuyên nghiệp muốn làm mới kiến thức của mình.\n=> C"
+        },
+        {
+          "id": "u08-conj-q16",
+          "number": 16,
+          "prompt": "------- the rent increase is less than 2 percent, Selwin Electrical Supply will continue to lease the space.",
+          "options": [
+            {
+              "label": "A",
+              "text": "As long as"
+            },
+            {
+              "label": "B",
+              "text": "Along with"
+            },
+            {
+              "label": "C",
+              "text": "Not only"
+            },
+            {
+              "label": "D",
+              "text": "Otherwise"
+            }
+          ],
+          "correctAnswer": "",
+          "explanation": "As long as = so long as: miễn là.\n\nAs long as/so long as/ providing that/ provided that là những expression khác của if (về ngữ nghĩa có khác đôi chút nhưng tụi nó đều dùng để nêu ra 1 điều kiện).\n\nDịch: miễn là sự tăng tiền thuê dưới mức 2%, Selwin electrical supply sẽ tiếp tục thuê không gian này"
+        },
+        {
+          "id": "u08-conj-q17",
+          "number": 17,
+          "prompt": "The quality assurance department needs to hire additional staff ------- production has increased by 50 percent.",
+          "options": [
+            {
+              "label": "A",
+              "text": "even though"
+            },
+            {
+              "label": "B",
+              "text": "since"
+            },
+            {
+              "label": "C",
+              "text": "because of"
+            },
+            {
+              "label": "D",
+              "text": "therefore"
+            }
+          ],
+          "correctAnswer": "B",
+          "explanation": "B. Since + clause.\nPhòng bảo đảm chất lượng cần phải thuê thêm nhân viên bời vì việc sản xuất đã tăng 50%."
+        },
+        {
+          "id": "u08-conj-q18",
+          "number": 18,
+          "prompt": "Our most recent survey was sent to clients just last week, ------- it is too soon to send another one.",
+          "options": [
+            {
+              "label": "A",
+              "text": "when"
+            },
+            {
+              "label": "B",
+              "text": "since"
+            },
+            {
+              "label": "C",
+              "text": "so"
+            },
+            {
+              "label": "D",
+              "text": "finally"
+            }
+          ],
+          "correctAnswer": "C",
+          "explanation": "Key C\n\nDich: Những khảo sát gần đây của chúng ta chỉ vừa được gửi tới khách hàng từ tuần trước, vì vậy nó quá sớm để gửi tiếp."
+        },
+        {
+          "id": "u08-conj-q19",
+          "number": 19,
+          "prompt": "The annual report has been posted online,------- the director's office has not yet received a printed copy.",
+          "options": [
+            {
+              "label": "A",
+              "text": "but"
+            },
+            {
+              "label": "B",
+              "text": "why"
+            },
+            {
+              "label": "C",
+              "text": "with"
+            },
+            {
+              "label": "D",
+              "text": "once"
+            }
+          ],
+          "correctAnswer": "",
+          "explanation": ""
+        },
+        {
+          "id": "u08-conj-q20",
+          "number": 20,
+          "prompt": "------- it is relatively small, the fitness center at Ginder Apartments is very popular with residents.",
+          "options": [
+            {
+              "label": "A",
+              "text": "Reasoning"
+            },
+            {
+              "label": "B",
+              "text": "Essentially"
+            },
+            {
+              "label": "C",
+              "text": "Although"
+            },
+            {
+              "label": "D",
+              "text": "Throughout"
+            }
+          ],
+          "correctAnswer": "C",
+          "explanation": "Dịch nghĩa:\n- Reasoning (n): lý luận\n- Essentially (adv): cần thiết\n- Although (conj): mặc dù\n- Throughout (prep): khắp, suốt\nTạm dịch: MẶC DÙ tương đối nhỏ, nhưng trung tâm thể dục tại Ginder Apartments rất được cư dân yêu thích.\nĐáp án: C."
+        }
+      ]
+    },
+    {
+      "id": "u08-test1",
+      "title": "Luyện giải đề Part 5 — Test 1 (Q101–130)",
+      "subtitle": "28 câu Part 5 chuẩn ETS",
+      "kind": "part5",
+      "questions": [
+        {
+          "id": "u08-t1-q101-1",
+          "number": 101,
+          "prompt": "Departmental restructuring will be discussed at the _____ monthly meeting",
+          "options": [
+            {
+              "label": "A",
+              "text": "next"
+            },
+            {
+              "label": "B",
+              "text": "always"
+            },
+            {
+              "label": "C",
+              "text": "soon"
+            },
+            {
+              "label": "D",
+              "text": "like"
+            }
+          ],
+          "correctAnswer": ""
+        },
+        {
+          "id": "u08-t1-q102-2",
+          "number": 102,
+          "prompt": "To keep _____ park beautiful, please place your non recyclables in the available trash cans.",
+          "options": [
+            {
+              "label": "A",
+              "text": "our"
+            },
+            {
+              "label": "B",
+              "text": "we"
+            },
+            {
+              "label": "C",
+              "text": "us"
+            },
+            {
+              "label": "D",
+              "text": "ours"
+            }
+          ],
+          "correctAnswer": ""
+        },
+        {
+          "id": "u08-t1-q103-3",
+          "number": 103,
+          "prompt": "Mr. Hardin _____ additional images of the office building he is interested in leasing.",
+          "options": [
+            {
+              "label": "A",
+              "text": "informed"
+            },
+            {
+              "label": "B",
+              "text": "asked"
+            },
+            {
+              "label": "C",
+              "text": "advised"
+            },
+            {
+              "label": "D",
+              "text": "requested"
+            }
+          ],
+          "correctAnswer": ""
+        },
+        {
+          "id": "u08-t1-q104-4",
+          "number": 104,
+          "prompt": "A team of agricultural experts will be brought _____ to try to improve crop harvests.",
+          "options": [
+            {
+              "label": "A",
+              "text": "because"
+            },
+            {
+              "label": "B",
+              "text": "either"
+            },
+            {
+              "label": "C",
+              "text": "between"
+            },
+            {
+              "label": "D",
+              "text": "together"
+            }
+          ],
+          "correctAnswer": ""
+        },
+        {
+          "id": "u08-t1-q105-5",
+          "number": 105,
+          "prompt": "The board of Galaxipharm _____ Mr. Kwon's successor at yesterday's meeting.",
+          "options": [
+            {
+              "label": "A",
+              "text": "named"
+            },
+            {
+              "label": "B",
+              "text": "granted"
+            },
+            {
+              "label": "C",
+              "text": "founded"
+            },
+            {
+              "label": "D",
+              "text": "proved"
+            }
+          ],
+          "correctAnswer": ""
+        },
+        {
+          "id": "u08-t1-q106-6",
+          "number": 106,
+          "prompt": "If your parking permit is damaged, bring it to the entrance station for a _____ .",
+          "options": [
+            {
+              "label": "A",
+              "text": "replacement"
+            },
+            {
+              "label": "B",
+              "text": "replacing"
+            },
+            {
+              "label": "C",
+              "text": "replace"
+            },
+            {
+              "label": "D",
+              "text": "replaces"
+            }
+          ],
+          "correctAnswer": ""
+        },
+        {
+          "id": "u08-t1-q107-7",
+          "number": 107,
+          "prompt": "Mr. Ahmad decided to reserve a private room for the awards dinner _____ the restaurant was noisy.",
+          "options": [
+            {
+              "label": "A",
+              "text": "rather than"
+            },
+            {
+              "label": "B",
+              "text": "in case"
+            },
+            {
+              "label": "C",
+              "text": "such as"
+            },
+            {
+              "label": "D",
+              "text": "unless"
+            }
+          ],
+          "correctAnswer": ""
+        },
+        {
+          "id": "u08-t1-q108-8",
+          "number": 108,
+          "prompt": "Ms. Jones has provided a _____ estimate of the costs of expanding distribution statewide.",
+          "options": [
+            {
+              "label": "A",
+              "text": "conserve"
+            },
+            {
+              "label": "B",
+              "text": "conserves"
+            },
+            {
+              "label": "C",
+              "text": "conservative"
+            },
+            {
+              "label": "D",
+              "text": "conservatively"
+            }
+          ],
+          "correctAnswer": ""
+        },
+        {
+          "id": "u08-t1-q109-9",
+          "number": 109,
+          "prompt": "Each quarter, Acaba Exports sets _____ sales goals for its staff.",
+          "options": [
+            {
+              "label": "A",
+              "text": "compact"
+            },
+            {
+              "label": "B",
+              "text": "wealthy"
+            },
+            {
+              "label": "C",
+              "text": "faithful"
+            },
+            {
+              "label": "D",
+              "text": "realistic"
+            }
+          ],
+          "correctAnswer": ""
+        },
+        {
+          "id": "u08-t1-q110-10",
+          "number": 110,
+          "prompt": "Ms. Garcia was delighted to receive _____ that her company soon will be featured in the In Town Times magazine.",
+          "options": [
+            {
+              "label": "A",
+              "text": "notify"
+            },
+            {
+              "label": "B",
+              "text": "notification"
+            },
+            {
+              "label": "C",
+              "text": "notifying"
+            },
+            {
+              "label": "D",
+              "text": "notifies"
+            }
+          ],
+          "correctAnswer": ""
+        },
+        {
+          "id": "u08-t1-q111-11",
+          "number": 111,
+          "prompt": "Children under five years of age are eligible _____ free vision tests. 112. Drivers on the Partan Expressway are reminded to drive _____ throughout July because of the",
+          "options": [
+            {
+              "label": "A",
+              "text": "over"
+            },
+            {
+              "label": "B",
+              "text": "down"
+            },
+            {
+              "label": "C",
+              "text": "for"
+            },
+            {
+              "label": "D",
+              "text": "out ongoing construction work. A. caution B. cautiously C. cautious D. cautiousness"
+            }
+          ],
+          "correctAnswer": ""
+        },
+        {
+          "id": "u08-t1-q113-12",
+          "number": 113,
+          "prompt": "The committee will resume its weekly meetings ____ Ms. Cheon returns from Scotland on September",
+          "options": [
+            {
+              "label": "A",
+              "text": "that"
+            },
+            {
+              "label": "B",
+              "text": "once"
+            },
+            {
+              "label": "C",
+              "text": "as well"
+            },
+            {
+              "label": "D",
+              "text": "then"
+            }
+          ],
+          "correctAnswer": ""
+        },
+        {
+          "id": "u08-t1-q114-13",
+          "number": 114,
+          "prompt": "The _____ initiative aims to provide public transportation for commuters living in the outer suburbs.",
+          "options": [
+            {
+              "label": "A",
+              "text": "proposed"
+            },
+            {
+              "label": "B",
+              "text": "proposing"
+            },
+            {
+              "label": "C",
+              "text": "proposal"
+            },
+            {
+              "label": "D",
+              "text": "propose"
+            }
+          ],
+          "correctAnswer": ""
+        },
+        {
+          "id": "u08-t1-q115-14",
+          "number": 115,
+          "prompt": "Yesterday's storm _____ interrupted the services of the Duddula, lnc., satellite communications system.",
+          "options": [
+            {
+              "label": "A",
+              "text": "annually"
+            },
+            {
+              "label": "B",
+              "text": "anytime"
+            },
+            {
+              "label": "C",
+              "text": "whenever"
+            },
+            {
+              "label": "D",
+              "text": "temporarily"
+            }
+          ],
+          "correctAnswer": ""
+        },
+        {
+          "id": "u08-t1-q116-15",
+          "number": 116,
+          "prompt": "Even though Cabrera Pictures and Marcella Images make very different films, _____ are successful movie studios.",
+          "options": [
+            {
+              "label": "A",
+              "text": "several"
+            },
+            {
+              "label": "B",
+              "text": "everybody"
+            },
+            {
+              "label": "C",
+              "text": "some"
+            },
+            {
+              "label": "D",
+              "text": "both"
+            }
+          ],
+          "correctAnswer": ""
+        },
+        {
+          "id": "u08-t1-q117-16",
+          "number": 117,
+          "prompt": "_____ of tasks can make a manager’s job easier and help other employees learn new skills.",
+          "options": [
+            {
+              "label": "A",
+              "text": "Reputation"
+            },
+            {
+              "label": "B",
+              "text": "Foundation"
+            },
+            {
+              "label": "C",
+              "text": "Delegation"
+            },
+            {
+              "label": "D",
+              "text": "Permission"
+            }
+          ],
+          "correctAnswer": ""
+        },
+        {
+          "id": "u08-t1-q118-17",
+          "number": 118,
+          "prompt": "Proceeds from the sale of Delcrest Corporation were equally _____ among the founder's three daughters.",
+          "options": [
+            {
+              "label": "A",
+              "text": "divisions"
+            },
+            {
+              "label": "B",
+              "text": "dividing"
+            },
+            {
+              "label": "C",
+              "text": "divide"
+            },
+            {
+              "label": "D",
+              "text": "divided"
+            }
+          ],
+          "correctAnswer": ""
+        },
+        {
+          "id": "u08-t1-q119-18",
+          "number": 119,
+          "prompt": "_____ higher than average ticket prices, every performance of Alden North’s new play is sold out for the next six months.",
+          "options": [
+            {
+              "label": "A",
+              "text": "Throughout"
+            },
+            {
+              "label": "B",
+              "text": "Except for"
+            },
+            {
+              "label": "C",
+              "text": "Despite"
+            },
+            {
+              "label": "D",
+              "text": "Prior to"
+            }
+          ],
+          "correctAnswer": ""
+        },
+        {
+          "id": "u08-t1-q120-19",
+          "number": 120,
+          "prompt": "Ricardo Sosa, the executive chef at Restaurant Ninal, responds to guests’ suggestions _____",
+          "options": [
+            {
+              "label": "A",
+              "text": "respect"
+            },
+            {
+              "label": "B",
+              "text": "respects"
+            },
+            {
+              "label": "C",
+              "text": "respectfully"
+            },
+            {
+              "label": "D",
+              "text": "respected"
+            }
+          ],
+          "correctAnswer": ""
+        },
+        {
+          "id": "u08-t1-q121-20",
+          "number": 121,
+          "prompt": "Mr. Koster is negotiating the _____ of the new contract with Arban, Inc.",
+          "options": [
+            {
+              "label": "A",
+              "text": "scope 122. The equipment-use guidelines _____ on our internal corporate Web site. A. may find"
+            },
+            {
+              "label": "B",
+              "text": "turn"
+            },
+            {
+              "label": "C",
+              "text": "grip"
+            },
+            {
+              "label": "D",
+              "text": "drive B. can be found C. have found D. have to find"
+            }
+          ],
+          "correctAnswer": ""
+        },
+        {
+          "id": "u08-t1-q123-21",
+          "number": 123,
+          "prompt": "Professor Han created spreadsheets to calculate the farm’s irrigation needs -----",
+          "options": [
+            {
+              "label": "A",
+              "text": "dominantly"
+            },
+            {
+              "label": "B",
+              "text": "precisely"
+            },
+            {
+              "label": "C",
+              "text": "relatively"
+            },
+            {
+              "label": "D",
+              "text": "widely"
+            }
+          ],
+          "correctAnswer": ""
+        },
+        {
+          "id": "u08-t1-q124-22",
+          "number": 124,
+          "prompt": "For hiring purposes, five years of professional experience is _____ to having achieved certification.",
+          "options": [
+            {
+              "label": "A",
+              "text": "reasonable"
+            },
+            {
+              "label": "B",
+              "text": "appropriate"
+            },
+            {
+              "label": "C",
+              "text": "equivalent"
+            },
+            {
+              "label": "D",
+              "text": "significant"
+            }
+          ],
+          "correctAnswer": ""
+        },
+        {
+          "id": "u08-t1-q125-23",
+          "number": 125,
+          "prompt": "South Regent Aviation is adopting measures to reduce fuel expenses by _____ cargo loads.",
+          "options": [
+            {
+              "label": "A",
+              "text": "light"
+            },
+            {
+              "label": "B",
+              "text": "lighten"
+            },
+            {
+              "label": "C",
+              "text": "lightly"
+            },
+            {
+              "label": "D",
+              "text": "lightening"
+            }
+          ],
+          "correctAnswer": ""
+        },
+        {
+          "id": "u08-t1-q126-24",
+          "number": 126,
+          "prompt": "_____ the most challenging aspect of accepting a new position is negotiating a salary that is both fair and satisfying.",
+          "options": [
+            {
+              "label": "A",
+              "text": "Perhaps"
+            },
+            {
+              "label": "B",
+              "text": "Outside"
+            },
+            {
+              "label": "C",
+              "text": "Every"
+            },
+            {
+              "label": "D",
+              "text": "While"
+            }
+          ],
+          "correctAnswer": ""
+        },
+        {
+          "id": "u08-t1-q127-25",
+          "number": 127,
+          "prompt": "Complaints about its new line of kitchen appliances led Loxevo, lnc., to adopt higher ----- for assessing quality.",
+          "options": [
+            {
+              "label": "A",
+              "text": "standards"
+            },
+            {
+              "label": "B",
+              "text": "features"
+            },
+            {
+              "label": "C",
+              "text": "risks"
+            },
+            {
+              "label": "D",
+              "text": "institutions"
+            }
+          ],
+          "correctAnswer": ""
+        },
+        {
+          "id": "u08-t1-q128-26",
+          "number": 128,
+          "prompt": "The chief engineer noted that constructing another bridge would be more _____ than repairing the existing structure.",
+          "options": [
+            {
+              "label": "A",
+              "text": "economy"
+            },
+            {
+              "label": "B",
+              "text": "economics"
+            },
+            {
+              "label": "C",
+              "text": "economically"
+            },
+            {
+              "label": "D",
+              "text": "economical"
+            }
+          ],
+          "correctAnswer": ""
+        },
+        {
+          "id": "u08-t1-q129-27",
+          "number": 129,
+          "prompt": "Jansen Bus Company drivers are expected to complete regular trainings _____ maintaining their state licenses.",
+          "options": [
+            {
+              "label": "A",
+              "text": "in addition to"
+            },
+            {
+              "label": "B",
+              "text": "according to"
+            },
+            {
+              "label": "C",
+              "text": "inside"
+            },
+            {
+              "label": "D",
+              "text": "within"
+            }
+          ],
+          "correctAnswer": ""
+        },
+        {
+          "id": "u08-t1-q130-28",
+          "number": 130,
+          "prompt": "Ms. DeSoto _____ all employees to come to last week’s budget meeting even though only officers were obligated to attend.",
+          "options": [
+            {
+              "label": "A",
+              "text": "to have urged"
+            },
+            {
+              "label": "B",
+              "text": "had urged"
+            },
+            {
+              "label": "C",
+              "text": "will have urged"
+            },
+            {
+              "label": "D",
+              "text": "was urged"
+            }
+          ],
+          "correctAnswer": ""
+        }
+      ]
+    },
+    {
+      "id": "u08-test7",
+      "title": "Luyện giải đề Part 5 — Test 7 (Q101–130)",
+      "subtitle": "28 câu Part 5 chuẩn ETS",
+      "kind": "part5",
+      "questions": [
+        {
+          "id": "u08-t7-q101-1",
+          "number": 101,
+          "prompt": "Mr. Guo _____ with an electrician yesterday about the rewiring project.",
+          "options": [
+            {
+              "label": "A",
+              "text": "consults"
+            },
+            {
+              "label": "B",
+              "text": "is consulting"
+            },
+            {
+              "label": "C",
+              "text": "to consult"
+            },
+            {
+              "label": "D",
+              "text": "consulted"
+            }
+          ],
+          "correctAnswer": ""
+        },
+        {
+          "id": "u08-t7-q102-2",
+          "number": 102,
+          "prompt": "Ms. Lan Le will complete _____ internship at Cake Shop next week.",
+          "options": [
+            {
+              "label": "A",
+              "text": "she"
+            },
+            {
+              "label": "B",
+              "text": "her"
+            },
+            {
+              "label": "C",
+              "text": "hers"
+            },
+            {
+              "label": "D",
+              "text": "herself"
+            }
+          ],
+          "correctAnswer": ""
+        },
+        {
+          "id": "u08-t7-q103-3",
+          "number": 103,
+          "prompt": "Every Thursday the Lifelong Reading Club meets to _____ novels written by local authors.",
+          "options": [
+            {
+              "label": "A",
+              "text": "create"
+            },
+            {
+              "label": "B",
+              "text": "discuss"
+            },
+            {
+              "label": "C",
+              "text": "perform"
+            },
+            {
+              "label": "D",
+              "text": "dictate"
+            }
+          ],
+          "correctAnswer": ""
+        },
+        {
+          "id": "u08-t7-q104-4",
+          "number": 104,
+          "prompt": "Skymills Insurance _____ grew from a small business to a midsize company with 350 employees.",
+          "options": [
+            {
+              "label": "A",
+              "text": "quick"
+            },
+            {
+              "label": "B",
+              "text": "quickly"
+            },
+            {
+              "label": "C",
+              "text": "quicker"
+            },
+            {
+              "label": "D",
+              "text": "quickest"
+            }
+          ],
+          "correctAnswer": ""
+        },
+        {
+          "id": "u08-t7-q105-5",
+          "number": 105,
+          "prompt": "Local shop owners are invited to the _____ of Clyde Bank’s downtown branch.",
+          "options": [
+            {
+              "label": "A",
+              "text": "open"
+            },
+            {
+              "label": "B",
+              "text": "opened"
+            },
+            {
+              "label": "C",
+              "text": "opening"
+            },
+            {
+              "label": "D",
+              "text": "openly"
+            }
+          ],
+          "correctAnswer": ""
+        },
+        {
+          "id": "u08-t7-q106-6",
+          "number": 106,
+          "prompt": "All e-mail messages regarding legal issues should be _____ in a separate folder.",
+          "options": [
+            {
+              "label": "A",
+              "text": "stored"
+            },
+            {
+              "label": "B",
+              "text": "escaped"
+            },
+            {
+              "label": "C",
+              "text": "served"
+            },
+            {
+              "label": "D",
+              "text": "determined"
+            }
+          ],
+          "correctAnswer": ""
+        },
+        {
+          "id": "u08-t7-q107-7",
+          "number": 107,
+          "prompt": "Hiring an _____ for Ms. Tsai must be our top priority, as her workload has increased.",
+          "options": [
+            {
+              "label": "A",
+              "text": "assist"
+            },
+            {
+              "label": "B",
+              "text": "assistant"
+            },
+            {
+              "label": "C",
+              "text": "assisted"
+            },
+            {
+              "label": "D",
+              "text": "assistance"
+            }
+          ],
+          "correctAnswer": ""
+        },
+        {
+          "id": "u08-t7-q108-8",
+          "number": 108,
+          "prompt": "The _____ Ladoff Building was constructed in 1923 and stood two stories tall.",
+          "options": [
+            {
+              "label": "A",
+              "text": "origin"
+            },
+            {
+              "label": "B",
+              "text": "originated"
+            },
+            {
+              "label": "C",
+              "text": "originally"
+            },
+            {
+              "label": "D",
+              "text": "original"
+            }
+          ],
+          "correctAnswer": ""
+        },
+        {
+          "id": "u08-t7-q109-9",
+          "number": 109,
+          "prompt": "If you have questions about your most _____ credit card statement, call Mr. Hassan.",
+          "options": [
+            {
+              "label": "A",
+              "text": "central"
+            },
+            {
+              "label": "B",
+              "text": "consecutive"
+            },
+            {
+              "label": "C",
+              "text": "actual"
+            },
+            {
+              "label": "D",
+              "text": "recent"
+            }
+          ],
+          "correctAnswer": ""
+        },
+        {
+          "id": "u08-t7-q110-10",
+          "number": 110,
+          "prompt": "The Rinzlite dishwasher was ranked higher _____ all other dishwashers in its class.",
+          "options": [
+            {
+              "label": "A",
+              "text": "to"
+            },
+            {
+              "label": "B",
+              "text": "past"
+            },
+            {
+              "label": "C",
+              "text": "than"
+            },
+            {
+              "label": "D",
+              "text": "by"
+            }
+          ],
+          "correctAnswer": ""
+        },
+        {
+          "id": "u08-t7-q111-11",
+          "number": 111,
+          "prompt": "So far, the Grantley store _____ 20 percent more mobile phones than it did last year. 112. In the event of a power failure, unplug computers until power is _____ restored.",
+          "options": [
+            {
+              "label": "A",
+              "text": "will sell"
+            },
+            {
+              "label": "B",
+              "text": "was sold"
+            },
+            {
+              "label": "C",
+              "text": "has sold"
+            },
+            {
+              "label": "D",
+              "text": "are selling A. fully B. fullness C. fullest D. full"
+            }
+          ],
+          "correctAnswer": ""
+        },
+        {
+          "id": "u08-t7-q113-12",
+          "number": 113,
+          "prompt": "Although Mr. Akiyama retired last year, he _____ visits the office each week.",
+          "options": [
+            {
+              "label": "A",
+              "text": "next"
+            },
+            {
+              "label": "B",
+              "text": "yet"
+            },
+            {
+              "label": "C",
+              "text": "still"
+            },
+            {
+              "label": "D",
+              "text": "finally"
+            }
+          ],
+          "correctAnswer": ""
+        },
+        {
+          "id": "u08-t7-q114-13",
+          "number": 114,
+          "prompt": "At the panel discussion, Ms. Yang made a _____ argument for environmentally responsible business practices.",
+          "options": [
+            {
+              "label": "A",
+              "text": "convince"
+            },
+            {
+              "label": "B",
+              "text": "convincing"
+            },
+            {
+              "label": "C",
+              "text": "convinced"
+            },
+            {
+              "label": "D",
+              "text": "convincingly"
+            }
+          ],
+          "correctAnswer": ""
+        },
+        {
+          "id": "u08-t7-q115-14",
+          "number": 115,
+          "prompt": "The Hokodo Orchestra will hold _____ for new string musicians next Tuesday.",
+          "options": [
+            {
+              "label": "A",
+              "text": "attention"
+            },
+            {
+              "label": "B",
+              "text": "investigations"
+            },
+            {
+              "label": "C",
+              "text": "motivation"
+            },
+            {
+              "label": "D",
+              "text": "auditions"
+            }
+          ],
+          "correctAnswer": ""
+        },
+        {
+          "id": "u08-t7-q116-15",
+          "number": 116,
+          "prompt": "Although the team members _____ were not available after the game, the coach was happy to be interviewed.",
+          "options": [
+            {
+              "label": "A",
+              "text": "themselves"
+            },
+            {
+              "label": "B",
+              "text": "they"
+            },
+            {
+              "label": "C",
+              "text": "theirs"
+            },
+            {
+              "label": "D",
+              "text": "them"
+            }
+          ],
+          "correctAnswer": ""
+        },
+        {
+          "id": "u08-t7-q117-16",
+          "number": 117,
+          "prompt": "Ms. Schwimmer’s application was not _____ reviewed until November",
+          "options": [
+            {
+              "label": "A",
+              "text": "relatively"
+            },
+            {
+              "label": "B",
+              "text": "occasionally"
+            },
+            {
+              "label": "C",
+              "text": "completely"
+            },
+            {
+              "label": "D",
+              "text": "enormously"
+            }
+          ],
+          "correctAnswer": ""
+        },
+        {
+          "id": "u08-t7-q118-17",
+          "number": 118,
+          "prompt": "Managers are encouraged to give their staff _____ feedback during the annual performance- review meetings.",
+          "options": [
+            {
+              "label": "A",
+              "text": "construction"
+            },
+            {
+              "label": "B",
+              "text": "constructively"
+            },
+            {
+              "label": "C",
+              "text": "constructive"
+            },
+            {
+              "label": "D",
+              "text": "constructing"
+            }
+          ],
+          "correctAnswer": ""
+        },
+        {
+          "id": "u08-t7-q119-18",
+          "number": 119,
+          "prompt": "Deckermark Enterprises offers employees flexible scheduling and telecommuting _____.",
+          "options": [
+            {
+              "label": "A",
+              "text": "statements"
+            },
+            {
+              "label": "B",
+              "text": "exchanges"
+            },
+            {
+              "label": "C",
+              "text": "precautions"
+            },
+            {
+              "label": "D",
+              "text": "options"
+            }
+          ],
+          "correctAnswer": ""
+        },
+        {
+          "id": "u08-t7-q120-19",
+          "number": 120,
+          "prompt": "Ms. Summer can estimate the cost for the land- clearing project in Fosterville, _____ before the details are finalized.",
+          "options": [
+            {
+              "label": "A",
+              "text": "even"
+            },
+            {
+              "label": "B",
+              "text": "some"
+            },
+            {
+              "label": "C",
+              "text": "such"
+            },
+            {
+              "label": "D",
+              "text": "else"
+            }
+          ],
+          "correctAnswer": ""
+        },
+        {
+          "id": "u08-t7-q121-20",
+          "number": 121,
+          "prompt": "The company's transition from paper paychecks to electronic paychecks was _____ smooth.",
+          "options": [
+            {
+              "label": "A",
+              "text": "impressive"
+            },
+            {
+              "label": "B",
+              "text": "impression 122. All temporary workers should contact Ms. Fierro to _____ an identification badge. A. combine B. obtain"
+            },
+            {
+              "label": "C",
+              "text": "impressively"
+            },
+            {
+              "label": "D",
+              "text": "impress C. gather D. approach"
+            }
+          ],
+          "correctAnswer": ""
+        },
+        {
+          "id": "u08-t7-q123-21",
+          "number": 123,
+          "prompt": "We will pay your insurance claim _____ we receive the official damage report.",
+          "options": [
+            {
+              "label": "A",
+              "text": "once"
+            },
+            {
+              "label": "B",
+              "text": "since"
+            },
+            {
+              "label": "C",
+              "text": "like"
+            },
+            {
+              "label": "D",
+              "text": "except"
+            }
+          ],
+          "correctAnswer": ""
+        },
+        {
+          "id": "u08-t7-q124-22",
+          "number": 124,
+          "prompt": "Neither of the _____ in the debate was willing to take a stand on the riverfront development controversy.",
+          "options": [
+            {
+              "label": "A",
+              "text": "politicians"
+            },
+            {
+              "label": "B",
+              "text": "politicize"
+            },
+            {
+              "label": "C",
+              "text": "political"
+            },
+            {
+              "label": "D",
+              "text": "politically"
+            }
+          ],
+          "correctAnswer": ""
+        },
+        {
+          "id": "u08-t7-q125-23",
+          "number": 125,
+          "prompt": "_____ the additional funding, Central City Medical School expects to double the size of its research team.",
+          "options": [
+            {
+              "label": "A",
+              "text": "Over"
+            },
+            {
+              "label": "B",
+              "text": "On"
+            },
+            {
+              "label": "C",
+              "text": "At"
+            },
+            {
+              "label": "D",
+              "text": "With"
+            }
+          ],
+          "correctAnswer": ""
+        },
+        {
+          "id": "u08-t7-q126-24",
+          "number": 126,
+          "prompt": "The clients have indicated that a reception area of 60 square meters will be _____ in the new building.",
+          "options": [
+            {
+              "label": "A",
+              "text": "sufficient"
+            },
+            {
+              "label": "B",
+              "text": "flexible"
+            },
+            {
+              "label": "C",
+              "text": "capable"
+            },
+            {
+              "label": "D",
+              "text": "calculating"
+            }
+          ],
+          "correctAnswer": ""
+        },
+        {
+          "id": "u08-t7-q127-25",
+          "number": 127,
+          "prompt": "Ms. Lau would like to know _____ Mr. Cole called the main office yesterday.",
+          "options": [
+            {
+              "label": "A",
+              "text": "whatever"
+            },
+            {
+              "label": "B",
+              "text": "while"
+            },
+            {
+              "label": "C",
+              "text": "why"
+            },
+            {
+              "label": "D",
+              "text": "who"
+            }
+          ],
+          "correctAnswer": ""
+        },
+        {
+          "id": "u08-t7-q128-26",
+          "number": 128,
+          "prompt": "Koffler Law hired more paralegals _____ meet its commitment to clients.",
+          "options": [
+            {
+              "label": "A",
+              "text": "consequently"
+            },
+            {
+              "label": "B",
+              "text": "in order to"
+            },
+            {
+              "label": "C",
+              "text": "in any case"
+            },
+            {
+              "label": "D",
+              "text": "additionally"
+            }
+          ],
+          "correctAnswer": ""
+        },
+        {
+          "id": "u08-t7-q129-27",
+          "number": 129,
+          "prompt": "The newest edition of the Biltmire Road Atlas has plastic-coated pages for extra _____.",
+          "options": [
+            {
+              "label": "A",
+              "text": "familiarity"
+            },
+            {
+              "label": "B",
+              "text": "persistence"
+            },
+            {
+              "label": "C",
+              "text": "durability"
+            },
+            {
+              "label": "D",
+              "text": "replacement"
+            }
+          ],
+          "correctAnswer": ""
+        },
+        {
+          "id": "u08-t7-q130-28",
+          "number": 130,
+          "prompt": "Job seekers should prepare a list of professional references _____ applying for positions.",
+          "options": [
+            {
+              "label": "A",
+              "text": "prior to"
+            },
+            {
+              "label": "B",
+              "text": "outside of"
+            },
+            {
+              "label": "C",
+              "text": "in front of"
+            },
+            {
+              "label": "D",
+              "text": "according to BÀI ĐỌC THÊM: GIỚI TỪ Đứng trước danh từ để liên kết danh từ với các thành phần khác trong câu At Thời gian: 1 thời điểm cụ thể At 5 o’ clock, at lunch time, at midnight, at present,.... At Christmas, at weekends,... Nơi chốn: 1 địa điểm cụ thể At the theatre, at the window, at the cinema, at the post office On Thời gian: Chỉ 1 ngày On July 1, on Sunday,... Nơi chốn: tiếp xúc, nằm trên bề mặt On the ceiling, on the wall, on the table,.... In Thời gian: dài hơn ngày hoặc ngắn hơn ngày( buổi, tháng, năm, mùa, thế kỉ,...) In July, in the evening, in 10 minutes,.... Nơi chốn: trong 1 không gian kín Trong 1 địa điểm lớn như thành phố, đất nước In the room, in the drawer, in the building,... In New York, in China,... for Chỉ 1 khoảng thời gian ( từ quá khứ đến hiện tại The survey conducted lasted for 3 weeks in Chỉ 1 khoảng thời gian trong tương lai (sau…) I will be at home in 3 minutes within Thời gian: Trong vòng, không vượt quá 1 khoảng thời gian nào đó It is imperative that the company lower its expenses within a month Khoảng cách: Trong vòng, không vượt quá 1 khoảng nào đó Stay within 3 kilometes Keep the boy within the room until 6p.m Throughout Thời gian: xuyên suốt từ khi bắt đầu đến cuối 1 khoảng thời gian nào đó There is a 20% chance of heavy rain throughout the day Nơi chốn: trên khắp từ điểm bắt đầu đến cuối 1 nơi nào đó Throughout the world, throughout the province From...to Thời gian: từ khi nào đến khi nào From 7a.m to 7p.m Nơi chốn: từ đâu đến đâu From the school to the post office By Thời gian: trước hay muộn nhất cho đến thời điểm nào đó (complete, finish, submit) Finish by tomorrow Nơi chốn: bên cạnh By the window Phương tiện, cách thức = through= with By car, by hand, by fax Through internet Without Màkhông có She went out without any money 1 số giới từ khác hay xuất hiện trong toeic Between (giữa 2 người, vật) Among (giữa 3 người, 1 nhóm trở lên) Come/ go into effect: có hiệu lực Rely/depend on: phụ thuộc vào In accordance with: để phù hợp với Behind schedule/ on schedule: chậm tiến độ, đúng tiến độ Be under way : đang được tiến hành Prior to: trước= before Apply for/ apply to: nộp đơn xin việc/ áp cái gì vào cái gì Come to an end: kết thúc, chấm dứt According to: theo như In addition to= besides: thêm vào, ngoài ra Concentrate on/ focus on: tập trung vào Interfere with: can thiệp, xen vào On behalf of: thay mặt cho In need of: cần Get through: hoàn thành, làm trọn Provide sb with st= offer/ give sb st Prevent/ prohibit/ discourage A from B: ngăn cản ai làm gì Comply with= abide by= adhere to: tuân thủ theo Demand for: nhu cầu về … By means of: bằng cách Barring any further delays: Trừ phi có trì hoãn thêm Questions concerning/ regarding the report: Câu hỏi có liên quan đến bản báo cáo Following: theo sau Including: bao gồm Excluding: ngoại trừ Decrease/ increase/ rise in oil prices: tăng, giảm về cái gì Decrease/ increase by 20%: tăng, giảm bao nhiêu Decrease/ increase to 90%: tăng giảm tới mức… In celebration of: để kỉ niệm At no cost/ at no charge/ free of charge : miễn phí On one’s way to: trên đường tới… Under warranty: đang được bảo hành Upon request: khi có yêu cầu Above one’s expectation: trên cả mong đợi In excess of vượt quá At the latest: muộn nhất No later than: không muộn hơn In writing: bằng văn bản Be noted for/ be famous for/ be known for: nổi tiếng về"
+            }
+          ],
+          "correctAnswer": ""
+        }
+      ]
+    }
+  ],
+  "theoryCount": 2,
+  "exerciseSetCount": 3,
+  "totalQuestions": 76
+}

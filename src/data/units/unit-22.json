@@ -1,0 +1,1589 @@
+{
+  "id": "unit-22",
+  "lessonNumber": 22,
+  "title": "LESSON 22 – GIỚI THIỆU PART 4 VÀ LUYỆN TẬP",
+  "shortTitle": "Part 4: Bài nói ngắn (Track 82–83 · 60 câu)",
+  "skill": "listening",
+  "part": "Part 4",
+  "pageRange": "297–308",
+  "description": "Cấu trúc TOEIC Listening Part 4 (30 câu / 10 bài nói ngắn Q71–100), phân tích ví dụ mẫu và luyện 2 đề ETS Actual Test (Track 82–83).",
+  "tracks": [
+    82,
+    83
+  ],
+  "theory": [
+    {
+      "id": "u22-th-1",
+      "title": "I. Cấu trúc & Các chủ đề quen thuộc của Part 4",
+      "badge": "Lý thuyết",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Part 4 chiếm 30/100 câu phần Listening (Q71–100), gồm 10 bài nói ngắn do 1 người độc thoại (3 câu hỏi/bài). Đây là phần cuối cùng của bài thi Nghe, đòi hỏi tập trung cao độ."
+        },
+        {
+          "type": "list",
+          "heading": "Các dạng bài nói xuất hiện thường xuyên",
+          "items": [
+            "Recorded / Telephone messages (Tin nhắn thoại để lại cho đồng nghiệp/khách hàng).",
+            "Public announcements (Thông báo tại sân bay, siêu thị, công ty, sự kiện).",
+            "Advertisements / Radio broadcasts (Quảng cáo, bản tin giao thông/thời tiết).",
+            "Tour guides / Excerpts from meetings / Talks (Hướng dẫn tham quan, phát biểu hội nghị)."
+          ]
+        },
+        {
+          "type": "tip",
+          "heading": "Quy luật vị trí thông tin trong Part 4",
+          "items": [
+            "Câu 1 (Ai nói / Chủ đề / Địa điểm) -> nằm ngay 1–2 câu mở đầu bài nói.",
+            "Câu 2 (Chi tiết / Lý do / Bảng biểu) -> nằm ở thân bài.",
+            "Câu 3 (Yêu cầu người nghe làm gì tiếp theo) -> nằm ở 1–2 câu kết bài ('Please...', 'Be sure to...', 'Visit our Web site...')."
+          ]
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "u22-exam",
+      "title": "I. Examination — Phân tích bài mẫu Part 4 (Q71–73)",
+      "subtitle": "3 câu mẫu có đáp án & transcript đầy đủ",
+      "kind": "part4",
+      "questions": [
+        {
+          "id": "u22-exam-q71-1",
+          "number": 71,
+          "prompt": "Why will the speaker be late for work?",
+          "options": [
+            {
+              "label": "A",
+              "text": "His car has broken down"
+            },
+            {
+              "label": "B",
+              "text": "He is waiting for a repairperson"
+            },
+            {
+              "label": "C",
+              "text": "He has a medical appointment"
+            },
+            {
+              "label": "D",
+              "text": "His train has been delayed"
+            }
+          ],
+          "correctAnswer": "B",
+          "transcript": "Hi, Robin, it's John. I'm calling to let you know that I'll be a little late getting to the office today. My water heater suddenly stopped working, so I called a repairperson to come and fix it. I'm waiting for him to get here. Unfortunately this means I'll miss the 9:30 meeting... Could you distribute the documents?"
+        },
+        {
+          "id": "u22-exam-q72-2",
+          "number": 72,
+          "prompt": "What is the speaker scheduled to do at 9:30?",
+          "options": [
+            {
+              "label": "A",
+              "text": "Open a store"
+            },
+            {
+              "label": "B",
+              "text": "Train new staff"
+            },
+            {
+              "label": "C",
+              "text": "Make a delivery"
+            },
+            {
+              "label": "D",
+              "text": "Attend a meeting"
+            }
+          ],
+          "correctAnswer": "D",
+          "transcript": "Hi, Robin, it's John. I'm calling to let you know that I'll be a little late getting to the office today. My water heater suddenly stopped working, so I called a repairperson to come and fix it. I'm waiting for him to get here. Unfortunately this means I'll miss the 9:30 meeting... Could you distribute the documents?"
+        },
+        {
+          "id": "u22-exam-q73-3",
+          "number": 73,
+          "prompt": "What does the speaker ask the listener to do?",
+          "options": [
+            {
+              "label": "A",
+              "text": "Distribute some documents"
+            },
+            {
+              "label": "B",
+              "text": "Type a report"
+            },
+            {
+              "label": "C",
+              "text": "Provide driving directions"
+            },
+            {
+              "label": "D",
+              "text": "Buy some supplies Hi, Robin, it’s John. I’m call ing to let you know that I’ll be a little late getting to the office today. My water heater suddenly stopped working, so I called a repairperson to come and fix it . I’m waiting for him to get here . Unfortunately this means I won’t be able to attend the sal es meeting at nine thirty. There are copies of the meeting agenda on my desk – could you hand them out at the meeting? Thanks so much."
+            }
+          ],
+          "correctAnswer": "A",
+          "transcript": "Hi, Robin, it's John. I'm calling to let you know that I'll be a little late getting to the office today. My water heater suddenly stopped working, so I called a repairperson to come and fix it. I'm waiting for him to get here. Unfortunately this means I'll miss the 9:30 meeting... Could you distribute the documents?"
+        }
+      ]
+    },
+    {
+      "id": "u22-t1",
+      "title": "ETS Actual Test 1 — Part 4 (Track 82 · Q71–100)",
+      "subtitle": "29 câu (10 bài nói ngắn)",
+      "kind": "part4",
+      "track": 82,
+      "questions": [
+        {
+          "id": "u22-t1-q71-1",
+          "number": 71,
+          "prompt": "What type of service does the speaker provide?",
+          "options": [
+            {
+              "label": "A",
+              "text": "Food preparation"
+            },
+            {
+              "label": "B",
+              "text": "Cooking lessons"
+            },
+            {
+              "label": "C",
+              "text": "Grocery delivery"
+            },
+            {
+              "label": "D",
+              "text": "Nutritional counseling"
+            }
+          ],
+          "correctAnswer": "",
+          "groupLabel": "Bài nói 1 (Q71–73)"
+        },
+        {
+          "id": "u22-t1-q72-2",
+          "number": 72,
+          "prompt": "What information does the speaker need from the listener?",
+          "options": [
+            {
+              "label": "A",
+              "text": "The time of a lunch"
+            },
+            {
+              "label": "B",
+              "text": "The location for a delivery"
+            },
+            {
+              "label": "C",
+              "text": "The size of an order"
+            },
+            {
+              "label": "D",
+              "text": "The theme of a banquet"
+            }
+          ],
+          "correctAnswer": ""
+        },
+        {
+          "id": "u22-t1-q73-3",
+          "number": 73,
+          "prompt": "When should the listener return the call?",
+          "options": [
+            {
+              "label": "A",
+              "text": "Later today"
+            },
+            {
+              "label": "B",
+              "text": "Tomorrow"
+            },
+            {
+              "label": "C",
+              "text": "Next week"
+            },
+            {
+              "label": "D",
+              "text": "In one month"
+            }
+          ],
+          "correctAnswer": ""
+        },
+        {
+          "id": "u22-t1-q74-4",
+          "number": 74,
+          "prompt": "Why is the listener going overseas?",
+          "options": [
+            {
+              "label": "A",
+              "text": "To attend a sales conference"
+            },
+            {
+              "label": "B",
+              "text": "To manage an office"
+            },
+            {
+              "label": "C",
+              "text": "To meet some clients"
+            },
+            {
+              "label": "D",
+              "text": "To go on a tour"
+            }
+          ],
+          "correctAnswer": "",
+          "groupLabel": "Bài nói 2 (Q74–76)"
+        },
+        {
+          "id": "u22-t1-q75-5",
+          "number": 75,
+          "prompt": "What does the speaker plan to do first?",
+          "options": [
+            {
+              "label": "A",
+              "text": "Organize a business dinner"
+            },
+            {
+              "label": "B",
+              "text": "Reserve airline seats"
+            },
+            {
+              "label": "C",
+              "text": "Purchase some merchandise"
+            },
+            {
+              "label": "D",
+              "text": "Contact a moving company"
+            }
+          ],
+          "correctAnswer": ""
+        },
+        {
+          "id": "u22-t1-q76-6",
+          "number": 76,
+          "prompt": "What does the speaker have to confirm?",
+          "options": [
+            {
+              "label": "A",
+              "text": "Travel dates"
+            },
+            {
+              "label": "B",
+              "text": "Account information"
+            },
+            {
+              "label": "C",
+              "text": "A passport number"
+            },
+            {
+              "label": "D",
+              "text": "Vaccination requirements"
+            }
+          ],
+          "correctAnswer": ""
+        },
+        {
+          "id": "u22-t1-q77-7",
+          "number": 77,
+          "prompt": "What is the main purpose of the event?",
+          "options": [
+            {
+              "label": "A",
+              "text": "To celebrate successful sales"
+            },
+            {
+              "label": "B",
+              "text": "To exhibit course projects"
+            },
+            {
+              "label": "C",
+              "text": "To advertise a clothing store"
+            },
+            {
+              "label": "D",
+              "text": "To recruit new teachers"
+            }
+          ],
+          "correctAnswer": "",
+          "groupLabel": "Bài nói 3 (Q77–79)"
+        },
+        {
+          "id": "u22-t1-q78-8",
+          "number": 78,
+          "prompt": "According to the speaker, what can be found In the leaflet?",
+          "options": [
+            {
+              "label": "A",
+              "text": "Dates of future shows"
+            },
+            {
+              "label": "B",
+              "text": "Names of event organizers"
+            },
+            {
+              "label": "C",
+              "text": "Information about materials"
+            },
+            {
+              "label": "D",
+              "text": "Instructions for enrollment"
+            }
+          ],
+          "correctAnswer": ""
+        },
+        {
+          "id": "u22-t1-q79-9",
+          "number": 79,
+          "prompt": "What is scheduled to happen at the end of the event?",
+          "options": [
+            {
+              "label": "A",
+              "text": "A celebrity will appear on stage."
+            },
+            {
+              "label": "B",
+              "text": "Some creations will be sold at auction."
+            },
+            {
+              "label": "C",
+              "text": "A reception will be held in a different room."
+            },
+            {
+              "label": "D",
+              "text": "Students will answer questions about their work."
+            }
+          ],
+          "correctAnswer": ""
+        },
+        {
+          "id": "u22-t1-q80-10",
+          "number": 80,
+          "prompt": "What is the purpose of the announcement?",
+          "options": [
+            {
+              "label": "A",
+              "text": "To review a budget proposal"
+            },
+            {
+              "label": "B",
+              "text": "To discuss an upcoming merger"
+            },
+            {
+              "label": "C",
+              "text": "To explain some survey results"
+            },
+            {
+              "label": "D",
+              "text": "To introduce new staff members What does the woman mean when she says, “And why wouldn’t we”? (A) She supports a decision. (B) She hopes to relocate (C) She wants listeners to share their opinions. (D) She feels concerned about a shipment."
+            }
+          ],
+          "correctAnswer": "",
+          "groupLabel": "Bài nói 4 (Q80–82)"
+        },
+        {
+          "id": "u22-t1-q82-11",
+          "number": 82,
+          "prompt": "What does the woman ask listeners to do?",
+          "options": [
+            {
+              "label": "A",
+              "text": "Attend a training"
+            },
+            {
+              "label": "B",
+              "text": "Sign some paperwork"
+            },
+            {
+              "label": "C",
+              "text": "Gather a list of questions"
+            },
+            {
+              "label": "D",
+              "text": "Review some information online"
+            }
+          ],
+          "correctAnswer": ""
+        },
+        {
+          "id": "u22-t1-q83-12",
+          "number": 83,
+          "prompt": "What does Hamson College specialize in?",
+          "options": [
+            {
+              "label": "A",
+              "text": "Teacher training"
+            },
+            {
+              "label": "B",
+              "text": "Industrial design"
+            },
+            {
+              "label": "C",
+              "text": "Computer programming"
+            },
+            {
+              "label": "D",
+              "text": "Business management"
+            }
+          ],
+          "correctAnswer": ""
+        },
+        {
+          "id": "u22-t1-q84-13",
+          "number": 84,
+          "prompt": ". According to the advertisement, what do students like about Hamson College?",
+          "options": [
+            {
+              "label": "A",
+              "text": "The quality of the instruction"
+            },
+            {
+              "label": "B",
+              "text": "The flexible scheduling"
+            },
+            {
+              "label": "C",
+              "text": "The low tuition costs"
+            },
+            {
+              "label": "D",
+              "text": "The work experience opportunities"
+            }
+          ],
+          "correctAnswer": "",
+          "groupLabel": "Bài nói 5 (Q84–86)"
+        },
+        {
+          "id": "u22-t1-q85-14",
+          "number": 85,
+          "prompt": ". What will happen on August 17?",
+          "options": [
+            {
+              "label": "A",
+              "text": "A reading group will meet."
+            },
+            {
+              "label": "B",
+              "text": "Students will graduate."
+            },
+            {
+              "label": "C",
+              "text": "An information session will be held."
+            },
+            {
+              "label": "D",
+              "text": "The registration period will end."
+            }
+          ],
+          "correctAnswer": ""
+        },
+        {
+          "id": "u22-t1-q86-15",
+          "number": 86,
+          "prompt": "Why is the woman calling?",
+          "options": [
+            {
+              "label": "A",
+              "text": "To express her gratitude"
+            },
+            {
+              "label": "B",
+              "text": "To ask for a favor"
+            },
+            {
+              "label": "C",
+              "text": "To discuss an assignment"
+            },
+            {
+              "label": "D",
+              "text": "To report some good news"
+            }
+          ],
+          "correctAnswer": ""
+        },
+        {
+          "id": "u22-t1-q87-16",
+          "number": 87,
+          "prompt": "What does the woman imply when she says, “You have got to tell me where you found the recipe”?",
+          "options": [
+            {
+              "label": "A",
+              "text": "She wonders if some ingredients are local."
+            },
+            {
+              "label": "B",
+              "text": "She would like to make the dish herself."
+            },
+            {
+              "label": "C",
+              "text": "She needs a restaurant recommendation."
+            },
+            {
+              "label": "D",
+              "text": "She cannot find a recipe in a cookbook."
+            }
+          ],
+          "correctAnswer": "",
+          "groupLabel": "Bài nói 6 (Q87–89)"
+        },
+        {
+          "id": "u22-t1-q88-17",
+          "number": 88,
+          "prompt": "Why is the woman looking forward to Monday?",
+          "options": [
+            {
+              "label": "A",
+              "text": "She is going to see a play."
+            },
+            {
+              "label": "B",
+              "text": "She is taking a friend to lunch."
+            },
+            {
+              "label": "C",
+              "text": "Some results will be available."
+            },
+            {
+              "label": "D",
+              "text": "A new project will start."
+            }
+          ],
+          "correctAnswer": ""
+        },
+        {
+          "id": "u22-t1-q89-18",
+          "number": 89,
+          "prompt": "what is happening today?",
+          "options": [
+            {
+              "label": "A",
+              "text": "An ad campaign is being launched."
+            },
+            {
+              "label": "B",
+              "text": "A store is opening a new branch."
+            },
+            {
+              "label": "C",
+              "text": "A product is being released in stores."
+            },
+            {
+              "label": "D",
+              "text": "A clearance sale is beginning."
+            }
+          ],
+          "correctAnswer": ""
+        },
+        {
+          "id": "u22-t1-q90-19",
+          "number": 90,
+          "prompt": "What does the speaker mean when he says. \"From the look of it, you’d think they were giving the phones away\"?",
+          "options": [
+            {
+              "label": "A",
+              "text": "The store advertising is misleading."
+            },
+            {
+              "label": "B",
+              "text": "Some products are no longer in stock."
+            },
+            {
+              "label": "C",
+              "text": "There are a lot of customers waiting at the store."
+            },
+            {
+              "label": "D",
+              "text": "There are many good bargains at the store."
+            }
+          ],
+          "correctAnswer": "",
+          "groupLabel": "Bài nói 7 (Q90–92)"
+        },
+        {
+          "id": "u22-t1-q91-20",
+          "number": 91,
+          "prompt": "According to the speaker, what feature of the Aria 7D is most attractive?",
+          "options": [
+            {
+              "label": "A",
+              "text": "Its water resistance"
+            },
+            {
+              "label": "B",
+              "text": "Its affordable price"
+            },
+            {
+              "label": "C",
+              "text": "Its colorful patterns"
+            },
+            {
+              "label": "D",
+              "text": "Its slim design"
+            }
+          ],
+          "correctAnswer": ""
+        },
+        {
+          "id": "u22-t1-q92-21",
+          "number": 92,
+          "prompt": "What does the speaker want to focus on this year?",
+          "options": [
+            {
+              "label": "A",
+              "text": "Increasing staff numbers"
+            },
+            {
+              "label": "B",
+              "text": "Targeting smaller businesses"
+            },
+            {
+              "label": "C",
+              "text": "Reducing operating costs"
+            },
+            {
+              "label": "D",
+              "text": "Attracting new clients"
+            }
+          ],
+          "correctAnswer": ""
+        },
+        {
+          "id": "u22-t1-q93-22",
+          "number": 93,
+          "prompt": "What does the speaker request help with?",
+          "options": [
+            {
+              "label": "A",
+              "text": "Greeting clients"
+            },
+            {
+              "label": "B",
+              "text": "Collecting payments"
+            },
+            {
+              "label": "C",
+              "text": "Gathering data"
+            },
+            {
+              "label": "D",
+              "text": "Locating résumés"
+            }
+          ],
+          "correctAnswer": "",
+          "groupLabel": "Bài nói 8 (Q93–95)"
+        },
+        {
+          "id": "u22-t1-q94-23",
+          "number": 94,
+          "prompt": "What will the listeners receive by e-mail?",
+          "options": [
+            {
+              "label": "A",
+              "text": "A work schedule"
+            },
+            {
+              "label": "B",
+              "text": "A confirmation number"
+            },
+            {
+              "label": "C",
+              "text": "A sample report"
+            },
+            {
+              "label": "D",
+              "text": "An employee roster"
+            }
+          ],
+          "correctAnswer": ""
+        },
+        {
+          "id": "u22-t1-q95-24",
+          "number": 95,
+          "prompt": "Who most likely are the listeners?",
+          "options": [
+            {
+              "label": "A",
+              "text": "Maintenance workers"
+            },
+            {
+              "label": "B",
+              "text": "Bus drivers"
+            },
+            {
+              "label": "C",
+              "text": "Tourists"
+            },
+            {
+              "label": "D",
+              "text": "Park rangers"
+            }
+          ],
+          "correctAnswer": "",
+          "image": "/images/p301_img1.jpg"
+        },
+        {
+          "id": "u22-t1-q96-25",
+          "number": 96,
+          "prompt": "Look at the graphic. Where will the listeners be unable to go today?",
+          "options": [
+            {
+              "label": "A",
+              "text": "The North Lake"
+            },
+            {
+              "label": "B",
+              "text": "The Picnic Area"
+            },
+            {
+              "label": "C",
+              "text": "The Butterfly Garden"
+            },
+            {
+              "label": "D",
+              "text": "The Visitor Center"
+            }
+          ],
+          "correctAnswer": "",
+          "groupLabel": "Bài nói 9 (Q96–98)"
+        },
+        {
+          "id": "u22-t1-q97-26",
+          "number": 97,
+          "prompt": "What does the woman encourage the listeners to do?",
+          "options": [
+            {
+              "label": "A",
+              "text": "Bring a map"
+            },
+            {
+              "label": "B",
+              "text": "Check the weather forecast"
+            },
+            {
+              "label": "C",
+              "text": "Store their belongings"
+            },
+            {
+              "label": "D",
+              "text": "Use sun protection"
+            }
+          ],
+          "correctAnswer": ""
+        },
+        {
+          "id": "u22-t1-q98-27",
+          "number": 98,
+          "prompt": "Look at the graphic. Which department filled out the order form?",
+          "options": [
+            {
+              "label": "A",
+              "text": "Maintenance"
+            },
+            {
+              "label": "B",
+              "text": "Accounting"
+            },
+            {
+              "label": "C",
+              "text": "Human Resources (U) Public Relations"
+            }
+          ],
+          "correctAnswer": "",
+          "image": "/images/p301_img2.jpg"
+        },
+        {
+          "id": "u22-t1-q99-28",
+          "number": 99,
+          "prompt": "What does the speaker anticipate may happen?",
+          "options": [
+            {
+              "label": "A",
+              "text": "A project may not be completed on time."
+            },
+            {
+              "label": "B",
+              "text": "Some measurements may be incorrect."
+            },
+            {
+              "label": "C",
+              "text": "An order may be too small."
+            },
+            {
+              "label": "D",
+              "text": "There may not be enough available items."
+            }
+          ],
+          "correctAnswer": "",
+          "groupLabel": "Bài nói 10 (Q99–101)"
+        },
+        {
+          "id": "u22-t1-q100-29",
+          "number": 100,
+          "prompt": "What is the listener asked to do if she finds an error?",
+          "options": [
+            {
+              "label": "A",
+              "text": "Contact her manager"
+            },
+            {
+              "label": "B",
+              "text": "Submit a form"
+            },
+            {
+              "label": "C",
+              "text": "Make a correction"
+            },
+            {
+              "label": "D",
+              "text": "Keep a record BÀI TẬP VỀ NHÀ :NGHE – ĐIỀN CÁC ĐOẠN VĂN TRÊN"
+            }
+          ],
+          "correctAnswer": ""
+        }
+      ]
+    },
+    {
+      "id": "u22-t2",
+      "title": "ETS Actual Test 2 — Part 4 (Track 83 · Q71–100)",
+      "subtitle": "30 câu (10 bài nói ngắn)",
+      "kind": "part4",
+      "track": 83,
+      "questions": [
+        {
+          "id": "u22-t2-q71-1",
+          "number": 71,
+          "prompt": "What does the speaker's business sell?",
+          "options": [
+            {
+              "label": "A",
+              "text": "Furniture"
+            },
+            {
+              "label": "B",
+              "text": "Automobiles"
+            },
+            {
+              "label": "C",
+              "text": "Factory equipment"
+            },
+            {
+              "label": "D",
+              "text": "Real estate"
+            }
+          ],
+          "correctAnswer": "",
+          "groupLabel": "Bài nói 1 (Q71–73)"
+        },
+        {
+          "id": "u22-t2-q72-2",
+          "number": 72,
+          "prompt": "What information does the speaker request?",
+          "options": [
+            {
+              "label": "A",
+              "text": "An order number"
+            },
+            {
+              "label": "B",
+              "text": "A launch date"
+            },
+            {
+              "label": "C",
+              "text": "An inventory"
+            },
+            {
+              "label": "D",
+              "text": "An address"
+            }
+          ],
+          "correctAnswer": ""
+        },
+        {
+          "id": "u22-t2-q73-3",
+          "number": 73,
+          "prompt": "What is scheduled to happen tomorrow?",
+          "options": [
+            {
+              "label": "A",
+              "text": "A new store location will open."
+            },
+            {
+              "label": "B",
+              "text": "A factory will resume production."
+            },
+            {
+              "label": "C",
+              "text": "A truck will make deliveries."
+            },
+            {
+              "label": "D",
+              "text": "A sales promotion will begin."
+            }
+          ],
+          "correctAnswer": ""
+        },
+        {
+          "id": "u22-t2-q74-4",
+          "number": 74,
+          "prompt": "Where does the speaker most likely work?",
+          "options": [
+            {
+              "label": "A",
+              "text": "At a laboratory"
+            },
+            {
+              "label": "B",
+              "text": "At a university"
+            },
+            {
+              "label": "C",
+              "text": "At a pharmacy"
+            },
+            {
+              "label": "D",
+              "text": "At a clothing shop"
+            }
+          ],
+          "correctAnswer": "",
+          "groupLabel": "Bài nói 2 (Q74–76)"
+        },
+        {
+          "id": "u22-t2-q75-5",
+          "number": 75,
+          "prompt": "What problem does the speaker mention?",
+          "options": [
+            {
+              "label": "A",
+              "text": "A product is not available."
+            },
+            {
+              "label": "B",
+              "text": "A clinic is understaffed."
+            },
+            {
+              "label": "C",
+              "text": "An Appointment must be canceled."
+            },
+            {
+              "label": "D",
+              "text": "A store is closing early."
+            }
+          ],
+          "correctAnswer": ""
+        },
+        {
+          "id": "u22-t2-q76-6",
+          "number": 76,
+          "prompt": "What is the listener instructed to do?",
+          "options": [
+            {
+              "label": "A",
+              "text": "Bring some identification"
+            },
+            {
+              "label": "B",
+              "text": "Go to the front desk"
+            },
+            {
+              "label": "C",
+              "text": "Return a telephone call"
+            },
+            {
+              "label": "D",
+              "text": "Reschedule a delivery"
+            }
+          ],
+          "correctAnswer": ""
+        },
+        {
+          "id": "u22-t2-q77-7",
+          "number": 77,
+          "prompt": "What type of event is being announced?",
+          "options": [
+            {
+              "label": "A",
+              "text": "A tour of local gardens"
+            },
+            {
+              "label": "B",
+              "text": "A visit to a famous park"
+            },
+            {
+              "label": "C",
+              "text": "A reception for club members"
+            },
+            {
+              "label": "D",
+              "text": "A sale of home decorations"
+            }
+          ],
+          "correctAnswer": "",
+          "groupLabel": "Bài nói 3 (Q77–79)"
+        },
+        {
+          "id": "u22-t2-q78-8",
+          "number": 78,
+          "prompt": "Why should listeners visit a Web site?",
+          "options": [
+            {
+              "label": "A",
+              "text": "To view some photographs"
+            },
+            {
+              "label": "B",
+              "text": "To download a hrnnhiim"
+            },
+            {
+              "label": "C",
+              "text": "To purchase a ticket"
+            },
+            {
+              "label": "D",
+              "text": "To join an organization"
+            }
+          ],
+          "correctAnswer": ""
+        },
+        {
+          "id": "u22-t2-q79-9",
+          "number": 79,
+          "prompt": "According to the speaker, why is money being raised?",
+          "options": [
+            {
+              "label": "A",
+              "text": "To preserve historic homes"
+            },
+            {
+              "label": "B",
+              "text": "To repair a fountain"
+            },
+            {
+              "label": "C",
+              "text": "To create a new park"
+            },
+            {
+              "label": "D",
+              "text": "To build a bridge"
+            }
+          ],
+          "correctAnswer": ""
+        },
+        {
+          "id": "u22-t2-q80-10",
+          "number": 80,
+          "prompt": "Where does the speaker work?",
+          "options": [
+            {
+              "label": "A",
+              "text": "At a farm"
+            },
+            {
+              "label": "B",
+              "text": "At a market"
+            },
+            {
+              "label": "C",
+              "text": "At a restaurant"
+            },
+            {
+              "label": "D",
+              "text": "At a shipping company"
+            }
+          ],
+          "correctAnswer": "",
+          "groupLabel": "Bài nói 4 (Q80–82)"
+        },
+        {
+          "id": "u22-t2-q81-11",
+          "number": 81,
+          "prompt": "What problem does the speaker describe?",
+          "options": [
+            {
+              "label": "A",
+              "text": "A staff member is not at work."
+            },
+            {
+              "label": "B",
+              "text": "Extra items were delivered."
+            },
+            {
+              "label": "C",
+              "text": "A business is closed."
+            },
+            {
+              "label": "D",
+              "text": "A special event has been canceled."
+            }
+          ],
+          "correctAnswer": ""
+        },
+        {
+          "id": "u22-t2-q82-12",
+          "number": 82,
+          "prompt": "What does the woman mean when she says. “I need to finish the kitchen inventory this morning\"?",
+          "options": [
+            {
+              "label": "A",
+              "text": "She does not have enough ingredients."
+            },
+            {
+              "label": "B",
+              "text": "Nobody has offered to help her."
+            },
+            {
+              "label": "C",
+              "text": "She would like a response soon."
+            },
+            {
+              "label": "D",
+              "text": "A special event will take place this afternoon."
+            }
+          ],
+          "correctAnswer": ""
+        },
+        {
+          "id": "u22-t2-q83-13",
+          "number": 83,
+          "prompt": "What is the purpose of the talk?",
+          "options": [
+            {
+              "label": "A",
+              "text": "To introduce a speaker"
+            },
+            {
+              "label": "B",
+              "text": "To promote a product"
+            },
+            {
+              "label": "C",
+              "text": "To announce an award"
+            },
+            {
+              "label": "D",
+              "text": "To describe a trip"
+            }
+          ],
+          "correctAnswer": "",
+          "groupLabel": "Bài nói 5 (Q83–85)"
+        },
+        {
+          "id": "u22-t2-q84-14",
+          "number": 84,
+          "prompt": "What field does Joan McLane most likely work in?",
+          "options": [
+            {
+              "label": "A",
+              "text": "Economics"
+            },
+            {
+              "label": "B",
+              "text": "Transportation"
+            },
+            {
+              "label": "C",
+              "text": "Publishing"
+            },
+            {
+              "label": "D",
+              "text": "Medicine"
+            }
+          ],
+          "correctAnswer": ""
+        },
+        {
+          "id": "u22-t2-q85-15",
+          "number": 85,
+          "prompt": "What has Joan McLane recently done?",
+          "options": [
+            {
+              "label": "A",
+              "text": "Edited a book"
+            },
+            {
+              "label": "B",
+              "text": "Advised a company"
+            },
+            {
+              "label": "C",
+              "text": "Conducted an experiment"
+            },
+            {
+              "label": "D",
+              "text": "Started an organization"
+            }
+          ],
+          "correctAnswer": ""
+        },
+        {
+          "id": "u22-t2-q86-16",
+          "number": 86,
+          "prompt": "What is the main purpose of the broadcast?",
+          "options": [
+            {
+              "label": "A",
+              "text": "To describe a membership offer"
+            },
+            {
+              "label": "B",
+              "text": "To announce a hospital opening"
+            },
+            {
+              "label": "C",
+              "text": "To introduce some exercise classes"
+            },
+            {
+              "label": "D",
+              "text": "To congratulate medical staff"
+            }
+          ],
+          "correctAnswer": "",
+          "groupLabel": "Bài nói 6 (Q86–88)"
+        },
+        {
+          "id": "u22-t2-q87-17",
+          "number": 87,
+          "prompt": "What addition is planned?",
+          "options": [
+            {
+              "label": "A",
+              "text": "A children's playroom"
+            },
+            {
+              "label": "B",
+              "text": "A fitness center"
+            },
+            {
+              "label": "C",
+              "text": "Extra office space"
+            },
+            {
+              "label": "D",
+              "text": "Employee lounges"
+            }
+          ],
+          "correctAnswer": ""
+        },
+        {
+          "id": "u22-t2-q88-18",
+          "number": 88,
+          "prompt": "According to th© spokesperson, what did visitors like?",
+          "options": [
+            {
+              "label": "A",
+              "text": "The new Web site"
+            },
+            {
+              "label": "B",
+              "text": "The extended opening hours"
+            },
+            {
+              "label": "C",
+              "text": "The information desk"
+            },
+            {
+              "label": "D",
+              "text": "The convenient location"
+            }
+          ],
+          "correctAnswer": ""
+        },
+        {
+          "id": "u22-t2-q89-19",
+          "number": 89,
+          "prompt": "Who most likely are the listeners?",
+          "options": [
+            {
+              "label": "A",
+              "text": "Customer service representatives"
+            },
+            {
+              "label": "B",
+              "text": "Software developers"
+            },
+            {
+              "label": "C",
+              "text": "Corporate attorneys"
+            },
+            {
+              "label": "D",
+              "text": "Financial advisers"
+            }
+          ],
+          "correctAnswer": "",
+          "groupLabel": "Bài nói 7 (Q89–91)"
+        },
+        {
+          "id": "u22-t2-q90-20",
+          "number": 90,
+          "prompt": "What does the woman mean when she “Yes, I know that's rot enough\"?",
+          "options": [
+            {
+              "label": "A",
+              "text": "She acknowledges her own mistakes."
+            },
+            {
+              "label": "B",
+              "text": "She is worried about a deadline."
+            },
+            {
+              "label": "C",
+              "text": "Sho wants th© listeners to volunteer."
+            },
+            {
+              "label": "D",
+              "text": "She recognizes the listeners' concerns."
+            }
+          ],
+          "correctAnswer": ""
+        },
+        {
+          "id": "u22-t2-q91-21",
+          "number": 91,
+          "prompt": "What task does the speaker assign to the listeners?",
+          "options": [
+            {
+              "label": "A",
+              "text": "Updating a mailing list"
+            },
+            {
+              "label": "B",
+              "text": "Revising training materials"
+            },
+            {
+              "label": "C",
+              "text": "Mentoring new staff"
+            },
+            {
+              "label": "D",
+              "text": "Learning to use a software program"
+            }
+          ],
+          "correctAnswer": ""
+        },
+        {
+          "id": "u22-t2-q92-22",
+          "number": 92,
+          "prompt": "Why is the store having a sale?",
+          "options": [
+            {
+              "label": "A",
+              "text": "To celebrate ar anniversary"
+            },
+            {
+              "label": "B",
+              "text": "To promote a grand opening"
+            },
+            {
+              "label": "C",
+              "text": "To compete with a nearby store"
+            },
+            {
+              "label": "D",
+              "text": "To introduce new products"
+            }
+          ],
+          "correctAnswer": "",
+          "groupLabel": "Bài nói 8 (Q92–94)",
+          "image": "/images/p307_img1.jpg"
+        },
+        {
+          "id": "u22-t2-q93-23",
+          "number": 93,
+          "prompt": "Look at the graphic. What is the discount on the featured product?",
+          "options": [
+            {
+              "label": "A",
+              "text": "20%"
+            },
+            {
+              "label": "B",
+              "text": "25%"
+            },
+            {
+              "label": "C",
+              "text": "30%"
+            },
+            {
+              "label": "D",
+              "text": "40%"
+            }
+          ],
+          "correctAnswer": ""
+        },
+        {
+          "id": "u22-t2-q94-24",
+          "number": 94,
+          "prompt": "Where is a full list of discounts available?",
+          "options": [
+            {
+              "label": "A",
+              "text": "Near the bakery"
+            },
+            {
+              "label": "B",
+              "text": "In the local newspaper"
+            },
+            {
+              "label": "C",
+              "text": "At the entrance"
+            },
+            {
+              "label": "D",
+              "text": "By each cash register"
+            }
+          ],
+          "correctAnswer": ""
+        },
+        {
+          "id": "u22-t2-q95-25",
+          "number": 95,
+          "prompt": "What does the speaker request that passengers do?",
+          "options": [
+            {
+              "label": "A",
+              "text": "Store their luggage"
+            },
+            {
+              "label": "B",
+              "text": "Turn off their mobile phones"
+            },
+            {
+              "label": "C",
+              "text": "Fasten their seat belts"
+            },
+            {
+              "label": "D",
+              "text": "Double-check their seating assignments"
+            }
+          ],
+          "correctAnswer": "",
+          "groupLabel": "Bài nói 9 (Q95–97)",
+          "image": "/images/p308_img1.jpg"
+        },
+        {
+          "id": "u22-t2-q96-26",
+          "number": 96,
+          "prompt": "Look at the graphic. How much does Internet access cost for the duration of the flight?",
+          "options": [
+            {
+              "label": "A",
+              "text": "$2.00"
+            },
+            {
+              "label": "B",
+              "text": "$5.00"
+            },
+            {
+              "label": "C",
+              "text": "$8.00"
+            },
+            {
+              "label": "D",
+              "text": "$10.00"
+            }
+          ],
+          "correctAnswer": ""
+        },
+        {
+          "id": "u22-t2-q97-27",
+          "number": 97,
+          "prompt": "What does the speaker say flight attendants will do later?",
+          "options": [
+            {
+              "label": "A",
+              "text": "Show a video"
+            },
+            {
+              "label": "B",
+              "text": "Serve beverages"
+            },
+            {
+              "label": "C",
+              "text": "Distribute customs forms"
+            },
+            {
+              "label": "D",
+              "text": "Provide blankets"
+            }
+          ],
+          "correctAnswer": ""
+        },
+        {
+          "id": "u22-t2-q98-28",
+          "number": 98,
+          "prompt": "What industry does the speaker work in?",
+          "options": [
+            {
+              "label": "A",
+              "text": "Game development"
+            },
+            {
+              "label": "B",
+              "text": "Film production"
+            },
+            {
+              "label": "C",
+              "text": "News reporting"
+            },
+            {
+              "label": "D",
+              "text": "Interior design"
+            }
+          ],
+          "correctAnswer": "",
+          "groupLabel": "Bài nói 10 (Q98–100)",
+          "image": "/images/p308_img2.jpg"
+        },
+        {
+          "id": "u22-t2-q99-29",
+          "number": 99,
+          "prompt": "Look at the graphic. What company does the speaker work for?",
+          "options": [
+            {
+              "label": "A",
+              "text": "Sylkview Studios"
+            },
+            {
+              "label": "B",
+              "text": "DTQ and Co."
+            },
+            {
+              "label": "C",
+              "text": "Entertainable"
+            },
+            {
+              "label": "D",
+              "text": "Cube 9"
+            }
+          ],
+          "correctAnswer": ""
+        },
+        {
+          "id": "u22-t2-q100-30",
+          "number": 100,
+          "prompt": "According to the speaker, what will the company do in the next quarter?",
+          "options": [
+            {
+              "label": "A",
+              "text": "Restructure a department"
+            },
+            {
+              "label": "B",
+              "text": "Reduce production costs"
+            },
+            {
+              "label": "C",
+              "text": "Negotiate a contract"
+            },
+            {
+              "label": "D",
+              "text": "Try a different business model"
+            }
+          ],
+          "correctAnswer": ""
+        }
+      ]
+    }
+  ],
+  "theoryCount": 1,
+  "exerciseSetCount": 3,
+  "totalQuestions": 62
+}

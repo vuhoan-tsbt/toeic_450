@@ -1,0 +1,2317 @@
+{
+  "id": "unit-21",
+  "lessonNumber": 21,
+  "title": "LESSON 21 – LUYỆN TẬP GIẢI ĐỀ PART 5 & 6 (BỘ 2)",
+  "shortTitle": "Part 5 & 6: Giải đề ETS 2020 Test 5 & Test 6",
+  "skill": "reading",
+  "part": "Part 5 & 6",
+  "pageRange": "281–296",
+  "description": "Luyện đề Part 5 & Part 6 bộ ETS 2020 Test 5 và Test 6 (92 câu) cùng tổng hợp các cấu trúc giả định & collocations hay gặp.",
+  "tracks": [],
+  "theory": [
+    {
+      "id": "u21-th-1",
+      "title": "Cấu trúc giả định & Collocations tần suất cao trong ETS Test 5–6",
+      "badge": "Từ vựng & Ngữ pháp",
+      "blocks": [
+        {
+          "type": "list",
+          "heading": "Điểm ngữ pháp đắt giá",
+          "items": [
+            "Thức giả định: S1 + request / recommend / suggest / ask / insist + that + S2 + (should) + Vo.",
+            "Cụm danh từ ghép hay thi: warranty certificate (giấy bảo hành), sales associate (nhân viên bán hàng), customer satisfaction (sự hài lòng của khách hàng).",
+            "Cấu trúc so as (not) to + Vo = in order (not) to + Vo (để / để không làm gì).",
+            "Eligible to + Vo / Eligible for + N (đủ điều kiện)."
+          ]
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "u21-t5-p5",
+      "title": "ETS 2020 Test 5 — Part 5 (Q101–130)",
+      "subtitle": "28 câu",
+      "kind": "part5",
+      "questions": [
+        {
+          "id": "u21-t5-p5-q101-1",
+          "number": 101,
+          "prompt": "The custodial staff _____ that we clean our dishes before leaving the kitchen.",
+          "options": [
+            {
+              "label": "A",
+              "text": "requests"
+            },
+            {
+              "label": "B",
+              "text": "behaves"
+            },
+            {
+              "label": "C",
+              "text": "uses"
+            },
+            {
+              "label": "D",
+              "text": "visits"
+            }
+          ],
+          "correctAnswer": "A"
+        },
+        {
+          "id": "u21-t5-p5-q102-2",
+          "number": 102,
+          "prompt": "If customers lose their original warranty _____ they can download a new one from the Web site.",
+          "options": [
+            {
+              "label": "A",
+              "text": "certify"
+            },
+            {
+              "label": "B",
+              "text": "certificate"
+            },
+            {
+              "label": "C",
+              "text": "certifiable"
+            },
+            {
+              "label": "D",
+              "text": "certifiably"
+            }
+          ],
+          "correctAnswer": "B"
+        },
+        {
+          "id": "u21-t5-p5-q103-3",
+          "number": 103,
+          "prompt": "Our Portview branch is located _____ the central business district, between Burnside Avenue and Everett Street.",
+          "options": [
+            {
+              "label": "A",
+              "text": "on"
+            },
+            {
+              "label": "B",
+              "text": "to"
+            },
+            {
+              "label": "C",
+              "text": "for"
+            },
+            {
+              "label": "D",
+              "text": "in"
+            }
+          ],
+          "correctAnswer": "D"
+        },
+        {
+          "id": "u21-t5-p5-q104-4",
+          "number": 104,
+          "prompt": "None of the employees _____ that Mr. Annan planned to retire at the end of the year.",
+          "options": [
+            {
+              "label": "A",
+              "text": "knowingly"
+            },
+            {
+              "label": "B",
+              "text": "known"
+            },
+            {
+              "label": "C",
+              "text": "knew"
+            },
+            {
+              "label": "D",
+              "text": "to know"
+            }
+          ],
+          "correctAnswer": "C"
+        },
+        {
+          "id": "u21-t5-p5-q105-5",
+          "number": 105,
+          "prompt": "Apply to Joneston Stores today so as not to miss _____ chance to join a great sales team",
+          "options": [
+            {
+              "label": "A",
+              "text": "you"
+            },
+            {
+              "label": "B",
+              "text": "your"
+            },
+            {
+              "label": "C",
+              "text": "yours"
+            },
+            {
+              "label": "D",
+              "text": "yourself"
+            }
+          ],
+          "correctAnswer": "B"
+        },
+        {
+          "id": "u21-t5-p5-q106-6",
+          "number": 106,
+          "prompt": "Employees are eligible to receive a _____ salary if they complete a special marketing course.",
+          "options": [
+            {
+              "label": "A",
+              "text": "possible"
+            },
+            {
+              "label": "B",
+              "text": "frequent"
+            },
+            {
+              "label": "C",
+              "text": "closed"
+            },
+            {
+              "label": "D",
+              "text": "higher"
+            }
+          ],
+          "correctAnswer": "D"
+        },
+        {
+          "id": "u21-t5-p5-q107-7",
+          "number": 107,
+          "prompt": "Keeping the Deal, Jan Butler’s latest volume on management style, is her most commercially _____ book to date.",
+          "options": [
+            {
+              "label": "A",
+              "text": "successfully"
+            },
+            {
+              "label": "B",
+              "text": "successful"
+            },
+            {
+              "label": "C",
+              "text": "succeed"
+            }
+          ],
+          "correctAnswer": "B"
+        },
+        {
+          "id": "u21-t5-p5-q108-8",
+          "number": 108,
+          "prompt": "Present this postcard to a sales _____ at any of our stores and receive a £00 gift",
+          "options": [
+            {
+              "label": "A",
+              "text": "accessory"
+            },
+            {
+              "label": "B",
+              "text": "associate"
+            },
+            {
+              "label": "C",
+              "text": "faculty"
+            },
+            {
+              "label": "D",
+              "text": "formula D. success"
+            }
+          ],
+          "correctAnswer": "B"
+        },
+        {
+          "id": "u21-t5-p5-q109-9",
+          "number": 109,
+          "prompt": "Lakeside Shopping Center has undergone _____ renovations in the last decade.",
+          "options": [
+            {
+              "label": "A",
+              "text": "multiple"
+            },
+            {
+              "label": "B",
+              "text": "multiply"
+            },
+            {
+              "label": "C",
+              "text": "multiples"
+            },
+            {
+              "label": "D",
+              "text": "multiplied"
+            }
+          ],
+          "correctAnswer": ""
+        },
+        {
+          "id": "u21-t5-p5-q110-10",
+          "number": 110,
+          "prompt": "There is a mandatory meeting today for everyone involved in managing or recruiting _____-.",
+          "options": [
+            {
+              "label": "A",
+              "text": "staplers"
+            },
+            {
+              "label": "B",
+              "text": "volunteers"
+            },
+            {
+              "label": "C",
+              "text": "devices"
+            },
+            {
+              "label": "D",
+              "text": "headquarters"
+            }
+          ],
+          "correctAnswer": "B"
+        },
+        {
+          "id": "u21-t5-p5-q111-11",
+          "number": 111,
+          "prompt": "The Smeeville bus system will accept only Rove Fare cards _____ May 1 onward.",
+          "options": [
+            {
+              "label": "A",
+              "text": "now"
+            },
+            {
+              "label": "B",
+              "text": "from"
+            },
+            {
+              "label": "C",
+              "text": "while"
+            },
+            {
+              "label": "D",
+              "text": "when"
+            }
+          ],
+          "correctAnswer": "B"
+        },
+        {
+          "id": "u21-t5-p5-q112-12",
+          "number": 112,
+          "prompt": "Relocating for work is _____ a difficult decision, but it can be rewarding.",
+          "options": [
+            {
+              "label": "A",
+              "text": "understandably"
+            },
+            {
+              "label": "B",
+              "text": "understanding"
+            },
+            {
+              "label": "C",
+              "text": "understood"
+            },
+            {
+              "label": "D",
+              "text": "understand"
+            }
+          ],
+          "correctAnswer": "A"
+        },
+        {
+          "id": "u21-t5-p5-q113-13",
+          "number": 113,
+          "prompt": "Last week Parmax Corporation _____ a disagreement with its main competitor concerning patent infringement.",
+          "options": [
+            {
+              "label": "A",
+              "text": "settling"
+            },
+            {
+              "label": "B",
+              "text": "settler"
+            },
+            {
+              "label": "C",
+              "text": "settle"
+            },
+            {
+              "label": "D",
+              "text": "settled"
+            }
+          ],
+          "correctAnswer": "D"
+        },
+        {
+          "id": "u21-t5-p5-q114-14",
+          "number": 114,
+          "prompt": "Khoury Dairy’s upgraded milk-bottling system has _____ increased productivity in the Tallahassee plant.",
+          "options": [
+            {
+              "label": "A",
+              "text": "consistency"
+            },
+            {
+              "label": "B",
+              "text": "consistencies"
+            },
+            {
+              "label": "C",
+              "text": "consistent"
+            },
+            {
+              "label": "D",
+              "text": "consistently"
+            }
+          ],
+          "correctAnswer": "D"
+        },
+        {
+          "id": "u21-t5-p5-q115-15",
+          "number": 115,
+          "prompt": "The Rinka 2000 blender has not received a single _____ in the New Products Web forum.",
+          "options": [
+            {
+              "label": "A",
+              "text": "complained"
+            },
+            {
+              "label": "B",
+              "text": "complaint"
+            },
+            {
+              "label": "C",
+              "text": "complaining"
+            },
+            {
+              "label": "D",
+              "text": "complain"
+            }
+          ],
+          "correctAnswer": "B"
+        },
+        {
+          "id": "u21-t5-p5-q116-16",
+          "number": 116,
+          "prompt": "After raising $45 million last year, Yamamoto Technologies is now _____ Seattle's best-funded companies.",
+          "options": [
+            {
+              "label": "A",
+              "text": "into"
+            },
+            {
+              "label": "B",
+              "text": "over"
+            },
+            {
+              "label": "C",
+              "text": "among"
+            },
+            {
+              "label": "D",
+              "text": "across"
+            }
+          ],
+          "correctAnswer": "C"
+        },
+        {
+          "id": "u21-t5-p5-q117-17",
+          "number": 117,
+          "prompt": "Deangelo's Delights was so popular that the owner opened two _____ bakeries. 118. Chef Octavia Farina took over Fratelli’s Restaurant _____ the previous chef left to",
+          "options": [
+            {
+              "label": "A",
+              "text": "allowable"
+            },
+            {
+              "label": "B",
+              "text": "additional"
+            },
+            {
+              "label": "C",
+              "text": "uninterested"
+            },
+            {
+              "label": "D",
+              "text": "inclusive open a new restaurant. A. unless B. rather than C. as if D. after"
+            }
+          ],
+          "correctAnswer": "B"
+        },
+        {
+          "id": "u21-t5-p5-q119-18",
+          "number": 119,
+          "prompt": "The director of Wingstom Foods commended Ms. Weiss for increasing _____ in the bakery division.",
+          "options": [
+            {
+              "label": "A",
+              "text": "produced"
+            },
+            {
+              "label": "B",
+              "text": "producing"
+            },
+            {
+              "label": "C",
+              "text": "production"
+            },
+            {
+              "label": "D",
+              "text": "productive"
+            }
+          ],
+          "correctAnswer": "C"
+        },
+        {
+          "id": "u21-t5-p5-q120-19",
+          "number": 120,
+          "prompt": "Greg Owens, founder of multi-national Hermes Taxi Service, used to drive a taxi _____.",
+          "options": [
+            {
+              "label": "A",
+              "text": "he"
+            },
+            {
+              "label": "B",
+              "text": "his"
+            },
+            {
+              "label": "C",
+              "text": "himself"
+            },
+            {
+              "label": "D",
+              "text": "his own"
+            }
+          ],
+          "correctAnswer": "C"
+        },
+        {
+          "id": "u21-t5-p5-q121-20",
+          "number": 121,
+          "prompt": "Starlight Theaters is proud to announce record earnings for the third quarter, far exceeding _____ .",
+          "options": [
+            {
+              "label": "A",
+              "text": "adjustments"
+            },
+            {
+              "label": "B",
+              "text": "endorsements"
+            },
+            {
+              "label": "C",
+              "text": "computations"
+            },
+            {
+              "label": "D",
+              "text": "expectations"
+            }
+          ],
+          "correctAnswer": "D"
+        },
+        {
+          "id": "u21-t5-p5-q122-21",
+          "number": 122,
+          "prompt": "Employees can attend one of the many workshops offered, _____ seems most interesting.",
+          "options": [
+            {
+              "label": "A",
+              "text": "whichever"
+            },
+            {
+              "label": "B",
+              "text": "however"
+            },
+            {
+              "label": "C",
+              "text": "everyone"
+            },
+            {
+              "label": "D",
+              "text": "much"
+            }
+          ],
+          "correctAnswer": "A"
+        },
+        {
+          "id": "u21-t5-p5-q123-22",
+          "number": 123,
+          "prompt": "_____ her strong negotiation skills, Marie Russel was made Sanwa, lnc.'s lead sales contact.",
+          "options": [
+            {
+              "label": "A",
+              "text": "Given"
+            },
+            {
+              "label": "B",
+              "text": "Deciding"
+            },
+            {
+              "label": "C",
+              "text": "Finding"
+            },
+            {
+              "label": "D",
+              "text": "Because"
+            }
+          ],
+          "correctAnswer": ""
+        },
+        {
+          "id": "u21-t5-p5-q124-23",
+          "number": 124,
+          "prompt": "A locked suggestion box will allow employees to submit feedback to management _____.",
+          "options": [
+            {
+              "label": "A",
+              "text": "anonymously"
+            },
+            {
+              "label": "B",
+              "text": "approximately"
+            },
+            {
+              "label": "C",
+              "text": "expressly"
+            },
+            {
+              "label": "D",
+              "text": "patiently"
+            }
+          ],
+          "correctAnswer": "A"
+        },
+        {
+          "id": "u21-t5-p5-q125-24",
+          "number": 125,
+          "prompt": "A new strategy is under development to _____ our products more aggressively overseas.",
+          "options": [
+            {
+              "label": "A",
+              "text": "invest 126. _____ on the city’s ongoing revitalization project, Mayor Owen promised that residents would be pleased with the results."
+            },
+            {
+              "label": "B",
+              "text": "compete"
+            },
+            {
+              "label": "C",
+              "text": "participate"
+            },
+            {
+              "label": "D",
+              "text": "market A. Comment B. Comments C. Commented D. Commenting"
+            }
+          ],
+          "correctAnswer": "D"
+        },
+        {
+          "id": "u21-t5-p5-q127-25",
+          "number": 127,
+          "prompt": "_____ , repairs to the plumbing pipes in the Moffett Building will be costly.",
+          "options": [
+            {
+              "label": "A",
+              "text": "Tremendously"
+            },
+            {
+              "label": "B",
+              "text": "Unfortunately"
+            },
+            {
+              "label": "C",
+              "text": "Casually"
+            },
+            {
+              "label": "D",
+              "text": "Enormously"
+            }
+          ],
+          "correctAnswer": "B"
+        },
+        {
+          "id": "u21-t5-p5-q128-26",
+          "number": 128,
+          "prompt": "The CEO’s speech will be recorded in its _____ and made available to employees who could not attend the meeting.",
+          "options": [
+            {
+              "label": "A",
+              "text": "entirety"
+            },
+            {
+              "label": "B",
+              "text": "system"
+            },
+            {
+              "label": "C",
+              "text": "perception"
+            },
+            {
+              "label": "D",
+              "text": "estimation"
+            }
+          ],
+          "correctAnswer": "A"
+        },
+        {
+          "id": "u21-t5-p5-q129-27",
+          "number": 129,
+          "prompt": "Trails on the southeast side of the mountain are often closed _____ because storms tend to occur without warning.",
+          "options": [
+            {
+              "label": "A",
+              "text": "accidentally"
+            },
+            {
+              "label": "B",
+              "text": "coincidentally"
+            },
+            {
+              "label": "C",
+              "text": "steeply"
+            },
+            {
+              "label": "D",
+              "text": "unexpectedly"
+            }
+          ],
+          "correctAnswer": ""
+        },
+        {
+          "id": "u21-t5-p5-q130-28",
+          "number": 130,
+          "prompt": "Please submit your hours _____ any work—related expense reports by Friday.",
+          "options": [
+            {
+              "label": "A",
+              "text": "as well as"
+            },
+            {
+              "label": "B",
+              "text": "above all"
+            },
+            {
+              "label": "C",
+              "text": "in addition"
+            },
+            {
+              "label": "D",
+              "text": "in case that"
+            }
+          ],
+          "correctAnswer": "A"
+        }
+      ]
+    },
+    {
+      "id": "u21-t5-p6",
+      "title": "ETS 2020 Test 5 — Part 6 (Q131–146)",
+      "subtitle": "4 đoạn văn · 16 câu hỏi điền từ",
+      "kind": "part6",
+      "instructions": "Đọc kỹ ngữ cảnh đoạn văn bên trái và chọn đáp án phù hợp cho các câu hỏi bên phải.",
+      "passages": [
+        {
+          "id": "u21-t5-p6-p1",
+          "title": "Đoạn văn 1 (Questions 131–134)",
+          "questionRange": "Q131–134",
+          "content": "Power Outage Scheduled at City Hall \nOn Friday, April 14, the city hall’s electricity is scheduled to be shut down at 7 A.M. and \nrestored at 6 P.M. The building -----(131) for the day. During the power outage, the \nemergency lighting system will be upgraded. -----(132) , all circuit panels will be \nreplaced to bring them into compliance with current safety codes. \n \n--(133)-- exiting city hall offices on Thursday, please disconnect all desktop computers, \nwireless servers, and other computer—related equipment. Furthermore, employees are \nasked to remove any personal contents from the kitchenette. -----(134). Please direct \nquestions or concerns to the director of building maintenance.",
+          "images": []
+        },
+        {
+          "id": "u21-t5-p6-p2",
+          "title": "Đoạn văn 2 (Questions 135–138)",
+          "questionRange": "Q135–138",
+          "content": "To: Annette Schreiber \nFrom: Herbert Peraino, General Manager \nDate: May 5 \nSubject: Private Party \nHello Ms. Schreiber, \nThank you for considering Partyon for your upcoming event. We welcome the \nopportunity to inform you about the areas we have available. \n-----(135). Our patio, for instance, can hold up to 15 people. This space is -----(136) for \nsmall get-togethers. Our lounge area can fit up to 40 people. It is best suited for informal \n-----(137). Then there’s our grand dining room, intended for more formal parties. It offers \naccommodations for up to 60 guests. Moreover, we can -----(138) design either a lunch or \ndinner menu for you according to your specifications. \nIfyou have any further questions, please do not hesitate to contact us. \nSincerely, \nHerbert Peraino",
+          "images": []
+        },
+        {
+          "id": "u21-t5-p6-p3",
+          "title": "Đoạn văn 3 (Questions 139–142)",
+          "questionRange": "Q139–142",
+          "content": "TAYLORSVILLE (October 4)—Mayor Bo Crandell of the town of Taylorsville \nannounced plans for a bicycle—share program this week. Past efforts to encourage the \nuse of bicycles for transportation failed because there were no convenient areas to park \nbicycles downtown. Additionally,cyclists -----(139) to share narrow streets with cars and \ntrucks, raising safety concerns. \n \nWith the new bicycle—share initiative, bicycle stations will be placed -----(140) at eight \nlocations around Taylorsville. One important purpose of the initiative is to ease the \nlimited vehicle parking in the downtown area. “-----(141), I want to encourage local \nresidents to spend more time outdoors and enjoy our beautiful town,” added the mayor at \nthe end of his remarks. -----(142).",
+          "images": []
+        },
+        {
+          "id": "u21-t5-p6-p4",
+          "title": "Đoạn văn 4 (Questions 143–146)",
+          "questionRange": "Q143–146",
+          "content": "To: All employees \nFrom: Alex Muresianu \nDate: 28 June \nSubject: New employee handbook training \nKlokFinancial has recently updated its employee handbook. -----(143). Although the \ninformation concerning benefits and terms of employment remains the same, other \nimportant modifications have been made. This version of the handbook includes new \npolicies concerning e—mail privacy, Internet use, and use of mobile devices. Our travel \nguidelines have also been -----(144). The process for reimbursement after a trip is now \nmuch more efficient. \nAll employees must attend an informational session about the policies. One—hour \nsessions will be held at 10 A.M. on 9 July and 16 July. -----(145), employees will be \nrequired to sign a form acknowledging that they have received, read, and understood the \ninformation contained in the handbook and that they accept the terms. Please arrange \nwith your manager -----(146) one of these sessions. \nAlex Muresianu",
+          "images": []
+        }
+      ],
+      "questions": [
+        {
+          "id": "u21-t5-p6-p1-q131-1",
+          "number": 131,
+          "prompt": "Chọn đáp án phù hợp nhất điền vào chỗ trống (131)",
+          "options": [
+            {
+              "label": "A",
+              "text": "has closed"
+            },
+            {
+              "label": "B",
+              "text": "closing"
+            },
+            {
+              "label": "C",
+              "text": "will close"
+            },
+            {
+              "label": "D",
+              "text": "was closing"
+            }
+          ],
+          "correctAnswer": "C",
+          "passageId": "u21-t5-p6-p1"
+        },
+        {
+          "id": "u21-t5-p6-p1-q132-2",
+          "number": 132,
+          "prompt": "Chọn đáp án phù hợp nhất điền vào chỗ trống (132)",
+          "options": [
+            {
+              "label": "A",
+              "text": "In that case"
+            },
+            {
+              "label": "B",
+              "text": "Regularly"
+            },
+            {
+              "label": "C",
+              "text": "Rather than"
+            },
+            {
+              "label": "D",
+              "text": "Specifically"
+            }
+          ],
+          "correctAnswer": "D",
+          "passageId": "u21-t5-p6-p1"
+        },
+        {
+          "id": "u21-t5-p6-p1-q133-3",
+          "number": 133,
+          "prompt": "Chọn đáp án phù hợp nhất điền vào chỗ trống (133)",
+          "options": [
+            {
+              "label": "A",
+              "text": "Inside"
+            },
+            {
+              "label": "B",
+              "text": "Beyond"
+            },
+            {
+              "label": "C",
+              "text": "Without"
+            },
+            {
+              "label": "D",
+              "text": "Before"
+            }
+          ],
+          "correctAnswer": "D",
+          "passageId": "u21-t5-p6-p1"
+        },
+        {
+          "id": "u21-t5-p6-p1-q134-4",
+          "number": 134,
+          "prompt": "Chọn đáp án phù hợp nhất điền vào chỗ trống (134)",
+          "options": [
+            {
+              "label": "A",
+              "text": "Any items left behind will be discarded."
+            },
+            {
+              "label": "B",
+              "text": "The contents of each refrigerator must be labeled."
+            },
+            {
+              "label": "C",
+              "text": "Employees should report to work as usual"
+            },
+            {
+              "label": "D",
+              "text": "Emergency lighting will allow each department to remain operational."
+            }
+          ],
+          "correctAnswer": "A",
+          "passageId": "u21-t5-p6-p1"
+        },
+        {
+          "id": "u21-t5-p6-p2-q135-1",
+          "number": 135,
+          "prompt": "Chọn đáp án phù hợp nhất điền vào chỗ trống (135)",
+          "options": [
+            {
+              "label": "A",
+              "text": "We offer different settings depending on the size of your party."
+            },
+            {
+              "label": "B",
+              "text": "We are happy to answer any query you have about available dates."
+            },
+            {
+              "label": "C",
+              "text": "We are interested in hearing your opinion about our services."
+            },
+            {
+              "label": "D",
+              "text": "We offer lunch and dinner catering options for various types of events."
+            }
+          ],
+          "correctAnswer": "A",
+          "passageId": "u21-t5-p6-p2"
+        },
+        {
+          "id": "u21-t5-p6-p2-q136-2",
+          "number": 136,
+          "prompt": "Chọn đáp án phù hợp nhất điền vào chỗ trống (136)",
+          "options": [
+            {
+              "label": "A",
+              "text": "worried"
+            },
+            {
+              "label": "B",
+              "text": "exact"
+            },
+            {
+              "label": "C",
+              "text": "ideal"
+            },
+            {
+              "label": "D",
+              "text": "ultimate"
+            }
+          ],
+          "correctAnswer": "C",
+          "passageId": "u21-t5-p6-p2"
+        },
+        {
+          "id": "u21-t5-p6-p2-q137-3",
+          "number": 137,
+          "prompt": "Chọn đáp án phù hợp nhất điền vào chỗ trống (137)",
+          "options": [
+            {
+              "label": "A",
+              "text": "gatherings"
+            },
+            {
+              "label": "B",
+              "text": "locales"
+            },
+            {
+              "label": "C",
+              "text": "collections"
+            },
+            {
+              "label": "D",
+              "text": "methods"
+            }
+          ],
+          "correctAnswer": "A",
+          "passageId": "u21-t5-p6-p2"
+        },
+        {
+          "id": "u21-t5-p6-p2-q138-4",
+          "number": 138,
+          "prompt": "Chọn đáp án phù hợp nhất điền vào chỗ trống (138)",
+          "options": [
+            {
+              "label": "A",
+              "text": "easy"
+            },
+            {
+              "label": "B",
+              "text": "easily"
+            },
+            {
+              "label": "C",
+              "text": "ease"
+            },
+            {
+              "label": "D",
+              "text": "easier"
+            }
+          ],
+          "correctAnswer": "B",
+          "passageId": "u21-t5-p6-p2"
+        },
+        {
+          "id": "u21-t5-p6-p3-q139-1",
+          "number": 139,
+          "prompt": "Chọn đáp án phù hợp nhất điền vào chỗ trống (139)",
+          "options": [
+            {
+              "label": "A",
+              "text": "were forced"
+            },
+            {
+              "label": "B",
+              "text": "force"
+            },
+            {
+              "label": "C",
+              "text": "will be forcing"
+            },
+            {
+              "label": "D",
+              "text": "have forced"
+            }
+          ],
+          "correctAnswer": "D",
+          "passageId": "u21-t5-p6-p3"
+        },
+        {
+          "id": "u21-t5-p6-p3-q140-2",
+          "number": 140,
+          "prompt": "Chọn đáp án phù hợp nhất điền vào chỗ trống (140)",
+          "options": [
+            {
+              "label": "A",
+              "text": "strategizing"
+            },
+            {
+              "label": "B",
+              "text": "strategy"
+            },
+            {
+              "label": "C",
+              "text": "strategic"
+            },
+            {
+              "label": "D",
+              "text": "strategically"
+            }
+          ],
+          "correctAnswer": "D",
+          "passageId": "u21-t5-p6-p3"
+        },
+        {
+          "id": "u21-t5-p6-p3-q141-3",
+          "number": 141,
+          "prompt": "Chọn đáp án phù hợp nhất điền vào chỗ trống (141)",
+          "options": [
+            {
+              "label": "A",
+              "text": "Otherwise"
+            },
+            {
+              "label": "B",
+              "text": "Rather"
+            },
+            {
+              "label": "C",
+              "text": "Moreover"
+            },
+            {
+              "label": "D",
+              "text": "Similarly"
+            }
+          ],
+          "correctAnswer": "C",
+          "passageId": "u21-t5-p6-p3"
+        },
+        {
+          "id": "u21-t5-p6-p3-q142-4",
+          "number": 142,
+          "prompt": "Chọn đáp án phù hợp nhất điền vào chỗ trống (142)",
+          "options": [
+            {
+              "label": "A",
+              "text": "People who use the program have created Web—site accounts."
+            },
+            {
+              "label": "B",
+              "text": "In a recent survey, many respondents mentioned a concern for safety."
+            },
+            {
+              "label": "C",
+              "text": "Nearby Grandmont’s bicycle—share program is in its fifth successful year."
+            },
+            {
+              "label": "D",
+              "text": "He aims to have the bicycle stations ready for use as early as next April."
+            }
+          ],
+          "correctAnswer": "D",
+          "passageId": "u21-t5-p6-p3"
+        },
+        {
+          "id": "u21-t5-p6-p4-q143-1",
+          "number": 143,
+          "prompt": "Chọn đáp án phù hợp nhất điền vào chỗ trống (143)",
+          "options": [
+            {
+              "label": "A",
+              "text": "Thank you for adhering to the policies."
+            },
+            {
+              "label": "B",
+              "text": "Our new logo is displayed on the cover."
+            },
+            {
+              "label": "C",
+              "text": "This is the first change in over ten years."
+            },
+            {
+              "label": "D",
+              "text": "Corporate lawyers were hired to write it."
+            }
+          ],
+          "correctAnswer": "C",
+          "passageId": "u21-t5-p6-p4"
+        },
+        {
+          "id": "u21-t5-p6-p4-q144-2",
+          "number": 144,
+          "prompt": "Chọn đáp án phù hợp nhất điền vào chỗ trống (144)",
+          "options": [
+            {
+              "label": "A",
+              "text": "revised"
+            },
+            {
+              "label": "B",
+              "text": "deleted"
+            },
+            {
+              "label": "C",
+              "text": "discussed"
+            },
+            {
+              "label": "D",
+              "text": "notified"
+            }
+          ],
+          "correctAnswer": "A",
+          "passageId": "u21-t5-p6-p4"
+        },
+        {
+          "id": "u21-t5-p6-p4-q145-3",
+          "number": 145,
+          "prompt": "Chọn đáp án phù hợp nhất điền vào chỗ trống (145)",
+          "options": [
+            {
+              "label": "A",
+              "text": "In summary"
+            },
+            {
+              "label": "B",
+              "text": "On the other hand"
+            },
+            {
+              "label": "C",
+              "text": "As a matter of fact"
+            },
+            {
+              "label": "D",
+              "text": "Immediately afterward"
+            }
+          ],
+          "correctAnswer": "D",
+          "passageId": "u21-t5-p6-p4"
+        },
+        {
+          "id": "u21-t5-p6-p4-q146-4",
+          "number": 146,
+          "prompt": "Chọn đáp án phù hợp nhất điền vào chỗ trống (146)",
+          "options": [
+            {
+              "label": "A",
+              "text": "to attend"
+            },
+            {
+              "label": "B",
+              "text": "who attended"
+            },
+            {
+              "label": "C",
+              "text": "while attending"
+            },
+            {
+              "label": "D",
+              "text": "in attendance at"
+            }
+          ],
+          "correctAnswer": "A",
+          "passageId": "u21-t5-p6-p4"
+        }
+      ]
+    },
+    {
+      "id": "u21-t6-p5",
+      "title": "ETS 2020 Test 6 — Part 5 (Q101–130)",
+      "subtitle": "30 câu",
+      "kind": "part5",
+      "questions": [
+        {
+          "id": "u21-t6-p5-q101-1",
+          "number": 101,
+          "prompt": "While the director of communications is away, all e-mails and calls will be forwarded to _____ assistant.",
+          "options": [
+            {
+              "label": "A",
+              "text": "she"
+            },
+            {
+              "label": "B",
+              "text": "her"
+            },
+            {
+              "label": "C",
+              "text": "hers"
+            },
+            {
+              "label": "D",
+              "text": "herself"
+            }
+          ],
+          "correctAnswer": "B"
+        },
+        {
+          "id": "u21-t6-p5-q102-2",
+          "number": 102,
+          "prompt": "Mr. Srour’s flight arrived _____ late for him to attend the reception.",
+          "options": [
+            {
+              "label": "A",
+              "text": "so"
+            },
+            {
+              "label": "B",
+              "text": "ever"
+            },
+            {
+              "label": "C",
+              "text": "too"
+            },
+            {
+              "label": "D",
+              "text": "already"
+            }
+          ],
+          "correctAnswer": "C"
+        },
+        {
+          "id": "u21-t6-p5-q103-3",
+          "number": 103,
+          "prompt": "Mr. Wagner will arrange the schedule of events for the _____ of the flagship store.",
+          "options": [
+            {
+              "label": "A",
+              "text": "opening"
+            },
+            {
+              "label": "B",
+              "text": "openness"
+            },
+            {
+              "label": "C",
+              "text": "openly"
+            },
+            {
+              "label": "D",
+              "text": "opens"
+            }
+          ],
+          "correctAnswer": "A"
+        },
+        {
+          "id": "u21-t6-p5-q104-4",
+          "number": 104,
+          "prompt": "_____ the final award had been presented, Ms. Ryu acknowledged the support of the event’s sponsors.",
+          "options": [
+            {
+              "label": "A",
+              "text": "During"
+            },
+            {
+              "label": "B",
+              "text": "Then"
+            },
+            {
+              "label": "C",
+              "text": "After"
+            },
+            {
+              "label": "D",
+              "text": "Next"
+            }
+          ],
+          "correctAnswer": "C"
+        },
+        {
+          "id": "u21-t6-p5-q105-5",
+          "number": 105,
+          "prompt": "Chunto Consultancy Service recommended a _____ way of balancing the annual budget.",
+          "options": [
+            {
+              "label": "A",
+              "text": "succeed"
+            },
+            {
+              "label": "B",
+              "text": "success"
+            },
+            {
+              "label": "C",
+              "text": "successful"
+            },
+            {
+              "label": "D",
+              "text": "successfully"
+            }
+          ],
+          "correctAnswer": "C"
+        },
+        {
+          "id": "u21-t6-p5-q106-6",
+          "number": 106,
+          "prompt": "Press lightly _____ the pedal with your left foot to release the vehicle’s parking brake.",
+          "options": [
+            {
+              "label": "A",
+              "text": "up"
+            },
+            {
+              "label": "B",
+              "text": "on"
+            },
+            {
+              "label": "C",
+              "text": "of"
+            },
+            {
+              "label": "D",
+              "text": "in"
+            }
+          ],
+          "correctAnswer": ""
+        },
+        {
+          "id": "u21-t6-p5-q107-7",
+          "number": 107,
+          "prompt": "Hikers are invited _____ the information center for trail maps of Far Valley Park.",
+          "options": [
+            {
+              "label": "A",
+              "text": "visiting"
+            },
+            {
+              "label": "B",
+              "text": "to visit"
+            },
+            {
+              "label": "C",
+              "text": "visits"
+            },
+            {
+              "label": "D",
+              "text": "having visited"
+            }
+          ],
+          "correctAnswer": "B"
+        },
+        {
+          "id": "u21-t6-p5-q108-8",
+          "number": 108,
+          "prompt": "Danton Estate Brokerage offers an online educational program to help _____ home buyers choose a property.",
+          "options": [
+            {
+              "label": "A",
+              "text": "unmistakable"
+            },
+            {
+              "label": "B",
+              "text": "incomplete"
+            },
+            {
+              "label": "C",
+              "text": "unused"
+            },
+            {
+              "label": "D",
+              "text": "inexperienced"
+            }
+          ],
+          "correctAnswer": "D"
+        },
+        {
+          "id": "u21-t6-p5-q109-9",
+          "number": 109,
+          "prompt": "Iolana Dance Troupe stands out because the group knows _____ to integrate a variety of dance styles.",
+          "options": [
+            {
+              "label": "A",
+              "text": "how"
+            },
+            {
+              "label": "B",
+              "text": "that"
+            },
+            {
+              "label": "C",
+              "text": "since"
+            },
+            {
+              "label": "D",
+              "text": "about"
+            }
+          ],
+          "correctAnswer": "A"
+        },
+        {
+          "id": "u21-t6-p5-q110-10",
+          "number": 110,
+          "prompt": "The Lafayette Hill Public Library requires that the _____ of mobile phones be restricted to the conversation rooms.",
+          "options": [
+            {
+              "label": "A",
+              "text": "use"
+            },
+            {
+              "label": "B",
+              "text": "model"
+            },
+            {
+              "label": "C",
+              "text": "time"
+            },
+            {
+              "label": "D",
+              "text": "call"
+            }
+          ],
+          "correctAnswer": "A"
+        },
+        {
+          "id": "u21-t6-p5-q111-11",
+          "number": 111,
+          "prompt": "Major airlines have _____ been using self-serve ticketing systems to reduce wait times.",
+          "options": [
+            {
+              "label": "A",
+              "text": "increases"
+            },
+            {
+              "label": "B",
+              "text": "increasing"
+            },
+            {
+              "label": "C",
+              "text": "increased"
+            },
+            {
+              "label": "D",
+              "text": "increasingly"
+            }
+          ],
+          "correctAnswer": "D"
+        },
+        {
+          "id": "u21-t6-p5-q112-12",
+          "number": 112,
+          "prompt": "A book of songs written by Pakistani singer Ayesha Saad was sold at auction yesterday _____ an undisclosed amount.",
+          "options": [
+            {
+              "label": "A",
+              "text": "from"
+            },
+            {
+              "label": "B",
+              "text": "to"
+            },
+            {
+              "label": "C",
+              "text": "off"
+            },
+            {
+              "label": "D",
+              "text": "for"
+            }
+          ],
+          "correctAnswer": "D"
+        },
+        {
+          "id": "u21-t6-p5-q113-13",
+          "number": 113,
+          "prompt": "There is _____ more important to maintaining dental health than brushing your teeth twice a day.",
+          "options": [
+            {
+              "label": "A",
+              "text": "other"
+            },
+            {
+              "label": "B",
+              "text": "neither"
+            },
+            {
+              "label": "C",
+              "text": "nothing"
+            },
+            {
+              "label": "D",
+              "text": "whatever"
+            }
+          ],
+          "correctAnswer": "C"
+        },
+        {
+          "id": "u21-t6-p5-q114-14",
+          "number": 114,
+          "prompt": "Taste tests suggest that most people _____ Dairysmooth’s red-bean-flavored ice cream very appetizing.",
+          "options": [
+            {
+              "label": "A",
+              "text": "find"
+            },
+            {
+              "label": "B",
+              "text": "feel"
+            },
+            {
+              "label": "C",
+              "text": "take"
+            },
+            {
+              "label": "D",
+              "text": "like"
+            }
+          ],
+          "correctAnswer": "C"
+        },
+        {
+          "id": "u21-t6-p5-q115-15",
+          "number": 115,
+          "prompt": "Regardless of _____ a candidate is offered a job, all applications are kept on file for six months.",
+          "options": [
+            {
+              "label": "A",
+              "text": "even"
+            },
+            {
+              "label": "B",
+              "text": "whether"
+            },
+            {
+              "label": "C",
+              "text": "although"
+            },
+            {
+              "label": "D",
+              "text": "including"
+            }
+          ],
+          "correctAnswer": "B"
+        },
+        {
+          "id": "u21-t6-p5-q116-16",
+          "number": 116,
+          "prompt": "_____ the Nye Research Center, performing assigned duties for 30 minutes while standing increases productivity.",
+          "options": [
+            {
+              "label": "A",
+              "text": "Not only"
+            },
+            {
+              "label": "B",
+              "text": "In case of"
+            },
+            {
+              "label": "C",
+              "text": "As though"
+            },
+            {
+              "label": "D",
+              "text": "According to"
+            }
+          ],
+          "correctAnswer": "D"
+        },
+        {
+          "id": "u21-t6-p5-q117-17",
+          "number": 117,
+          "prompt": "This booklet is intended to inform drivers of _____ on bridge travel for oversized vehicles.",
+          "options": [
+            {
+              "label": "A",
+              "text": "restricts"
+            },
+            {
+              "label": "B",
+              "text": "restricting"
+            },
+            {
+              "label": "C",
+              "text": "restrictive"
+            },
+            {
+              "label": "D",
+              "text": "restrictions"
+            }
+          ],
+          "correctAnswer": "D"
+        },
+        {
+          "id": "u21-t6-p5-q118-18",
+          "number": 118,
+          "prompt": "Customers can now enjoy _____ food seven days a week at the recently renovated Novani Grill.",
+          "options": [
+            {
+              "label": "A",
+              "text": "exceptional"
+            },
+            {
+              "label": "B",
+              "text": "surpassing"
+            },
+            {
+              "label": "C",
+              "text": "effective"
+            },
+            {
+              "label": "D",
+              "text": "dominant"
+            }
+          ],
+          "correctAnswer": "A"
+        },
+        {
+          "id": "u21-t6-p5-q119-19",
+          "number": 119,
+          "prompt": "No one at the Anshelt Corporation campaigned _____ for expansion of the internship program than Melody Ahn.",
+          "options": [
+            {
+              "label": "A",
+              "text": "energetic"
+            },
+            {
+              "label": "B",
+              "text": "most energetic"
+            },
+            {
+              "label": "C",
+              "text": "energetically"
+            },
+            {
+              "label": "D",
+              "text": "more energetically"
+            }
+          ],
+          "correctAnswer": "D"
+        },
+        {
+          "id": "u21-t6-p5-q120-20",
+          "number": 120,
+          "prompt": "Monday's workshop will help restaurant owners _____ their ability to effectively recruit, train, and retain staff.",
+          "options": [
+            {
+              "label": "A",
+              "text": "cover"
+            },
+            {
+              "label": "B",
+              "text": "prepare"
+            },
+            {
+              "label": "C",
+              "text": "progress"
+            },
+            {
+              "label": "D",
+              "text": "evaluate"
+            }
+          ],
+          "correctAnswer": "D"
+        },
+        {
+          "id": "u21-t6-p5-q121-21",
+          "number": 121,
+          "prompt": "The digital advertising campaign has generated _____ interest in the clothing line.",
+          "options": [
+            {
+              "label": "A",
+              "text": "substance"
+            },
+            {
+              "label": "B",
+              "text": "substances"
+            },
+            {
+              "label": "C",
+              "text": "substantial"
+            },
+            {
+              "label": "D",
+              "text": "substantially"
+            }
+          ],
+          "correctAnswer": "C"
+        },
+        {
+          "id": "u21-t6-p5-q122-22",
+          "number": 122,
+          "prompt": "The seminar leader stated that addressing customer concerns _____ was one crucial element for financial success.",
+          "options": [
+            {
+              "label": "A",
+              "text": "consistently"
+            },
+            {
+              "label": "B",
+              "text": "largely"
+            },
+            {
+              "label": "C",
+              "text": "hugely"
+            },
+            {
+              "label": "D",
+              "text": "identically"
+            }
+          ],
+          "correctAnswer": ""
+        },
+        {
+          "id": "u21-t6-p5-q123-23",
+          "number": 123,
+          "prompt": "Although the desk was slightly damaged during assembly, it is still _____.",
+          "options": [
+            {
+              "label": "A",
+              "text": "function"
+            },
+            {
+              "label": "B",
+              "text": "functional"
+            },
+            {
+              "label": "C",
+              "text": "functionally"
+            },
+            {
+              "label": "D",
+              "text": "functioned"
+            }
+          ],
+          "correctAnswer": "B"
+        },
+        {
+          "id": "u21-t6-p5-q124-24",
+          "number": 124,
+          "prompt": "_____ its discounts for new customers, Teratran Phone’s service plans are considered inferior by many.",
+          "options": [
+            {
+              "label": "A",
+              "text": "Far from"
+            },
+            {
+              "label": "B",
+              "text": "Despite"
+            },
+            {
+              "label": "C",
+              "text": "Among"
+            },
+            {
+              "label": "D",
+              "text": "Instead of"
+            }
+          ],
+          "correctAnswer": "B"
+        },
+        {
+          "id": "u21-t6-p5-q125-25",
+          "number": 125,
+          "prompt": "Now that Ms. Nakamura _____ to the London headquarters, a new manager is running our Tokyo office.",
+          "options": [
+            {
+              "label": "A",
+              "text": "has transferred"
+            },
+            {
+              "label": "B",
+              "text": "transferring"
+            },
+            {
+              "label": "C",
+              "text": "transfer"
+            },
+            {
+              "label": "D",
+              "text": "to transfer"
+            }
+          ],
+          "correctAnswer": "A"
+        },
+        {
+          "id": "u21-t6-p5-q126-26",
+          "number": 126,
+          "prompt": "_____ the kitchen cabinets arrived late, the contractor installed them without putting the job behind schedule.",
+          "options": [
+            {
+              "label": "A",
+              "text": "Even though"
+            },
+            {
+              "label": "B",
+              "text": "Instead of"
+            },
+            {
+              "label": "C",
+              "text": "In addition to"
+            },
+            {
+              "label": "D",
+              "text": "On top of"
+            }
+          ],
+          "correctAnswer": "A"
+        },
+        {
+          "id": "u21-t6-p5-q127-27",
+          "number": 127,
+          "prompt": "The proposal for the Seascape project will be ready tomorrow _____ we receive the budget analysis today.",
+          "options": [
+            {
+              "label": "A",
+              "text": "expecting"
+            },
+            {
+              "label": "B",
+              "text": "if not"
+            },
+            {
+              "label": "C",
+              "text": "unlike"
+            },
+            {
+              "label": "D",
+              "text": "as long as"
+            }
+          ],
+          "correctAnswer": "D"
+        },
+        {
+          "id": "u21-t6-p5-q128-28",
+          "number": 128,
+          "prompt": "The Ortimate 3 home theater system is Hyong Electronics’ most _____ priced configuration.",
+          "options": [
+            {
+              "label": "A",
+              "text": "closely"
+            },
+            {
+              "label": "B",
+              "text": "sparsely"
+            },
+            {
+              "label": "C",
+              "text": "reasonably"
+            },
+            {
+              "label": "D",
+              "text": "absolutely"
+            }
+          ],
+          "correctAnswer": ""
+        },
+        {
+          "id": "u21-t6-p5-q129-29",
+          "number": 129,
+          "prompt": "The Oakwood Restaurant _____ a special dinner menu on Saturdays for the past decade.",
+          "options": [
+            {
+              "label": "A",
+              "text": "is offering"
+            },
+            {
+              "label": "B",
+              "text": "has been offering"
+            },
+            {
+              "label": "C",
+              "text": "will be offering"
+            },
+            {
+              "label": "D",
+              "text": "would have been offering"
+            }
+          ],
+          "correctAnswer": "B"
+        },
+        {
+          "id": "u21-t6-p5-q130-30",
+          "number": 130,
+          "prompt": "Mr. de Tonnancour has a speaking _____ on Tuesday, November",
+          "options": [
+            {
+              "label": "A",
+              "text": "engagement"
+            },
+            {
+              "label": "B",
+              "text": "term"
+            },
+            {
+              "label": "C",
+              "text": "subject"
+            },
+            {
+              "label": "D",
+              "text": "employment"
+            }
+          ],
+          "correctAnswer": "A"
+        }
+      ]
+    },
+    {
+      "id": "u21-t6-p6",
+      "title": "ETS 2020 Test 6 — Part 6 (Q131–146)",
+      "subtitle": "4 đoạn văn · 16 câu hỏi điền từ",
+      "kind": "part6",
+      "instructions": "Đọc kỹ ngữ cảnh đoạn văn bên trái và chọn đáp án phù hợp cho các câu hỏi bên phải.",
+      "passages": [
+        {
+          "id": "u21-t6-p6-p1",
+          "title": "Đoạn văn 1 (Questions 131–134)",
+          "questionRange": "Q131–134",
+          "content": "DODOMA (21 May)—Dodoma Gas and Electric (DGE) and Arusha Power (Arupo) \nhave announced today that they _____ (131) into one company. The effective date of the \nmerger is 1 July. The soon-to-be _____ (132) company will operate under the new name \nTanzania Energy Solutions. DGE serves about 250,000 households and businesses, while \nArupo serves about 90,000. _____ (133). In a joint statement, CEOs Johnathan Gashaza \nof DGE and Coretha Komba of Arupo assured customers they will not see any service \nchanges. _____ (134) also said there will be no employee layoffs.",
+          "images": []
+        },
+        {
+          "id": "u21-t6-p6-p2",
+          "title": "Đoạn văn 2 (Questions 135–138)",
+          "questionRange": "Q135–138",
+          "content": "29 August \nAlvin Mangubat \nDirector of Human Resources \nFarsten Products, Ltd. \n549 Castor Boulevard \nWinnipeg MB R3E 2S2 \nDear Mr. Mangubat, \nI am writing to apply for the mechanical engineer position advertised on your Web site. I \nthink I have much to offer Farsten Products’ design _____ (135) as an employee. \n_____ (136). I am currently an engineer at Yount Systems, where I have worked on \nmachine and engine designs for the last six years. _____ (137) that, I was employed by \nZelenka Industries, where I helped develop efficient methods for recycling scrap steel. \nI have enclosed my resume, which _____ (138) more details about my work history and \nmy educational background. I look forward to meeting with you to discuss how my skills \nand experience can benefit FarstenProducts. \nSincerely, \nGail Paek",
+          "images": []
+        },
+        {
+          "id": "u21-t6-p6-p3",
+          "title": "Đoạn văn 3 (Questions 139–142)",
+          "questionRange": "Q139–142",
+          "content": "To: Lathifah Suryani \nFrom: Jabari Evers \nDate: May 18 \nSubject: Text Messages \nDear Ms. Suryani, \nIn order to _____ (139) our patients as effectively and reliably as possible, we are now \noffering them the option of receiving appointment reminders and other relevant \ninformation via our text-messaging system. You are currently registered to receive our \nmaterials via e-mail. _____ (140). If you would like to add text messaging to your mode \nof communication with us or would like to change your _____ (141) from e-mail to text \nmessaging, please let us know at your earliest convenience. _____ (142) goal is to give \nyourelevant and useful information about your health and about the products and services \nwe offer in a timely fashion. \nJabari Evers \nCustomer Care Representative \nProfessional Eye Care Management Services",
+          "images": []
+        },
+        {
+          "id": "u21-t6-p6-p4",
+          "title": "Đoạn văn 4 (Questions 142–146)",
+          "questionRange": "Q142–146",
+          "content": "TOFTLUND (10 June)—Row after row of electric cars in local parking areas seem to \nindicate that the city of Toftlund has begun to give up on gasoline—fueled cars. In fact, \n20 percent of the cars on Toftlund city streets are electric, but this number is changing at \na _____ (143) pace. \n \nTo some extent, this is due to the city’s generous tax _____ (144) offered to electric car \ndrivers.According to Anne Rasmussen, president of Toftlund Green Business, more \nattractive designs and longer-lasting batteries have _____ (145) made a difference. Ms. \nRasmussen predicts the number of electric cars in Toftlund will more than double in the \ncoming years. _____ (146). \n143 \nA. rapid \nB. brief \nC. narrow \nD. valuable \n144 \nA. beneficial \nB. benefitting \nC. benefits \nD. to benefit \n \n145 \nA. just \nB. over \nC. very \nD. also \n146 \nA. Moreover, she likes the convenience of \nhaving recharging stations on highways. \nB. In fact, she believes that in twenty years \nonly electric cars will be sold here \nC. Therefore, she feels that the price of \nelectric cars is too high. \nD. She notes that the population of \nToftlund has been decreasing steadily.",
+          "images": []
+        }
+      ],
+      "questions": [
+        {
+          "id": "u21-t6-p6-p1-q131-1",
+          "number": 131,
+          "prompt": "Chọn đáp án phù hợp nhất điền vào chỗ trống (131)",
+          "options": [
+            {
+              "label": "A",
+              "text": "have been merging"
+            },
+            {
+              "label": "B",
+              "text": "will be merging"
+            },
+            {
+              "label": "C",
+              "text": "have merged"
+            },
+            {
+              "label": "D",
+              "text": "are merged"
+            }
+          ],
+          "correctAnswer": "B",
+          "passageId": "u21-t6-p6-p1"
+        },
+        {
+          "id": "u21-t6-p6-p1-q133-2",
+          "number": 133,
+          "prompt": "Chọn đáp án phù hợp nhất điền vào chỗ trống (133)",
+          "options": [
+            {
+              "label": "A",
+              "text": "The financial terms of the agreement have yet to be disclosed."
+            },
+            {
+              "label": "B",
+              "text": "The energy sector is vital to Tanzania’s development."
+            },
+            {
+              "label": "C",
+              "text": "Both companies have an exceptional grasp of the international financial market."
+            },
+            {
+              "label": "D",
+              "text": "Both companies have an excellent reputation in their respective industries."
+            }
+          ],
+          "correctAnswer": "A",
+          "passageId": "u21-t6-p6-p1"
+        },
+        {
+          "id": "u21-t6-p6-p1-q132-3",
+          "number": 132,
+          "prompt": "Chọn đáp án phù hợp nhất điền vào chỗ trống (132)",
+          "options": [
+            {
+              "label": "A",
+              "text": "renovated"
+            },
+            {
+              "label": "B",
+              "text": "informed"
+            },
+            {
+              "label": "C",
+              "text": "created"
+            },
+            {
+              "label": "D",
+              "text": "acquired"
+            }
+          ],
+          "correctAnswer": "C",
+          "passageId": "u21-t6-p6-p1"
+        },
+        {
+          "id": "u21-t6-p6-p1-q134-4",
+          "number": 134,
+          "prompt": "Chọn đáp án phù hợp nhất điền vào chỗ trống (134)",
+          "options": [
+            {
+              "label": "A",
+              "text": "We"
+            },
+            {
+              "label": "B",
+              "text": "It"
+            },
+            {
+              "label": "C",
+              "text": "They"
+            },
+            {
+              "label": "D",
+              "text": "She"
+            }
+          ],
+          "correctAnswer": "D",
+          "passageId": "u21-t6-p6-p1"
+        },
+        {
+          "id": "u21-t6-p6-p2-q135-1",
+          "number": 135,
+          "prompt": "Chọn đáp án phù hợp nhất điền vào chỗ trống (135)",
+          "options": [
+            {
+              "label": "A",
+              "text": "phase"
+            },
+            {
+              "label": "B",
+              "text": "department"
+            },
+            {
+              "label": "C",
+              "text": "consultant"
+            },
+            {
+              "label": "D",
+              "text": "expertise"
+            }
+          ],
+          "correctAnswer": "B",
+          "passageId": "u21-t6-p6-p2"
+        },
+        {
+          "id": "u21-t6-p6-p2-q137-2",
+          "number": 137,
+          "prompt": "Chọn đáp án phù hợp nhất điền vào chỗ trống (137)",
+          "options": [
+            {
+              "label": "A",
+              "text": "Regarding"
+            },
+            {
+              "label": "B",
+              "text": "Following"
+            },
+            {
+              "label": "C",
+              "text": "Contrary to"
+            },
+            {
+              "label": "D",
+              "text": "Prior to"
+            }
+          ],
+          "correctAnswer": "D",
+          "passageId": "u21-t6-p6-p2"
+        },
+        {
+          "id": "u21-t6-p6-p2-q136-3",
+          "number": 136,
+          "prompt": "Chọn đáp án phù hợp nhất điền vào chỗ trống (136)",
+          "options": [
+            {
+              "label": "A",
+              "text": "Your Web site also listed an internship that would be a great opportunity."
+            },
+            {
+              "label": "B",
+              "text": "The job description said that applicants should have an advanced degree."
+            },
+            {
+              "label": "C",
+              "text": "My manager replied to your request last week."
+            },
+            {
+              "label": "D",
+              "text": "My extensive experience makes me an ideal fit for your company."
+            }
+          ],
+          "correctAnswer": "D",
+          "passageId": "u21-t6-p6-p2"
+        },
+        {
+          "id": "u21-t6-p6-p2-q138-4",
+          "number": 138,
+          "prompt": "Chọn đáp án phù hợp nhất điền vào chỗ trống (138)",
+          "options": [
+            {
+              "label": "A",
+              "text": "give"
+            },
+            {
+              "label": "B",
+              "text": "gave"
+            },
+            {
+              "label": "C",
+              "text": "gives"
+            },
+            {
+              "label": "D",
+              "text": "is giving"
+            }
+          ],
+          "correctAnswer": "D",
+          "passageId": "u21-t6-p6-p2"
+        },
+        {
+          "id": "u21-t6-p6-p3-q139-1",
+          "number": 139,
+          "prompt": "Chọn đáp án phù hợp nhất điền vào chỗ trống (139)",
+          "options": [
+            {
+              "label": "A",
+              "text": "serve"
+            },
+            {
+              "label": "B",
+              "text": "care"
+            },
+            {
+              "label": "C",
+              "text": "work"
+            },
+            {
+              "label": "D",
+              "text": "provide"
+            }
+          ],
+          "correctAnswer": "A",
+          "passageId": "u21-t6-p6-p3"
+        },
+        {
+          "id": "u21-t6-p6-p3-q140-2",
+          "number": 140,
+          "prompt": "Chọn đáp án phù hợp nhất điền vào chỗ trống (140)",
+          "options": [
+            {
+              "label": "A",
+              "text": "You have not been in our office recently."
+            },
+            {
+              "label": "B",
+              "text": "No action is required if you like your current service."
+            },
+            {
+              "label": "C",
+              "text": "We have great products you can buy."
+            },
+            {
+              "label": "D",
+              "text": "E-mail messages are not available to all patients."
+            }
+          ],
+          "correctAnswer": "B",
+          "passageId": "u21-t6-p6-p3"
+        },
+        {
+          "id": "u21-t6-p6-p3-q141-3",
+          "number": 141,
+          "prompt": "Chọn đáp án phù hợp nhất điền vào chỗ trống (141)",
+          "options": [
+            {
+              "label": "A",
+              "text": "prefer"
+            },
+            {
+              "label": "B",
+              "text": "preferential"
+            },
+            {
+              "label": "C",
+              "text": "preferred"
+            },
+            {
+              "label": "D",
+              "text": "preference"
+            }
+          ],
+          "correctAnswer": "D",
+          "passageId": "u21-t6-p6-p3"
+        },
+        {
+          "id": "u21-t6-p6-p3-q142-4",
+          "number": 142,
+          "prompt": "Chọn đáp án phù hợp nhất điền vào chỗ trống (142)",
+          "options": [
+            {
+              "label": "A",
+              "text": "Their"
+            },
+            {
+              "label": "B",
+              "text": "My"
+            },
+            {
+              "label": "C",
+              "text": "Your"
+            },
+            {
+              "label": "D",
+              "text": "Our"
+            }
+          ],
+          "correctAnswer": "D",
+          "passageId": "u21-t6-p6-p3"
+        },
+        {
+          "id": "u21-t6-p6-p4-q143-1",
+          "number": 143,
+          "prompt": "Chọn đáp án phù hợp nhất điền vào chỗ trống (143)",
+          "options": [
+            {
+              "label": "A",
+              "text": "rapid"
+            },
+            {
+              "label": "B",
+              "text": "brief"
+            },
+            {
+              "label": "C",
+              "text": "narrow"
+            },
+            {
+              "label": "D",
+              "text": "valuable"
+            }
+          ],
+          "correctAnswer": "A",
+          "passageId": "u21-t6-p6-p4"
+        },
+        {
+          "id": "u21-t6-p6-p4-q144-2",
+          "number": 144,
+          "prompt": "Chọn đáp án phù hợp nhất điền vào chỗ trống (144)",
+          "options": [
+            {
+              "label": "A",
+              "text": "beneficial"
+            },
+            {
+              "label": "B",
+              "text": "benefitting"
+            },
+            {
+              "label": "C",
+              "text": "benefits"
+            },
+            {
+              "label": "D",
+              "text": "to benefit"
+            }
+          ],
+          "correctAnswer": "C",
+          "passageId": "u21-t6-p6-p4"
+        },
+        {
+          "id": "u21-t6-p6-p4-q145-3",
+          "number": 145,
+          "prompt": "Chọn đáp án phù hợp nhất điền vào chỗ trống (145)",
+          "options": [
+            {
+              "label": "A",
+              "text": "just"
+            },
+            {
+              "label": "B",
+              "text": "over"
+            },
+            {
+              "label": "C",
+              "text": "very"
+            },
+            {
+              "label": "D",
+              "text": "also"
+            }
+          ],
+          "correctAnswer": "D",
+          "passageId": "u21-t6-p6-p4"
+        },
+        {
+          "id": "u21-t6-p6-p4-q146-4",
+          "number": 146,
+          "prompt": "Chọn đáp án phù hợp nhất điền vào chỗ trống (146)",
+          "options": [
+            {
+              "label": "A",
+              "text": "Moreover, she likes the convenience of having recharging stations on highways."
+            },
+            {
+              "label": "B",
+              "text": "In fact, she believes that in twenty years only electric cars will be sold here"
+            },
+            {
+              "label": "C",
+              "text": "Therefore, she feels that the price of electric cars is too high."
+            },
+            {
+              "label": "D",
+              "text": "She notes that the population of Toftlund has been decreasing steadily."
+            }
+          ],
+          "correctAnswer": "B",
+          "passageId": "u21-t6-p6-p4"
+        }
+      ]
+    }
+  ],
+  "theoryCount": 1,
+  "exerciseSetCount": 4,
+  "totalQuestions": 90
+}

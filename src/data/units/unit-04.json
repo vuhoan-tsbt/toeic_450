@@ -1,0 +1,2285 @@
+{
+  "id": "unit-04",
+  "lessonNumber": 4,
+  "title": "LESSON 4 – PART 5: LUYỆN TẬP BÀI TỪ LOẠI & TỔNG QUAN PART 2",
+  "shortTitle": "Part 5: Luyện 100 câu Từ loại & Tổng quan Part 2",
+  "skill": "reading",
+  "part": "Part 5",
+  "pageRange": "53–67",
+  "description": "Tổng ôn nhận diện từ loại với gần 100 câu trắc nghiệm Part 5 và giới thiệu tổng quan TOEIC Listening Part 2.",
+  "tracks": [],
+  "theory": [
+    {
+      "id": "u04-th-1",
+      "title": "Bảng công thức làm nhanh bài tập Từ loại Part 5",
+      "badge": "Tổng hợp",
+      "blocks": [
+        {
+          "type": "table",
+          "heading": "Công thức nhận diện vị trí nhanh",
+          "headers": [
+            "Cấu trúc quanh chỗ trống",
+            "Từ loại cần điền",
+            "Ví dụ"
+          ],
+          "rows": [
+            [
+              "a / an / the / tính từ sở hữu + ___ + giới từ / V",
+              "Danh từ (N)",
+              "the development of..."
+            ],
+            [
+              "a / an / the + ___ + N",
+              "Tính từ (Adj)",
+              "a narrow margin"
+            ],
+            [
+              "be / become / remain / stay + ___",
+              "Tính từ (Adj)",
+              "become more frequent"
+            ],
+            [
+              "S + ___ + V / V + O + ___",
+              "Trạng từ (Adv)",
+              "will work directly with..."
+            ],
+            [
+              "be + ___ + Adj / V3-ed",
+              "Trạng từ (Adv)",
+              "is commonly referred to..."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u04-th-2",
+      "title": "Tổng quan TOEIC Listening Part 2 (Question – Response)",
+      "badge": "Trang 65–67",
+      "blocks": [
+        {
+          "type": "image",
+          "heading": "Cấu trúc Part 2",
+          "image": "/images/p065_img1.jpg",
+          "caption": "Giới thiệu phần nghe Hỏi – Đáp Part 2"
+        },
+        {
+          "type": "paragraph",
+          "text": "TỔNG QUAN VỀ DẠNG BÀI NGHE TOEIC PART 2 \n(QUESTION – RESPONSE) \nI. Đặc điểm dạng bài TOEIC Listening Part 2 \nPhần II chiếm 25 trên tổng số 100 câu trắc nghiệm của bài thi nghe. Trong phần này, thí \nsinh sẽ được nghe lần lượt từng câu hỏi hoặc câu nói ngắn cùng với 3 lựa chọn A, B, C \ntương ứng với 3 câu đáp lại câu hỏi đó. Thí sinh chỉ được nghe một lần để xác định câu \ntrả lời phù hợp nhất. Giữa các câu sẽ có 5 giây nghỉ. \nVí dụ: Thí sinh sẽ nghe: “Where is the meeting room?” (Phòng họp ở đâu?) \nCùng với 3 đáp án A, B, C: \nTo meet the new director. (Để gặp giám đốc mới.) \nIt’s the first room on the right. (Nó là căn phòng đầu tiên bên tay phải.) \nYes, at two o’clock. (Vâng, vào lúc 2 giờ.) \n(B) là đáp án phù hợp nhất. \nNgoài ra, thí sinh cần lưu ý, cả câu hỏi và 3 sự lựa chọn A, B, C đều không được in trong \nđề. \n \nII. Các dạng câu hỏi có thể xuất hiện trong TOEIC Listening Part II \nCó các loại câu hỏi mà thí sinh thường gặp trong phần nghe “hỏi – đáp” là: \n1. Câu hỏi thông tin (information questions) \nLà các câu hỏi yêu cầu người nghe đưa ra câu trả lời có chứa những thông tin cụ thể về \nđối tượng được đề cập. Dạng câu hỏi này còn được gọi là “wh – question” – câu hỏi với \ntừ để hỏi, thường gặp nhất với who (ai), what (cái gì), when (khi nào), why (tại sao), \nwhere (ở đâu), how (như thế nào). \n \n \n \n2. Câu hỏi có/không (yes/no questions) \nĐây là dạng câu hỏi đã mặc định một phần thông tin nào đó và đưa ra cho người nghe chỉ \n2 lựa chọn trả lời là có hoặc không. Các câu hỏi này thường được bắt đầu bằng các trợ \nđộng từ (auxiliary verbs: do, does, did, have, has, tobe) hay động từ khuyết thiếu (modal \nverbs: can, could, may, should). \nVí dụ: Did John arrive late this morning? (Sáng nay John đến trễ phải không?) \n \n3. Câu hỏi đuôi (tag questions) \nLà dạng câu hỏi ngắn được đặt ở cuối câu, sau mệnh đề chính. Mệnh đề này có thể là một \ncâu khẳng định hoặc phủ định và câu hỏi đuôi theo sau bắt đầu bằng các trợ động từ hoặc \nđộng từ khuyết thiếu cùng với đại từ thay thế cho chủ ngữ trong câu trước đó. \nVí dụ: \nMain clause (mệnh đề chính) \nTag question (câu hỏi đuôi) \nHe is 15 years old, isn’t he? \nShe played volleyball very well, did he? \nNếu mệnh đề chính ở dạng thức khẳng định, câu hỏi đuôi sẽ là câu phủ định và ngược lại. \nCâu hỏi phủ định (negative questions) \nLà câu hỏi có “not” đi sau các trợ động từ (tobe, do, have) hoặc động từ khuyết thiếu. \nVí dụ: Don’t you like it? (Bạn không thích nó sao?) \n \n4. Câu hỏi lựa chọn (“or” questions) \nLà dạng câu hỏi đưa ra cho người nghe 2 sự lựa chọn khác nhau, hoặc A hoặc là B, A và \nB được nối với nhau bằng liên từ “or” (hoặc). \nVí dụ: Would you like fish or meat for lunch? (Bạn muốn ăn trưa với cá hay thịt?) \n \n5. Câu đề nghị và yêu cầu (requests and suggestions) \nĐây là dạng câu được dùng với mục đích yêu cầu đối phương làm một việc gì đó hoặc \nđưa ra các gợi ý, đề xuất. Các câu thuộc dạng này thường bắt đầu bằng: \nWould/can you + V \n \nHow about/ what about + V-ing \nWould/do you like to + V \nWhy don’t you + V \nVí dụ: \nWould you like to have some tea? (Bạn có muốn uống một ít trà không?) \nWhy don’t you ask the manager? (Tại sao bạn không hỏi quản lý?) \nCâu hỏi gián tiếp (indirect questions) \nNgười nói thường dùng câu hỏi gián tiếp như một cách hỏi lịch sự. \nDạng câu hỏi này thường có cấu trúc: Do you know/can you tell me + S + V? \nVí dụ: Do you know where I can buy this cake? (Bạn có biết nơi nào mà tôi có thể mua \nđược cái bánh này không?)"
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "u04-set-1",
+      "title": "Luyện tập Từ loại — Phần 1 (Câu 1–38)",
+      "subtitle": "35 câu Part 5 chuyên sâu về từ loại",
+      "kind": "part5",
+      "instructions": "Xác định từ loại cần điền (N / Adj / Adv / V) dựa trên cấu trúc trước và sau chỗ trống.",
+      "questions": [
+        {
+          "id": "u04-q1-1",
+          "number": 1,
+          "prompt": "Lonan Imports will work------ with any distributor to fulfill a customer request.",
+          "options": [
+            {
+              "label": "A",
+              "text": "directly"
+            },
+            {
+              "label": "B",
+              "text": "directs"
+            },
+            {
+              "label": "C",
+              "text": "directed"
+            },
+            {
+              "label": "D",
+              "text": "directness"
+            }
+          ],
+          "correctAnswer": ""
+        },
+        {
+          "id": "u04-q2-2",
+          "number": 2,
+          "prompt": "Products made by Izmir Vitamins are designed to promote---- and well-being.",
+          "options": [
+            {
+              "label": "A",
+              "text": "health"
+            },
+            {
+              "label": "B",
+              "text": "healthy"
+            },
+            {
+              "label": "C",
+              "text": "healthful"
+            },
+            {
+              "label": "D",
+              "text": "healthfully"
+            }
+          ],
+          "correctAnswer": ""
+        },
+        {
+          "id": "u04-q3-3",
+          "number": 3,
+          "prompt": "Gyeong Designs recently changed its marketing strategy to target hotels and restaurants ---- .",
+          "options": [
+            {
+              "label": "A",
+              "text": "to own"
+            },
+            {
+              "label": "B",
+              "text": "owned"
+            },
+            {
+              "label": "C",
+              "text": "owners"
+            },
+            {
+              "label": "D",
+              "text": "own"
+            }
+          ],
+          "correctAnswer": ""
+        },
+        {
+          "id": "u04-q4-4",
+          "number": 4,
+          "prompt": "Jane Turngate was elected chairperson of the board of directors at Stellmann Corporation by a---- margin.",
+          "options": [
+            {
+              "label": "A",
+              "text": "narrow"
+            },
+            {
+              "label": "B",
+              "text": "narrows"
+            },
+            {
+              "label": "C",
+              "text": "narrowly"
+            },
+            {
+              "label": "D",
+              "text": "narrowness"
+            }
+          ],
+          "correctAnswer": ""
+        },
+        {
+          "id": "u04-q5-5",
+          "number": 5,
+          "prompt": "Grove Canoes’ prices may-------vary depending on changes in the cost of raw materials.",
+          "options": [
+            {
+              "label": "A",
+              "text": "occasion"
+            },
+            {
+              "label": "B",
+              "text": "occasions"
+            },
+            {
+              "label": "C",
+              "text": "occasional"
+            },
+            {
+              "label": "D",
+              "text": "occasionally"
+            }
+          ],
+          "correctAnswer": ""
+        },
+        {
+          "id": "u04-q6-6",
+          "number": 6,
+          "prompt": "At Hemdom Beds, our goal is to design ----- furniture while maintaining comfort and function.",
+          "options": [
+            {
+              "label": "A",
+              "text": "innovatively"
+            },
+            {
+              "label": "B",
+              "text": "innovations"
+            },
+            {
+              "label": "C",
+              "text": "innovates"
+            },
+            {
+              "label": "D",
+              "text": "innovative"
+            }
+          ],
+          "correctAnswer": ""
+        },
+        {
+          "id": "u04-q7-7",
+          "number": 7,
+          "prompt": "The well-known legal firm of Peterson, Wong, and Lundgren, Ino., is ----- referred to as PWL.",
+          "options": [
+            {
+              "label": "A",
+              "text": "common"
+            },
+            {
+              "label": "B",
+              "text": "commonness"
+            },
+            {
+              "label": "C",
+              "text": "commonly"
+            },
+            {
+              "label": "D",
+              "text": "commonality"
+            }
+          ],
+          "correctAnswer": ""
+        },
+        {
+          "id": "u04-q8-8",
+          "number": 8,
+          "prompt": "Based on the ----- number of advance ticket sales, we expect to see record attendance levels at this year's festival in Donegal.",
+          "options": [
+            {
+              "label": "A",
+              "text": "overwhelm"
+            },
+            {
+              "label": "B",
+              "text": "overwhelms"
+            },
+            {
+              "label": "C",
+              "text": "overwhelming"
+            },
+            {
+              "label": "D",
+              "text": "overwhelmingly"
+            }
+          ],
+          "correctAnswer": ""
+        },
+        {
+          "id": "u04-q9-9",
+          "number": 9,
+          "prompt": "Dr. Chan’s groundbreaking research on hospital services has effectively redefined the basic ----- of patient care. 10. Tallis Engineering is awaiting ----- - that its new water tank designs meet legal specifications.",
+          "options": [
+            {
+              "label": "A",
+              "text": "conceptualize"
+            },
+            {
+              "label": "B",
+              "text": "conceptually"
+            },
+            {
+              "label": "C",
+              "text": "concept"
+            },
+            {
+              "label": "D",
+              "text": "conceptual (A) verify (B) verifies (C) verified (D) verification"
+            }
+          ],
+          "correctAnswer": ""
+        },
+        {
+          "id": "u04-q11-10",
+          "number": 11,
+          "prompt": "It the person you are trying to reach does not answer the telephone, please dial “0” to speak to the -----",
+          "options": [
+            {
+              "label": "A",
+              "text": "operator"
+            },
+            {
+              "label": "B",
+              "text": "operating"
+            },
+            {
+              "label": "C",
+              "text": "operate"
+            },
+            {
+              "label": "D",
+              "text": "operation"
+            }
+          ],
+          "correctAnswer": ""
+        },
+        {
+          "id": "u04-q12-11",
+          "number": 12,
+          "prompt": "An outside auditor will visit the factory next week to determine whether or not ----- air- quality standards are being observed.",
+          "options": [
+            {
+              "label": "A",
+              "text": "accept"
+            },
+            {
+              "label": "B",
+              "text": "accepting"
+            },
+            {
+              "label": "C",
+              "text": "acceptance"
+            },
+            {
+              "label": "D",
+              "text": "acceptable"
+            }
+          ],
+          "correctAnswer": ""
+        },
+        {
+          "id": "u04-q13-12",
+          "number": 13,
+          "prompt": "By striving to be neat, well dressed, and cheerful, our representatives can make a good first----- on our clients.",
+          "options": [
+            {
+              "label": "A",
+              "text": "impression"
+            },
+            {
+              "label": "B",
+              "text": "impressive"
+            },
+            {
+              "label": "C",
+              "text": "impressed"
+            },
+            {
+              "label": "D",
+              "text": "impress"
+            }
+          ],
+          "correctAnswer": ""
+        },
+        {
+          "id": "u04-q14-13",
+          "number": 14,
+          "prompt": "In Mr. Brother’s performance review, the department supervisor wrote that he worked extremely----- and always finished his assignments on time.",
+          "options": [
+            {
+              "label": "A",
+              "text": "diligently"
+            },
+            {
+              "label": "B",
+              "text": "diligence"
+            },
+            {
+              "label": "C",
+              "text": "diligent"
+            },
+            {
+              "label": "D",
+              "text": "most diligent"
+            }
+          ],
+          "correctAnswer": ""
+        },
+        {
+          "id": "u04-q15-14",
+          "number": 15,
+          "prompt": "Working so many hours of overtime to meet the deadline has left the design staff feeling -----",
+          "options": [
+            {
+              "label": "A",
+              "text": "exhaust"
+            },
+            {
+              "label": "B",
+              "text": "exhausted"
+            },
+            {
+              "label": "C",
+              "text": "exhausting"
+            },
+            {
+              "label": "D",
+              "text": "exhaustive"
+            }
+          ],
+          "correctAnswer": ""
+        },
+        {
+          "id": "u04-q16-15",
+          "number": 16,
+          "prompt": "A------ from Jensen-Colmes Corporation will be happy to meet with prospective job applicants at the Westborough Job Fair.",
+          "options": [
+            {
+              "label": "A",
+              "text": "represent"
+            },
+            {
+              "label": "B",
+              "text": "representing"
+            },
+            {
+              "label": "C",
+              "text": "representative"
+            },
+            {
+              "label": "D",
+              "text": "representation"
+            }
+          ],
+          "correctAnswer": ""
+        },
+        {
+          "id": "u04-q17-16",
+          "number": 17,
+          "prompt": "The conference organizers were able to remedy the ----- logistical problems quite efficiently, and guests were impressed by the creative solutions they found.",
+          "options": [
+            {
+              "label": "A",
+              "text": "vary"
+            },
+            {
+              "label": "B",
+              "text": "various 18. The city council ----- approved the highway extension project pending the results of an environmental review. (A) conditions (B) conditioned"
+            },
+            {
+              "label": "C",
+              "text": "conditional (C) variety"
+            },
+            {
+              "label": "D",
+              "text": "variance (D) conditionally"
+            }
+          ],
+          "correctAnswer": ""
+        },
+        {
+          "id": "u04-q19-17",
+          "number": 19,
+          "prompt": "Visitors to the library are asked to speak ------ and keep conversations brief when in the main reading room.",
+          "options": [
+            {
+              "label": "A",
+              "text": "quiet"
+            },
+            {
+              "label": "B",
+              "text": "quietly"
+            },
+            {
+              "label": "C",
+              "text": "quietest"
+            },
+            {
+              "label": "D",
+              "text": "quietness"
+            }
+          ],
+          "correctAnswer": ""
+        },
+        {
+          "id": "u04-q20-18",
+          "number": 20,
+          "prompt": "Crown Corporation has been the nation’s ------ commercial supplier of fabric dyes for over 25 years.",
+          "options": [
+            {
+              "label": "A",
+              "text": "leads"
+            },
+            {
+              "label": "B",
+              "text": "leader"
+            },
+            {
+              "label": "C",
+              "text": "to lead"
+            },
+            {
+              "label": "D",
+              "text": "leading"
+            }
+          ],
+          "correctAnswer": ""
+        },
+        {
+          "id": "u04-q21-19",
+          "number": 21,
+          "prompt": "Candidates for positions at Pereira Consulting should answer the questions on the application form as--- --- as possible.",
+          "options": [
+            {
+              "label": "A",
+              "text": "accurate"
+            },
+            {
+              "label": "B",
+              "text": "accuracy"
+            },
+            {
+              "label": "C",
+              "text": "accuracies"
+            },
+            {
+              "label": "D",
+              "text": "accurately"
+            }
+          ],
+          "correctAnswer": ""
+        },
+        {
+          "id": "u04-q22-20",
+          "number": 22,
+          "prompt": "Most of the new houses for sale on Seegers Island are ------ priced and in excellent condition.",
+          "options": [
+            {
+              "label": "A",
+              "text": "moderate"
+            },
+            {
+              "label": "B",
+              "text": "moderated"
+            },
+            {
+              "label": "C",
+              "text": "moderately"
+            },
+            {
+              "label": "D",
+              "text": "moderation"
+            }
+          ],
+          "correctAnswer": ""
+        },
+        {
+          "id": "u04-q23-21",
+          "number": 23,
+          "prompt": "------ of homegrown and organic fruits and vegetables, as well as handmade crafts and jewelry, are available for purchase at the springdale community market.",
+          "options": [
+            {
+              "label": "A",
+              "text": "Varies"
+            },
+            {
+              "label": "B",
+              "text": "Variant"
+            },
+            {
+              "label": "C",
+              "text": "Varieties"
+            },
+            {
+              "label": "D",
+              "text": "Various"
+            }
+          ],
+          "correctAnswer": ""
+        },
+        {
+          "id": "u04-q24-22",
+          "number": 24,
+          "prompt": "After Massey Corporation acquired Brawley, Ltd., the--of its stock rose twenty percent.",
+          "options": [
+            {
+              "label": "A",
+              "text": "valuable"
+            },
+            {
+              "label": "B",
+              "text": "valuate"
+            },
+            {
+              "label": "C",
+              "text": "valued"
+            },
+            {
+              "label": "D",
+              "text": "value"
+            }
+          ],
+          "correctAnswer": ""
+        },
+        {
+          "id": "u04-q25-23",
+          "number": 25,
+          "prompt": "In March, the Grand Symphony Orchestra will present an ------ opera by talented newcomer Maria Cruz.",
+          "options": [
+            {
+              "label": "A",
+              "text": "excite"
+            },
+            {
+              "label": "B",
+              "text": "excites"
+            },
+            {
+              "label": "C",
+              "text": "excited"
+            },
+            {
+              "label": "D",
+              "text": "exciting"
+            }
+          ],
+          "correctAnswer": ""
+        },
+        {
+          "id": "u04-q26-24",
+          "number": 26,
+          "prompt": "Midtown Hospital compares------- with other hospitals and provides services at lower rates.",
+          "options": [
+            {
+              "label": "A",
+              "text": "favor"
+            },
+            {
+              "label": "B",
+              "text": "favored"
+            },
+            {
+              "label": "C",
+              "text": "favorable"
+            },
+            {
+              "label": "D",
+              "text": "favorably"
+            }
+          ],
+          "correctAnswer": ""
+        },
+        {
+          "id": "u04-q27-25",
+          "number": 27,
+          "prompt": "The board of trustees will------- 28. Mark Jarvela, a junior employee, proposed vote on the revised proposal at its meeting later this month.",
+          "options": [
+            {
+              "label": "A",
+              "text": "define"
+            },
+            {
+              "label": "B",
+              "text": "definite"
+            },
+            {
+              "label": "C",
+              "text": "definitive"
+            },
+            {
+              "label": "D",
+              "text": "definitely an innovative project that has been funded by one of the organization's biggest------ (A) sponsor (B) sponsors (C) sponsored (D) sponsoring"
+            }
+          ],
+          "correctAnswer": ""
+        },
+        {
+          "id": "u04-q29-26",
+          "number": 29,
+          "prompt": "Dr. Sato has indicated that there may soon be an------ for an apprentice technician in the chemical-production laboratory",
+          "options": [
+            {
+              "label": "A",
+              "text": "open"
+            },
+            {
+              "label": "B",
+              "text": "opened"
+            },
+            {
+              "label": "C",
+              "text": "openly"
+            },
+            {
+              "label": "D",
+              "text": "opening"
+            }
+          ],
+          "correctAnswer": ""
+        },
+        {
+          "id": "u04-q30-27",
+          "number": 30,
+          "prompt": "The meteorological agency recommended that tourists to the region be ------ dressed for frigid conditions.",
+          "options": [
+            {
+              "label": "A",
+              "text": "suitable"
+            },
+            {
+              "label": "B",
+              "text": "suitably"
+            },
+            {
+              "label": "C",
+              "text": "suitability"
+            },
+            {
+              "label": "D",
+              "text": "suitableness"
+            }
+          ],
+          "correctAnswer": ""
+        },
+        {
+          "id": "u04-q31-28",
+          "number": 31,
+          "prompt": "Although Dr. Obetz is qualified in several areas, nutritional health is one of her ------",
+          "options": [
+            {
+              "label": "A",
+              "text": "specials"
+            },
+            {
+              "label": "B",
+              "text": "specializes"
+            },
+            {
+              "label": "C",
+              "text": "specialties"
+            },
+            {
+              "label": "D",
+              "text": "specialists"
+            }
+          ],
+          "correctAnswer": ""
+        },
+        {
+          "id": "u04-q32-29",
+          "number": 32,
+          "prompt": "The analyst’s commentary in the progress report was sharply ------ of the leadership team.",
+          "options": [
+            {
+              "label": "A",
+              "text": "critical"
+            },
+            {
+              "label": "B",
+              "text": "critic"
+            },
+            {
+              "label": "C",
+              "text": "critically"
+            },
+            {
+              "label": "D",
+              "text": "criticism"
+            }
+          ],
+          "correctAnswer": ""
+        },
+        {
+          "id": "u04-q33-30",
+          "number": 33,
+          "prompt": "The ------ of the Municipal Park Restoration Project was announced yesterday by the local hospitality association.",
+          "options": [
+            {
+              "label": "A",
+              "text": "completed"
+            },
+            {
+              "label": "B",
+              "text": "completes"
+            },
+            {
+              "label": "C",
+              "text": "completion"
+            },
+            {
+              "label": "D",
+              "text": "complete"
+            }
+          ],
+          "correctAnswer": ""
+        },
+        {
+          "id": "u04-q34-31",
+          "number": 34,
+          "prompt": "The loan application process at Palau Bay Bank is very ------",
+          "options": [
+            {
+              "label": "A",
+              "text": "efficient"
+            },
+            {
+              "label": "B",
+              "text": "efficiency"
+            },
+            {
+              "label": "C",
+              "text": "efficiently"
+            },
+            {
+              "label": "D",
+              "text": "efficiencies"
+            }
+          ],
+          "correctAnswer": ""
+        },
+        {
+          "id": "u04-q35-32",
+          "number": 35,
+          "prompt": "The Rio Blue jacket comes with a specially shaped pocket that prevents loose coins from -- ---- out.",
+          "options": [
+            {
+              "label": "A",
+              "text": "drop"
+            },
+            {
+              "label": "B",
+              "text": "drops"
+            },
+            {
+              "label": "C",
+              "text": "dropped"
+            }
+          ],
+          "correctAnswer": ""
+        },
+        {
+          "id": "u04-q36-33",
+          "number": 36,
+          "prompt": "Mr. Schweizer has worked under my------- as an editorial assistant for the past five years.",
+          "options": [
+            {
+              "label": "A",
+              "text": "supervise"
+            },
+            {
+              "label": "B",
+              "text": "supervises"
+            },
+            {
+              "label": "C",
+              "text": "supervised"
+            },
+            {
+              "label": "D",
+              "text": "supervision (D) dropping"
+            }
+          ],
+          "correctAnswer": ""
+        },
+        {
+          "id": "u04-q37-34",
+          "number": 37,
+          "prompt": "Unlike traditional book publishers, P-Gram Books focuses ------ on producing audio books that can be downloaded from tho Internet.",
+          "options": [
+            {
+              "label": "A",
+              "text": "exclusively"
+            },
+            {
+              "label": "B",
+              "text": "exclusive"
+            },
+            {
+              "label": "C",
+              "text": "exclusives"
+            },
+            {
+              "label": "D",
+              "text": "exclusivity"
+            }
+          ],
+          "correctAnswer": ""
+        },
+        {
+          "id": "u04-q38-35",
+          "number": 38,
+          "prompt": "One reason that the economy of the country is doing so well is that people now have more discretionary funds at their ------",
+          "options": [
+            {
+              "label": "A",
+              "text": "dispose"
+            },
+            {
+              "label": "B",
+              "text": "disposing"
+            },
+            {
+              "label": "C",
+              "text": "disposal"
+            },
+            {
+              "label": "D",
+              "text": "disposes"
+            }
+          ],
+          "correctAnswer": ""
+        }
+      ]
+    },
+    {
+      "id": "u04-set-2",
+      "title": "Luyện tập Từ loại — Phần 2 (Câu 39–76)",
+      "subtitle": "35 câu Part 5 chuyên sâu về từ loại",
+      "kind": "part5",
+      "instructions": "Xác định từ loại cần điền (N / Adj / Adv / V) dựa trên cấu trúc trước và sau chỗ trống.",
+      "questions": [
+        {
+          "id": "u04-q39-36",
+          "number": 39,
+          "prompt": "Mr. Uemura declined to ------ on rumors about how many medicines the drug manufacturer had in development.",
+          "options": [
+            {
+              "label": "A",
+              "text": "commenting"
+            },
+            {
+              "label": "B",
+              "text": "commentary"
+            },
+            {
+              "label": "C",
+              "text": "comment"
+            },
+            {
+              "label": "D",
+              "text": "comments"
+            }
+          ],
+          "correctAnswer": ""
+        },
+        {
+          "id": "u04-q40-37",
+          "number": 40,
+          "prompt": "Recent sales figures contrast ------ with those prior to the launch of Lido Foods’ aggressive advertising campaign.",
+          "options": [
+            {
+              "label": "A",
+              "text": "sharp"
+            },
+            {
+              "label": "B",
+              "text": "sharper"
+            },
+            {
+              "label": "C",
+              "text": "sharply"
+            },
+            {
+              "label": "D",
+              "text": "sharpness"
+            }
+          ],
+          "correctAnswer": ""
+        },
+        {
+          "id": "u04-q41-38",
+          "number": 41,
+          "prompt": "OE Furniture Company is------ to providing contemporary furniture at old-fashioned prices.",
+          "options": [
+            {
+              "label": "A",
+              "text": "dedication"
+            },
+            {
+              "label": "B",
+              "text": "dedicates"
+            },
+            {
+              "label": "C",
+              "text": "dedicated"
+            },
+            {
+              "label": "D",
+              "text": "dedicating"
+            }
+          ],
+          "correctAnswer": ""
+        },
+        {
+          "id": "u04-q42-39",
+          "number": 42,
+          "prompt": "While offering similar vacation packages, travel agencies may charge...different prices.",
+          "options": [
+            {
+              "label": "A",
+              "text": "markedly"
+            },
+            {
+              "label": "B",
+              "text": "marked"
+            },
+            {
+              "label": "C",
+              "text": "marks"
+            },
+            {
+              "label": "D",
+              "text": "marking"
+            }
+          ],
+          "correctAnswer": ""
+        },
+        {
+          "id": "u04-q43-40",
+          "number": 43,
+          "prompt": "Researchers at Gasnite Company have developed an improved method of ------ fuel from industrial waste materials.",
+          "options": [
+            {
+              "label": "A",
+              "text": "extraction"
+            },
+            {
+              "label": "B",
+              "text": "extracts"
+            },
+            {
+              "label": "C",
+              "text": "extracted"
+            },
+            {
+              "label": "D",
+              "text": "extracting"
+            }
+          ],
+          "correctAnswer": ""
+        },
+        {
+          "id": "u04-q44-41",
+          "number": 44,
+          "prompt": "All passengers should present their ------ documents at the check-in counter.",
+          "options": [
+            {
+              "label": "A",
+              "text": "boarded"
+            },
+            {
+              "label": "B",
+              "text": "boarding"
+            },
+            {
+              "label": "C",
+              "text": "to board"
+            },
+            {
+              "label": "D",
+              "text": "boards"
+            }
+          ],
+          "correctAnswer": ""
+        },
+        {
+          "id": "u04-q45-42",
+          "number": 45,
+          "prompt": "Because the statistics she used came from a ------ source, Ms. Unger was confident that her model for predicting weather patterns would 46. The recent increase in tourism has done less to improve the business of small retailers in this area than we ------ predicted. give accurate results.",
+          "options": [
+            {
+              "label": "A",
+              "text": "reliably"
+            },
+            {
+              "label": "B",
+              "text": "reliable"
+            },
+            {
+              "label": "C",
+              "text": "relying"
+            },
+            {
+              "label": "D",
+              "text": "relies (A) original (B) originally (C) originated (D) originality"
+            }
+          ],
+          "correctAnswer": ""
+        },
+        {
+          "id": "u04-q47-43",
+          "number": 47,
+          "prompt": "Once the berries are harvested, Green Fields Farms washes and packages the fruit for ------ to retail stores.",
+          "options": [
+            {
+              "label": "A",
+              "text": "distribute"
+            },
+            {
+              "label": "B",
+              "text": "distributed"
+            },
+            {
+              "label": "C",
+              "text": "distribution"
+            },
+            {
+              "label": "D",
+              "text": "distributional"
+            }
+          ],
+          "correctAnswer": ""
+        },
+        {
+          "id": "u04-q48-44",
+          "number": 48,
+          "prompt": "Dr. Marsha Herbert’s illustrations were clear enough to make her presentation ------ understandable.",
+          "options": [
+            {
+              "label": "A",
+              "text": "easily"
+            },
+            {
+              "label": "B",
+              "text": "easier"
+            },
+            {
+              "label": "C",
+              "text": "easy"
+            },
+            {
+              "label": "D",
+              "text": "ease"
+            }
+          ],
+          "correctAnswer": ""
+        },
+        {
+          "id": "u04-q49-45",
+          "number": 49,
+          "prompt": "The clothing shop is------- because it sells quality uniforms at competitive prices.",
+          "options": [
+            {
+              "label": "A",
+              "text": "successful"
+            },
+            {
+              "label": "B",
+              "text": "success"
+            },
+            {
+              "label": "C",
+              "text": "succeed"
+            },
+            {
+              "label": "D",
+              "text": "successfully"
+            }
+          ],
+          "correctAnswer": ""
+        },
+        {
+          "id": "u04-q50-46",
+          "number": 50,
+          "prompt": "Next Thursday the Lambert Historical Society will present ------ methods for learning more about the history of your home.",
+          "options": [
+            {
+              "label": "A",
+              "text": "specify"
+            },
+            {
+              "label": "B",
+              "text": "specifying"
+            },
+            {
+              "label": "C",
+              "text": "specific"
+            },
+            {
+              "label": "D",
+              "text": "specifications"
+            }
+          ],
+          "correctAnswer": ""
+        },
+        {
+          "id": "u04-q51-47",
+          "number": 51,
+          "prompt": "The guest speaker highlighted some ideas for ------ introducing change in the workplace.",
+          "options": [
+            {
+              "label": "A",
+              "text": "success"
+            },
+            {
+              "label": "B",
+              "text": "succeed"
+            },
+            {
+              "label": "C",
+              "text": "succeeding"
+            },
+            {
+              "label": "D",
+              "text": "successfully"
+            }
+          ],
+          "correctAnswer": ""
+        },
+        {
+          "id": "u04-q52-48",
+          "number": 52,
+          "prompt": "Costs for building materials, such as cement, steel, and wood, rose ------ last quarter, lowering the profits of most construction companies.",
+          "options": [
+            {
+              "label": "A",
+              "text": "sharp"
+            },
+            {
+              "label": "B",
+              "text": "sharpness"
+            },
+            {
+              "label": "C",
+              "text": "sharply"
+            },
+            {
+              "label": "D",
+              "text": "sharpen"
+            }
+          ],
+          "correctAnswer": ""
+        },
+        {
+          "id": "u04-q53-49",
+          "number": 53,
+          "prompt": "International experience is the main------- that separates Mr. Sloan from the other candidates for the position.",
+          "options": [
+            {
+              "label": "A",
+              "text": "qualified"
+            },
+            {
+              "label": "B",
+              "text": "qualification 54. The hotel’s quiet mountain setting provides a ------ change for visitors who live in a crowded city. (A) refreshing (B) refreshment"
+            },
+            {
+              "label": "C",
+              "text": "qualify"
+            },
+            {
+              "label": "D",
+              "text": "qualifying (C) refreshed (D) refresh"
+            }
+          ],
+          "correctAnswer": ""
+        },
+        {
+          "id": "u04-q55-50",
+          "number": 55,
+          "prompt": "Following Ms. Agio’s appointment to the board of directors, the firm’s investment strategy was -------- reevaluated.",
+          "options": [
+            {
+              "label": "A",
+              "text": "thoroughly"
+            },
+            {
+              "label": "B",
+              "text": "thorough"
+            },
+            {
+              "label": "C",
+              "text": "thoroughness"
+            },
+            {
+              "label": "D",
+              "text": "more thorough"
+            }
+          ],
+          "correctAnswer": ""
+        },
+        {
+          "id": "u04-q56-51",
+          "number": 56,
+          "prompt": "Improvements in the manufacturing process resulted in greater ---- in the production of wood furniture.",
+          "options": [
+            {
+              "label": "A",
+              "text": "consistency"
+            },
+            {
+              "label": "B",
+              "text": "consisting"
+            },
+            {
+              "label": "C",
+              "text": "consistently"
+            },
+            {
+              "label": "D",
+              "text": "consistent"
+            }
+          ],
+          "correctAnswer": ""
+        },
+        {
+          "id": "u04-q57-52",
+          "number": 57,
+          "prompt": "In order to keep prices-------, Kim’s Bakery will begin making its breads and cakes on the premises.",
+          "options": [
+            {
+              "label": "A",
+              "text": "reasonable"
+            },
+            {
+              "label": "B",
+              "text": "reasonably"
+            },
+            {
+              "label": "C",
+              "text": "reasoning"
+            },
+            {
+              "label": "D",
+              "text": "reason"
+            }
+          ],
+          "correctAnswer": ""
+        },
+        {
+          "id": "u04-q58-53",
+          "number": 58,
+          "prompt": "Our contact information is printed on the back cover of the manual so that you may ---- refer to it.",
+          "options": [
+            {
+              "label": "A",
+              "text": "ease"
+            },
+            {
+              "label": "B",
+              "text": "easy"
+            },
+            {
+              "label": "C",
+              "text": "easiest"
+            },
+            {
+              "label": "D",
+              "text": "easily"
+            }
+          ],
+          "correctAnswer": ""
+        },
+        {
+          "id": "u04-q59-54",
+          "number": 59,
+          "prompt": "Mr. Montrose’s-------in his job search has resulted in employment offers from three companies.",
+          "options": [
+            {
+              "label": "A",
+              "text": "persist"
+            },
+            {
+              "label": "B",
+              "text": "persisted"
+            },
+            {
+              "label": "C",
+              "text": "persistently"
+            },
+            {
+              "label": "D",
+              "text": "persistence"
+            }
+          ],
+          "correctAnswer": ""
+        },
+        {
+          "id": "u04-q60-55",
+          "number": 60,
+          "prompt": "Recent data indicate that the------ of water in Orlova Valley has dropped over the last two years.",
+          "options": [
+            {
+              "label": "A",
+              "text": "consume"
+            },
+            {
+              "label": "B",
+              "text": "consumer"
+            },
+            {
+              "label": "C",
+              "text": "consumption"
+            },
+            {
+              "label": "D",
+              "text": "consumed"
+            }
+          ],
+          "correctAnswer": ""
+        },
+        {
+          "id": "u04-q61-56",
+          "number": 61,
+          "prompt": "The advertising budget is divided -------- among the three divisions in the marketing department.",
+          "options": [
+            {
+              "label": "A",
+              "text": "equal"
+            },
+            {
+              "label": "B",
+              "text": "equals"
+            },
+            {
+              "label": "C",
+              "text": "equality"
+            },
+            {
+              "label": "D",
+              "text": "equally"
+            }
+          ],
+          "correctAnswer": ""
+        },
+        {
+          "id": "u04-q62-57",
+          "number": 62,
+          "prompt": "According to an informal survey, the sales goal set by the management team seems ------ to most of ths staff.",
+          "options": [
+            {
+              "label": "A",
+              "text": "realist"
+            },
+            {
+              "label": "B",
+              "text": "realism"
+            },
+            {
+              "label": "C",
+              "text": "realistic"
+            },
+            {
+              "label": "D",
+              "text": "realistically"
+            }
+          ],
+          "correctAnswer": ""
+        },
+        {
+          "id": "u04-q63-58",
+          "number": 63,
+          "prompt": "Because the packaging machines ---- break down on the assembly line, factory officials 64. It is widely believed by medical practitioners that a nutritious, well balanced have decided to replace them.",
+          "options": [
+            {
+              "label": "A",
+              "text": "repeat"
+            },
+            {
+              "label": "B",
+              "text": "repeatedly"
+            },
+            {
+              "label": "C",
+              "text": "repeated"
+            },
+            {
+              "label": "D",
+              "text": "repetition diet increases energy and---- (A) alert (B) alerts (C) alerted (D) alertness"
+            }
+          ],
+          "correctAnswer": ""
+        },
+        {
+          "id": "u04-q65-59",
+          "number": 65,
+          "prompt": "The MNS Railroad’s most------ passenger route runs through the White Mountain region and the Still River valley",
+          "options": [
+            {
+              "label": "A",
+              "text": "picture"
+            },
+            {
+              "label": "B",
+              "text": "pictures"
+            },
+            {
+              "label": "C",
+              "text": "picturing"
+            },
+            {
+              "label": "D",
+              "text": "picturesque"
+            }
+          ],
+          "correctAnswer": ""
+        },
+        {
+          "id": "u04-q66-60",
+          "number": 66,
+          "prompt": "We are pleased to offer you a complimentary copy of our----- magazine. Office innovations.",
+          "options": [
+            {
+              "label": "A",
+              "text": "popularly"
+            },
+            {
+              "label": "B",
+              "text": "popularity"
+            },
+            {
+              "label": "C",
+              "text": "popular"
+            },
+            {
+              "label": "D",
+              "text": "popularize"
+            }
+          ],
+          "correctAnswer": ""
+        },
+        {
+          "id": "u04-q67-61",
+          "number": 67,
+          "prompt": "One of Mr. Oh’s primary duties is the ------ of the corporate food service.",
+          "options": [
+            {
+              "label": "A",
+              "text": "manage"
+            },
+            {
+              "label": "B",
+              "text": "manages"
+            },
+            {
+              "label": "C",
+              "text": "manageable"
+            },
+            {
+              "label": "D",
+              "text": "managemen"
+            }
+          ],
+          "correctAnswer": ""
+        },
+        {
+          "id": "u04-q68-62",
+          "number": 68,
+          "prompt": "Takeda Electronics has been the area’s most ----- energy supplier for more than twenty years.",
+          "options": [
+            {
+              "label": "A",
+              "text": "relying"
+            },
+            {
+              "label": "B",
+              "text": "reliable"
+            },
+            {
+              "label": "C",
+              "text": "reliability"
+            },
+            {
+              "label": "D",
+              "text": "reliably"
+            }
+          ],
+          "correctAnswer": ""
+        },
+        {
+          "id": "u04-q69-63",
+          "number": 69,
+          "prompt": "Mi-Sun Park’s artwork------- combines classical elements with modern materials and techniques.",
+          "options": [
+            {
+              "label": "A",
+              "text": "skill"
+            },
+            {
+              "label": "B",
+              "text": "skilled"
+            },
+            {
+              "label": "C",
+              "text": "skillful"
+            },
+            {
+              "label": "D",
+              "text": "skillfully"
+            }
+          ],
+          "correctAnswer": ""
+        },
+        {
+          "id": "u04-q70-64",
+          "number": 70,
+          "prompt": "Ms. Gupta has earned the ------ not only of her colleagues in the law firm but also of the clients she represents.",
+          "options": [
+            {
+              "label": "A",
+              "text": "respect"
+            },
+            {
+              "label": "B",
+              "text": "respectable"
+            },
+            {
+              "label": "C",
+              "text": "respectably"
+            },
+            {
+              "label": "D",
+              "text": "respecting"
+            }
+          ],
+          "correctAnswer": ""
+        },
+        {
+          "id": "u04-q71-65",
+          "number": 71,
+          "prompt": "----- of the shipment should be expected Within ten days.",
+          "options": [
+            {
+              "label": "A",
+              "text": "Receive"
+            },
+            {
+              "label": "B",
+              "text": "Received"
+            },
+            {
+              "label": "C",
+              "text": "Receivable"
+            },
+            {
+              "label": "D",
+              "text": "Receipt"
+            }
+          ],
+          "correctAnswer": ""
+        },
+        {
+          "id": "u04-q72-66",
+          "number": 72,
+          "prompt": "Because the teams in Beijing and Lisbon must work together closely, email is the ----- method of communication for this project.",
+          "options": [
+            {
+              "label": "A",
+              "text": "prefer"
+            },
+            {
+              "label": "B",
+              "text": "preferred"
+            },
+            {
+              "label": "C",
+              "text": "preferably"
+            },
+            {
+              "label": "D",
+              "text": "preference"
+            }
+          ],
+          "correctAnswer": ""
+        },
+        {
+          "id": "u04-q73-67",
+          "number": 73,
+          "prompt": "Coffee packs from Pure Brew Coffee are available in a ----- of flavors.",
+          "options": [
+            {
+              "label": "A",
+              "text": "varying"
+            },
+            {
+              "label": "B",
+              "text": "variety"
+            },
+            {
+              "label": "C",
+              "text": "varies"
+            },
+            {
+              "label": "D",
+              "text": "varied"
+            }
+          ],
+          "correctAnswer": ""
+        },
+        {
+          "id": "u04-q74-68",
+          "number": 74,
+          "prompt": "Atro Air is not responsible for any ------ belongings that passengers may leave onboard an Atro aircraft.",
+          "options": [
+            {
+              "label": "A",
+              "text": "personally"
+            },
+            {
+              "label": "B",
+              "text": "personality"
+            },
+            {
+              "label": "C",
+              "text": "personal"
+            },
+            {
+              "label": "D",
+              "text": "personalize"
+            }
+          ],
+          "correctAnswer": ""
+        },
+        {
+          "id": "u04-q75-69",
+          "number": 75,
+          "prompt": "Tolus Restaurant is temporarily closed for - -----and will reopen on September 7.",
+          "options": [
+            {
+              "label": "A",
+              "text": "renovates"
+            },
+            {
+              "label": "B",
+              "text": "renovated"
+            },
+            {
+              "label": "C",
+              "text": "renovations"
+            },
+            {
+              "label": "D",
+              "text": "renovate"
+            }
+          ],
+          "correctAnswer": ""
+        },
+        {
+          "id": "u04-q76-70",
+          "number": 76,
+          "prompt": "The views expressed on the editorial page are those of the writers alone and do not------ reflect the opinions of East City News.",
+          "options": [
+            {
+              "label": "A",
+              "text": "necessarily"
+            },
+            {
+              "label": "B",
+              "text": "necessity"
+            },
+            {
+              "label": "C",
+              "text": "necessitate"
+            },
+            {
+              "label": "D",
+              "text": "necessary"
+            }
+          ],
+          "correctAnswer": ""
+        }
+      ]
+    },
+    {
+      "id": "u04-set-3",
+      "title": "Luyện tập Từ loại — Phần 3 (Câu 77–99)",
+      "subtitle": "21 câu Part 5 chuyên sâu về từ loại",
+      "kind": "part5",
+      "instructions": "Xác định từ loại cần điền (N / Adj / Adv / V) dựa trên cấu trúc trước và sau chỗ trống.",
+      "questions": [
+        {
+          "id": "u04-q77-71",
+          "number": 77,
+          "prompt": "In------- of the fine seasonal weather, Minnie’s Southern Kitchen will be opening its patio area for dining beginning on April 5.",
+          "options": [
+            {
+              "label": "A",
+              "text": "considering"
+            },
+            {
+              "label": "B",
+              "text": "considered"
+            },
+            {
+              "label": "C",
+              "text": "consideration"
+            },
+            {
+              "label": "D",
+              "text": "considerable"
+            }
+          ],
+          "correctAnswer": ""
+        },
+        {
+          "id": "u04-q78-72",
+          "number": 78,
+          "prompt": "To help the sales representatives advance their ----- speaking skills, Mr. Cho Will provide a training workshop on Thursday.",
+          "options": [
+            {
+              "label": "A",
+              "text": "persuasive"
+            },
+            {
+              "label": "B",
+              "text": "persuades"
+            },
+            {
+              "label": "C",
+              "text": "persuaded"
+            },
+            {
+              "label": "D",
+              "text": "persuasively"
+            }
+          ],
+          "correctAnswer": ""
+        },
+        {
+          "id": "u04-q79-73",
+          "number": 79,
+          "prompt": "Because of a ------- increase in profits this quarter, Tyro Sportswear employees will receive their first-ever year-end bonus.",
+          "options": [
+            {
+              "label": "A",
+              "text": "dramatically"
+            },
+            {
+              "label": "B",
+              "text": "dramatize"
+            },
+            {
+              "label": "C",
+              "text": "dramatic"
+            },
+            {
+              "label": "D",
+              "text": "drama"
+            }
+          ],
+          "correctAnswer": ""
+        },
+        {
+          "id": "u04-q80-74",
+          "number": 80,
+          "prompt": "Due to its need for ------- repairs, the Paliot 12Z conveyor belt is scheduled to be replaced by a more efficient model.",
+          "options": [
+            {
+              "label": "A",
+              "text": "frequent"
+            },
+            {
+              "label": "B",
+              "text": "frequently"
+            },
+            {
+              "label": "C",
+              "text": "frequency"
+            },
+            {
+              "label": "D",
+              "text": "frequents"
+            }
+          ],
+          "correctAnswer": ""
+        },
+        {
+          "id": "u04-q81-75",
+          "number": 81,
+          "prompt": "------- demonstrating an impressive work ethic, Ms. Hyun often takes on extra projects in addition to her regular workload. 82. In her latest article in Earthbound Science Journal, ecologist Mei Ling offers a ------ review of Paul Winthrop's research on drought",
+          "options": [
+            {
+              "label": "A",
+              "text": "Consistently"
+            },
+            {
+              "label": "B",
+              "text": "Consistency"
+            },
+            {
+              "label": "C",
+              "text": "Consisted"
+            },
+            {
+              "label": "D",
+              "text": "Consistent resistance. (A) critic (B) critical (C) criticize (D) critically"
+            }
+          ],
+          "correctAnswer": ""
+        },
+        {
+          "id": "u04-q83-76",
+          "number": 83,
+          "prompt": "Evergo’s latest hiking shoe, the Rugged Wear Trekker, is ------ named for its durability and strength.",
+          "options": [
+            {
+              "label": "A",
+              "text": "suitably"
+            },
+            {
+              "label": "B",
+              "text": "suitable"
+            },
+            {
+              "label": "C",
+              "text": "suitability"
+            },
+            {
+              "label": "D",
+              "text": "suitableness"
+            }
+          ],
+          "correctAnswer": ""
+        },
+        {
+          "id": "u04-q84-77",
+          "number": 84,
+          "prompt": "Ms. Yasuda's ------- in managing difficult projects has earned her respect from colleagues and company officials.",
+          "options": [
+            {
+              "label": "A",
+              "text": "succeed"
+            },
+            {
+              "label": "B",
+              "text": "success"
+            },
+            {
+              "label": "C",
+              "text": "succeeds"
+            },
+            {
+              "label": "D",
+              "text": "successful"
+            }
+          ],
+          "correctAnswer": ""
+        },
+        {
+          "id": "u04-q85-78",
+          "number": 85,
+          "prompt": "In order to be more ------ to its customers, the Jeness Department Store has added a customer feedback section to its Web site.",
+          "options": [
+            {
+              "label": "A",
+              "text": "response"
+            },
+            {
+              "label": "B",
+              "text": "responded"
+            },
+            {
+              "label": "C",
+              "text": "responsive"
+            },
+            {
+              "label": "D",
+              "text": "responder"
+            }
+          ],
+          "correctAnswer": ""
+        },
+        {
+          "id": "u04-q86-79",
+          "number": 86,
+          "prompt": "Janning Footwear's marketing campaign was ------ aimed at young adults in an attempt to broaden its customer base.",
+          "options": [
+            {
+              "label": "A",
+              "text": "specify"
+            },
+            {
+              "label": "B",
+              "text": "specific"
+            },
+            {
+              "label": "C",
+              "text": "specifically"
+            },
+            {
+              "label": "D",
+              "text": "specifies"
+            }
+          ],
+          "correctAnswer": ""
+        },
+        {
+          "id": "u04-q87-80",
+          "number": 87,
+          "prompt": "Some researchers believe that multi-tasking ------- affects workers' concentration and productivity.",
+          "options": [
+            {
+              "label": "A",
+              "text": "adverse"
+            },
+            {
+              "label": "B",
+              "text": "adversity"
+            },
+            {
+              "label": "C",
+              "text": "adversities"
+            },
+            {
+              "label": "D",
+              "text": "adversely"
+            }
+          ],
+          "correctAnswer": ""
+        },
+        {
+          "id": "u04-q88-81",
+          "number": 88,
+          "prompt": "Purchase order organizer software is a flexible sales and purchase record management utility that keeps track of all business-related activities in an----- -- manner.",
+          "options": [
+            {
+              "label": "A",
+              "text": "efficiency"
+            },
+            {
+              "label": "B",
+              "text": "efficiently"
+            },
+            {
+              "label": "C",
+              "text": "efficiencies"
+            },
+            {
+              "label": "D",
+              "text": "efficient"
+            }
+          ],
+          "correctAnswer": ""
+        },
+        {
+          "id": "u04-q89-82",
+          "number": 89,
+          "prompt": "Zarina Bekker's new autumn collection features skirts in a ------ variety of colors and fabrics.",
+          "options": [
+            {
+              "label": "A",
+              "text": "wide 90. Customers may return any item within 30 days if they are not ------- with their purchase. (A) satisfactory"
+            },
+            {
+              "label": "B",
+              "text": "satisfaction (B) width"
+            },
+            {
+              "label": "C",
+              "text": "widen"
+            },
+            {
+              "label": "D",
+              "text": "widely (C) satisfied (D) satisfy"
+            }
+          ],
+          "correctAnswer": ""
+        },
+        {
+          "id": "u04-q91-83",
+          "number": 91,
+          "prompt": "The local center for Augen Care, Inc., coordinates distribution of its eyeglasses to a -- ----- area of theNorthwest",
+          "options": [
+            {
+              "label": "A",
+              "text": "broadly"
+            },
+            {
+              "label": "B",
+              "text": "broadness"
+            },
+            {
+              "label": "C",
+              "text": "broaden"
+            },
+            {
+              "label": "D",
+              "text": "broad"
+            }
+          ],
+          "correctAnswer": ""
+        },
+        {
+          "id": "u04-q92-84",
+          "number": 92,
+          "prompt": "Once invoices arrive in the office, they should be processed ------- in order to maintain accurate records.",
+          "options": [
+            {
+              "label": "A",
+              "text": "prompt"
+            },
+            {
+              "label": "B",
+              "text": "promptly"
+            },
+            {
+              "label": "C",
+              "text": "promptness"
+            },
+            {
+              "label": "D",
+              "text": "more prompt"
+            }
+          ],
+          "correctAnswer": ""
+        },
+        {
+          "id": "u04-q93-85",
+          "number": 93,
+          "prompt": "Denton's city planning committee will ------ - place recycling receptacles at the entrances of Fairview Park.",
+          "options": [
+            {
+              "label": "A",
+              "text": "strategy"
+            },
+            {
+              "label": "B",
+              "text": "strategically"
+            },
+            {
+              "label": "C",
+              "text": "strategic"
+            },
+            {
+              "label": "D",
+              "text": "strategize"
+            }
+          ],
+          "correctAnswer": ""
+        },
+        {
+          "id": "u04-q94-86",
+          "number": 94,
+          "prompt": "Harrier Construction employs a group of contractors whose ------ knowledge and experience translate into quality workmanship.",
+          "options": [
+            {
+              "label": "A",
+              "text": "collect"
+            },
+            {
+              "label": "B",
+              "text": "collectively"
+            },
+            {
+              "label": "C",
+              "text": "collective"
+            },
+            {
+              "label": "D",
+              "text": "collection"
+            }
+          ],
+          "correctAnswer": ""
+        },
+        {
+          "id": "u04-q95-87",
+          "number": 95,
+          "prompt": "For clients seeking environmentally conscious commercial and residential construction, Green Spaces Ltd. provides an affordable -------",
+          "options": [
+            {
+              "label": "A",
+              "text": "alternated"
+            },
+            {
+              "label": "B",
+              "text": "alternating"
+            },
+            {
+              "label": "C",
+              "text": "alternatively"
+            },
+            {
+              "label": "D",
+              "text": "alternative"
+            }
+          ],
+          "correctAnswer": ""
+        },
+        {
+          "id": "u04-q96-88",
+          "number": 96,
+          "prompt": "The Watdee Marketing Firm will guide you in ------ promoting your product to the most desirable business customers.",
+          "options": [
+            {
+              "label": "A",
+              "text": "creatively"
+            },
+            {
+              "label": "B",
+              "text": "create"
+            },
+            {
+              "label": "C",
+              "text": "creative"
+            },
+            {
+              "label": "D",
+              "text": "created"
+            }
+          ],
+          "correctAnswer": ""
+        },
+        {
+          "id": "u04-q97-89",
+          "number": 97,
+          "prompt": "Winthrop Strategies is seeking to employ a ------ individual who consistently meets deadlines.",
+          "options": [
+            {
+              "label": "A",
+              "text": "motivate"
+            },
+            {
+              "label": "B",
+              "text": "motivated"
+            },
+            {
+              "label": "C",
+              "text": "motivation"
+            },
+            {
+              "label": "D",
+              "text": "motivations"
+            }
+          ],
+          "correctAnswer": ""
+        },
+        {
+          "id": "u04-q98-90",
+          "number": 98,
+          "prompt": "Participants in the Mumbai Business Seminars must pay a small fee to cover the cost of materials and -------",
+          "options": [
+            {
+              "label": "A",
+              "text": "to supply"
+            },
+            {
+              "label": "B",
+              "text": "supplied"
+            },
+            {
+              "label": "C",
+              "text": "supplier"
+            },
+            {
+              "label": "D",
+              "text": "supplies"
+            }
+          ],
+          "correctAnswer": ""
+        },
+        {
+          "id": "u04-q99-91",
+          "number": 99,
+          "prompt": "Current job ------- at Elite Insurance Company have been posted on the internal Web site and on major Internet job-search sites.",
+          "options": [
+            {
+              "label": "A",
+              "text": "open"
+            },
+            {
+              "label": "B",
+              "text": "openings"
+            },
+            {
+              "label": "C",
+              "text": "opened"
+            },
+            {
+              "label": "D",
+              "text": "opens"
+            }
+          ],
+          "correctAnswer": ""
+        }
+      ]
+    }
+  ],
+  "theoryCount": 2,
+  "exerciseSetCount": 3,
+  "totalQuestions": 91
+}

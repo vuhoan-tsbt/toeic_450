@@ -1,0 +1,1168 @@
+{
+  "id": "unit-20",
+  "lessonNumber": 20,
+  "title": "LESSON 20 – PART 3: CÂU HỎI BẢNG BIỂU, MAP & ÔN TẬP",
+  "shortTitle": "Part 3: Dạng Bảng biểu/Map & ETS Actual Test",
+  "skill": "listening",
+  "part": "Part 3",
+  "pageRange": "269–280",
+  "description": "Phân tích câu hỏi ý định người nói (Intention) và câu hỏi kết hợp Bảng biểu/Bản đồ (Graphic), luyện Track 77–81.",
+  "tracks": [
+    77,
+    78,
+    79,
+    80,
+    81
+  ],
+  "theory": [
+    {
+      "id": "u20-th-1",
+      "title": "2 Dạng câu hỏi mới trọng tâm của Part 3",
+      "badge": "Chiến thuật",
+      "blocks": [
+        {
+          "type": "list",
+          "heading": "1. Câu hỏi hàm ý (What does the speaker mean when she/he says '...')",
+          "items": [
+            "Không dịch nghĩa đen câu trong ngoặc kép — hãy lắng nghe câu NGAY TRƯỚC và NGAY SAU câu trích dẫn để hiểu ngữ cảnh.",
+            "VD: 'I really can't say. I have a meeting with my manager tomorrow morning' -> hàm ý 'She cannot make a commitment yet'."
+          ]
+        },
+        {
+          "type": "list",
+          "heading": "2. Câu hỏi kết hợp Bảng biểu / Sơ đồ (Look at the graphic...)",
+          "items": [
+            "Trong audio người nói KHÔNG đọc trực tiếp đáp án (cột A), mà đọc thông tin ở cột B (giá tiền, ngày giờ, tên phòng) để bạn tự dóng sang cột A.",
+            "Trước khi nghe, hãy nhìn lướt các tiêu đề cột và điểm khác biệt giữa 4 lựa chọn A/B/C/D."
+          ]
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "u20-exam",
+      "title": "I. Examination — Phân tích câu hỏi Hàm ý & Bảng biểu",
+      "subtitle": "3 câu mẫu",
+      "kind": "part3",
+      "questions": [
+        {
+          "id": "u20-exam-q41-1",
+          "number": 41,
+          "prompt": "Where do the speakers most likely work?",
+          "options": [
+            {
+              "label": "A",
+              "text": "At an advertising firm"
+            },
+            {
+              "label": "B",
+              "text": "At a bank"
+            },
+            {
+              "label": "C",
+              "text": "At a law office"
+            },
+            {
+              "label": "D",
+              "text": "At a travel agency"
+            }
+          ],
+          "correctAnswer": "A"
+        },
+        {
+          "id": "u20-exam-q42-2",
+          "number": 42,
+          "prompt": "What does the woman mean when she says, “I really can’t say”?",
+          "options": [
+            {
+              "label": "A",
+              "text": "She is not allowed to repeat certain information"
+            },
+            {
+              "label": "B",
+              "text": "She cannot make a commitment yet."
+            },
+            {
+              "label": "C",
+              "text": "She should leave for an appointment"
+            },
+            {
+              "label": "D",
+              "text": "She has to correct some errors in a report"
+            }
+          ],
+          "correctAnswer": "B"
+        },
+        {
+          "id": "u20-exam-q43-3",
+          "number": 43,
+          "prompt": "What does the man propose?",
+          "options": [
+            {
+              "label": "A",
+              "text": "Making travel arrangements"
+            },
+            {
+              "label": "B",
+              "text": "Preparing a contract"
+            },
+            {
+              "label": "C",
+              "text": "Joining a meeting"
+            },
+            {
+              "label": "D",
+              "text": "Reviewing a report M. Hi Tricia, I was just looking over the advertisement that you finished for Jenning Bank, and you did a wonderful job. W. Thanks, it was a great campaign to work on. M. Would you consider joining my t eam for our new contract with Circle Bookings? They’re a popular travel Web site, and they’re looking to expand their market with some advertisements. W. It sounds exciting, but at this point I really can’t say. I have a meeting with my manager tomorrow morning though. M. Ok. Would it help if I stop by your meeting and go over the details with both of you? This way, your manager will know what the project entails. Admission Price per Person University student Group of 10 or more Member Nonmember $8 $12 $15 $20 62. What type of event are the speakers discussing? A. A theater performance B. A museum exhibit opening C. A photography workshop D. A live music concert 63. Look at the graphic. What ticket price will the speakers probably pay? A. $8 B. $12 C. $15 D. $20 64. What does the woman suggest the man do? A. Leave work early B. Call a coworker C. Pay with credit card D. Rent some equipment W. Tom, there’s a new theater production opening at the Town Playhouse, and some of us from work a re planning to go. Are you interested? M. Sure, I’ve heard it’s a good play. How much do tickets cost? W. It depends. Look, here’s the information. We already have some more than ten people interested, so we should qualify for that price M. That’s certai nly reasonable. Would that be for this weekend? W. Yes, after work on Friday. Do you want to go? M. Sure, are you going to order the tickets? W. No, Mary Jones in the finance department is. You could give her a call and let her know to include you."
+            }
+          ],
+          "correctAnswer": "C"
+        }
+      ]
+    },
+    {
+      "id": "u20-pl",
+      "title": "II. Power Listening (Track 77–80)",
+      "subtitle": "12 câu thực hành",
+      "kind": "part3",
+      "tracks": [
+        77,
+        78,
+        79,
+        80
+      ],
+      "questions": [
+        {
+          "id": "u20-pl-q1-1",
+          "number": 1,
+          "prompt": "What is the man’s job?",
+          "options": [
+            {
+              "label": "A",
+              "text": "Scientist"
+            },
+            {
+              "label": "B",
+              "text": "Journalist"
+            },
+            {
+              "label": "C",
+              "text": "City official"
+            },
+            {
+              "label": "D",
+              "text": "Engineer"
+            }
+          ],
+          "correctAnswer": "B"
+        },
+        {
+          "id": "u20-pl-q2-2",
+          "number": 2,
+          "prompt": "What has the company done during the past year?",
+          "options": [
+            {
+              "label": "A",
+              "text": "Reduced waste"
+            },
+            {
+              "label": "B",
+              "text": "Increased sales"
+            },
+            {
+              "label": "C",
+              "text": "Started a training program"
+            },
+            {
+              "label": "D",
+              "text": "Marketed new products"
+            }
+          ],
+          "correctAnswer": "A"
+        },
+        {
+          "id": "u20-pl-q3-3",
+          "number": 3,
+          "prompt": "Why does the woman say, “Well, we’d like to”?",
+          "options": [
+            {
+              "label": "A",
+              "text": "To accept an offer"
+            },
+            {
+              "label": "B",
+              "text": "To express doubt"
+            },
+            {
+              "label": "C",
+              "text": "To request an opinion"
+            },
+            {
+              "label": "D",
+              "text": "To give a compliment M. Good morning, Ms. Lee. This is Clyde Anderson from Business Global Magazine. I’m ………. …… ………….. on wa ste reduction programs , and I understand your company has made significant achievements in that regard at your manufacturing plants. W. That right. There are programs in place at our food plants in both Shanghai and Mexico City. We’ve ……… ……… ……… …….. ………. ………… by 40 percent in the last year. M. That’s quite impressive! ……. ……… ………… ……… ……… ………. in the United States soon? W. Well, we’d like to . It might be ……. …… ……… at our California -based plant though. There are a lot of ………….. …….. …………... Track 78"
+            }
+          ],
+          "correctAnswer": "A"
+        },
+        {
+          "id": "u20-pl-q4-4",
+          "number": 4,
+          "prompt": "What most likely will happen next week?",
+          "options": [
+            {
+              "label": "A",
+              "text": "A budget will be finalized"
+            },
+            {
+              "label": "B",
+              "text": "An employee will begin telecommuting"
+            },
+            {
+              "label": "C",
+              "text": "An office renovation project will start"
+            },
+            {
+              "label": "D",
+              "text": "A new branch office will open"
+            }
+          ],
+          "correctAnswer": "C"
+        },
+        {
+          "id": "u20-pl-q5-5",
+          "number": 5,
+          "prompt": "What does the woman offer to do?",
+          "options": [
+            {
+              "label": "A",
+              "text": "Adjust her work hours"
+            },
+            {
+              "label": "B",
+              "text": "Order office supplies"
+            },
+            {
+              "label": "C",
+              "text": "Post a schedule"
+            },
+            {
+              "label": "D",
+              "text": "Expand a training program W. Jeff, I’m wondering who are these plastic desk covers for? M. They’re for us – remember? The contractor stars ……… …….. …….. ……… ………. ……….. next Tuesday. There’ll be a lot of dust, so… W. Ah, I didn’t realize it’s starting so soo n. Will we need to work elsewhere then? M. We’ll stay here. Here’s a ………….. showing …….. …………. the crews will work in each day. Take a look. M. Oh, good. I ……… ………… this on our staff …………. …………."
+            }
+          ],
+          "correctAnswer": "C"
+        },
+        {
+          "id": "u20-pl-q6-6",
+          "number": 6,
+          "prompt": "What does the woman imply when she says, “He’s coming again”?",
+          "options": [
+            {
+              "label": "A",
+              "text": "Some information is incorrect"
+            },
+            {
+              "label": "B",
+              "text": "The man is hard to understand"
+            },
+            {
+              "label": "C",
+              "text": "Some equipment has broken down before"
+            },
+            {
+              "label": "D",
+              "text": "A technician does excellent work M. Sure. That reminds me …. The ………………. will come at eleven to …….. ……… ……… ……….. …………. It’s out of order. W. He’s coming again? M. I’m afraid so. Hopefully it’ll be ……… …….. ……….. ……….. …………… Track 79 Article “Exploring Sicily” “Cheeses of Switzerland” “Budget Tours” “Paris by Bicycle” Deadline March 24 March 24 April 29 May 5"
+            }
+          ],
+          "correctAnswer": "C"
+        },
+        {
+          "id": "u20-pl-q7-7",
+          "number": 7,
+          "prompt": "What does the man ask the woman to do?",
+          "options": [
+            {
+              "label": "A",
+              "text": "Renew a contract"
+            },
+            {
+              "label": "B",
+              "text": "Schedule an interview"
+            },
+            {
+              "label": "C",
+              "text": "Increase the length of an article"
+            },
+            {
+              "label": "D",
+              "text": "Correct a mistake in a document"
+            }
+          ],
+          "correctAnswer": "C"
+        },
+        {
+          "id": "u20-pl-q8-8",
+          "number": 8,
+          "prompt": "Look at the graphic. Which article’s deadline will be changed?",
+          "options": [
+            {
+              "label": "A",
+              "text": "“Exploring Sicily”"
+            },
+            {
+              "label": "B",
+              "text": "“Cheeses of Switzerland”"
+            },
+            {
+              "label": "C",
+              "text": "“Budget Tours”"
+            },
+            {
+              "label": "D",
+              "text": "“Paris by Bicycle”"
+            }
+          ],
+          "correctAnswer": "B"
+        },
+        {
+          "id": "u20-pl-q9-9",
+          "number": 9,
+          "prompt": "What does the woman say she will send the man?",
+          "options": [
+            {
+              "label": "A",
+              "text": "A itinerary M. Hi Lydia, this is Oliver, your editor at European Travels Magazine. Is now a good time to chat? W. Sure. I have a minute M. Great. Would you be able to ……… …….. ……… …………… for your “Exploring Sicily” article to 2,000 words? W. Ok, there’s plenty to cover on the topic. But I ……. ……… ………… due that same day. M. Aha. I see that on your assignment chart. Let’s ………. ……….. ……… …….. …….. ……. ………. by a week – that way you can focus on Sicily. W. Thanks – I appreciate it. By the way. I’ve been ………. ……….. ………… for pieces to write this summer. I’l l ……. …….. …….. …….. …….. …….. …………."
+            },
+            {
+              "label": "B",
+              "text": "An expense report"
+            },
+            {
+              "label": "C",
+              "text": "Notes from a meeting"
+            },
+            {
+              "label": "D",
+              "text": "Ideas for future articles Track 80"
+            }
+          ],
+          "correctAnswer": "D"
+        },
+        {
+          "id": "u20-pl-q10-10",
+          "number": 10,
+          "prompt": "What type of event is the man organizing?",
+          "options": [
+            {
+              "label": "A",
+              "text": "A business conference"
+            },
+            {
+              "label": "B",
+              "text": "A client lunch"
+            },
+            {
+              "label": "C",
+              "text": "A retirement party"
+            },
+            {
+              "label": "D",
+              "text": "A department outing"
+            }
+          ],
+          "correctAnswer": "B"
+        },
+        {
+          "id": "u20-pl-q11-11",
+          "number": 11,
+          "prompt": "What does the woman mention about the café?",
+          "options": [
+            {
+              "label": "A",
+              "text": "Large groups a re hosted in an outdoor space"
+            },
+            {
+              "label": "B",
+              "text": "Cancellations require 24 hours noticed"
+            },
+            {
+              "label": "C",
+              "text": "It received recognition from local dinner"
+            },
+            {
+              "label": "D",
+              "text": "The menu changes seasonally"
+            }
+          ],
+          "correctAnswer": "C"
+        },
+        {
+          "id": "u20-pl-q12-12",
+          "number": 12,
+          "prompt": "Look at the graphic. What menu item does not contain meat?",
+          "options": [
+            {
+              "label": "A",
+              "text": "The soup"
+            },
+            {
+              "label": "B",
+              "text": "The sandwich"
+            },
+            {
+              "label": "C",
+              "text": "The salad"
+            },
+            {
+              "label": "D",
+              "text": "The sampler W. Astley’s Café. May I help you? M. Hi, I’m calling from Turning -Key Software. I’m ……… ……… …….. ……….. outing for my department. Can you ……. …….. …………….. for twenty people? W. Yes. ……. ………… are you interested in? M. Next Thursday, from noon to two o’clock? W. OK. M. Also, ……… …….. ………. ………. …….. ……….. ……... Will they be able to eat at your café? W. Sure. In fact, we were ……….. the ………… ……………. ………………. eatery on the City Food Website. You can see on our menu that some items will have the word “…………..” in their name. …….. ……….. don’t have any ……………… in them. M. Great. I’ll …….. …….. ……… ……….. and call you ……. LUNCH SPECIALS Spicy Valencia Soup Healthy Athens Sandwich Crispy Tripoli Salad Gourmet Marseille Sampler $6 $8 $6 $9"
+            }
+          ],
+          "correctAnswer": "B"
+        }
+      ]
+    },
+    {
+      "id": "u20-act",
+      "title": "III. ETS Actual Test Part 3 (Track 81)",
+      "subtitle": "30 câu · Có đáp án chuẩn từ BUỔI 20",
+      "kind": "part3",
+      "track": 81,
+      "questions": [
+        {
+          "id": "u20-act-q1-1",
+          "number": 1,
+          "prompt": "What does the woman want to do?",
+          "options": [
+            {
+              "label": "A",
+              "text": "Buy a gift for a friend"
+            },
+            {
+              "label": "B",
+              "text": "Have some clothes cleaned"
+            },
+            {
+              "label": "C",
+              "text": "Ship some merchandise"
+            },
+            {
+              "label": "D",
+              "text": "Exchange a purchase"
+            }
+          ],
+          "correctAnswer": "D",
+          "groupLabel": "Hội thoại 1"
+        },
+        {
+          "id": "u20-act-q2-2",
+          "number": 2,
+          "prompt": "What problem does the man mention?",
+          "options": [
+            {
+              "label": "A",
+              "text": "Some equipment is not working"
+            },
+            {
+              "label": "B",
+              "text": "An item is out of stock"
+            },
+            {
+              "label": "C",
+              "text": "Prices have recently increased"
+            },
+            {
+              "label": "D",
+              "text": "A shop is about to close"
+            }
+          ],
+          "correctAnswer": "B"
+        },
+        {
+          "id": "u20-act-q3-3",
+          "number": 3,
+          "prompt": "What does the man offer to check?",
+          "options": [
+            {
+              "label": "A",
+              "text": "The location of another store"
+            },
+            {
+              "label": "B",
+              "text": "The cost of a service"
+            },
+            {
+              "label": "C",
+              "text": "The availability of a size"
+            },
+            {
+              "label": "D",
+              "text": "The date of a delivery"
+            }
+          ],
+          "correctAnswer": "D"
+        },
+        {
+          "id": "u20-act-q4-4",
+          "number": 4,
+          "prompt": "What is the woman’s problem?",
+          "options": [
+            {
+              "label": "A",
+              "text": "She lost her luggage"
+            },
+            {
+              "label": "B",
+              "text": "She missed a flight"
+            },
+            {
+              "label": "C",
+              "text": "She forgot her airplane ticket"
+            },
+            {
+              "label": "D",
+              "text": "She does not know where the gate is"
+            }
+          ],
+          "correctAnswer": "B",
+          "groupLabel": "Hội thoại 2"
+        },
+        {
+          "id": "u20-act-q5-5",
+          "number": 5,
+          "prompt": "Where is the woman’s final destination?",
+          "options": [
+            {
+              "label": "A",
+              "text": "Chicago"
+            },
+            {
+              "label": "B",
+              "text": "New York"
+            },
+            {
+              "label": "C",
+              "text": "Los Angeles"
+            },
+            {
+              "label": "D",
+              "text": "San Francisco"
+            }
+          ],
+          "correctAnswer": "C"
+        },
+        {
+          "id": "u20-act-q6-6",
+          "number": 6,
+          "prompt": "What does the man tell the woman to do?",
+          "options": [
+            {
+              "label": "A",
+              "text": "Present her identification"
+            },
+            {
+              "label": "B",
+              "text": "Call a travel agent"
+            },
+            {
+              "label": "C",
+              "text": "Check her luggage"
+            },
+            {
+              "label": "D",
+              "text": "Go to an airport gate"
+            }
+          ],
+          "correctAnswer": "D"
+        },
+        {
+          "id": "u20-act-q7-7",
+          "number": 7,
+          "prompt": "Where did Flora stay in Valencia?",
+          "options": [
+            {
+              "label": "A",
+              "text": "In a hotel"
+            },
+            {
+              "label": "B",
+              "text": "At a friend’s house"
+            },
+            {
+              "label": "C",
+              "text": "With relatives"
+            },
+            {
+              "label": "D",
+              "text": "At a campsite"
+            }
+          ],
+          "correctAnswer": "A",
+          "groupLabel": "Hội thoại 3"
+        },
+        {
+          "id": "u20-act-q8-8",
+          "number": 8,
+          "prompt": "When did the man go to Valencia?",
+          "options": [
+            {
+              "label": "A",
+              "text": "Last week"
+            },
+            {
+              "label": "B",
+              "text": "Two weeks ago"
+            },
+            {
+              "label": "C",
+              "text": "Last year"
+            },
+            {
+              "label": "D",
+              "text": "Two years ago"
+            }
+          ],
+          "correctAnswer": "C"
+        },
+        {
+          "id": "u20-act-q9-9",
+          "number": 9,
+          "prompt": "How did Flora mainly spend her vacation?",
+          "options": [
+            {
+              "label": "A",
+              "text": "Trying new restaurants"
+            },
+            {
+              "label": "B",
+              "text": "Relaxing on a beach"
+            },
+            {
+              "label": "C",
+              "text": "Shopping in stores"
+            },
+            {
+              "label": "D",
+              "text": "Visiting her family"
+            }
+          ],
+          "correctAnswer": "B"
+        },
+        {
+          "id": "u20-act-q10-10",
+          "number": 10,
+          "prompt": "What are the speakers mainly discussing?",
+          "options": [
+            {
+              "label": "A",
+              "text": "Ways to reduce a travel budget"
+            },
+            {
+              "label": "B",
+              "text": "Places to visit in Vancouver"
+            },
+            {
+              "label": "C",
+              "text": "Possible location for a conference"
+            },
+            {
+              "label": "D",
+              "text": "Plans for an upcoming business trip"
+            }
+          ],
+          "correctAnswer": "D",
+          "groupLabel": "Hội thoại 4"
+        },
+        {
+          "id": "u20-act-q11-11",
+          "number": 11,
+          "prompt": "What problem do the speakers have?",
+          "options": [
+            {
+              "label": "A",
+              "text": "Theirs business cards have not arrived"
+            },
+            {
+              "label": "B",
+              "text": "Their reservations are for the wrong dates"
+            },
+            {
+              "label": "C",
+              "text": "Their transportation arrangements are not complete"
+            },
+            {
+              "label": "D",
+              "text": "Their client in Vancouver is unavailable"
+            }
+          ],
+          "correctAnswer": "C"
+        },
+        {
+          "id": "u20-act-q12-12",
+          "number": 12,
+          "prompt": "What does the woman suggest they do?",
+          "options": [
+            {
+              "label": "A",
+              "text": "Cancel an order"
+            },
+            {
+              "label": "B",
+              "text": "Contact a hotel"
+            },
+            {
+              "label": "C",
+              "text": "Prepare a speech"
+            },
+            {
+              "label": "D",
+              "text": "Postpone a decision"
+            }
+          ],
+          "correctAnswer": "B"
+        },
+        {
+          "id": "u20-act-q13-13",
+          "number": 13,
+          "prompt": "What is the man inquiring about?",
+          "options": [
+            {
+              "label": "A",
+              "text": "A new model"
+            },
+            {
+              "label": "B",
+              "text": "A racing event"
+            },
+            {
+              "label": "C",
+              "text": "A repair service"
+            },
+            {
+              "label": "D",
+              "text": "An accessory"
+            }
+          ],
+          "correctAnswer": "D",
+          "groupLabel": "Hội thoại 5"
+        },
+        {
+          "id": "u20-act-q14-14",
+          "number": 14,
+          "prompt": "What does the man mean when he says, “OK, there we go”?",
+          "options": [
+            {
+              "label": "A",
+              "text": "He was right about a result"
+            },
+            {
+              "label": "B",
+              "text": "He just completed a task"
+            },
+            {
+              "label": "C",
+              "text": "He found the item he wanted"
+            },
+            {
+              "label": "D",
+              "text": "He corrected a mistake"
+            }
+          ],
+          "correctAnswer": "C"
+        },
+        {
+          "id": "u20-act-q15-15",
+          "number": 15,
+          "prompt": "What does the woman encourage the man to take?",
+          "options": [
+            {
+              "label": "A",
+              "text": "An employment application"
+            },
+            {
+              "label": "B",
+              "text": "A discount voucher"
+            },
+            {
+              "label": "C",
+              "text": "A product catalog"
+            },
+            {
+              "label": "D",
+              "text": "A store newsletter"
+            }
+          ],
+          "correctAnswer": "D"
+        },
+        {
+          "id": "u20-act-q16-16",
+          "number": 16,
+          "prompt": "Where are the speakers?",
+          "options": [
+            {
+              "label": "A",
+              "text": "At a hotel"
+            },
+            {
+              "label": "B",
+              "text": "On an airplane"
+            },
+            {
+              "label": "C",
+              "text": "In a grocery store"
+            },
+            {
+              "label": "D",
+              "text": "At a restaurant"
+            }
+          ],
+          "correctAnswer": "B",
+          "groupLabel": "Hội thoại 6"
+        },
+        {
+          "id": "u20-act-q17-17",
+          "number": 17,
+          "prompt": "What are the speakers discussing?",
+          "options": [
+            {
+              "label": "A",
+              "text": "A seating arrangement"
+            },
+            {
+              "label": "B",
+              "text": "A delayed flight"
+            },
+            {
+              "label": "C",
+              "text": "A change to a reservation"
+            },
+            {
+              "label": "D",
+              "text": "A food order"
+            }
+          ],
+          "correctAnswer": "D"
+        },
+        {
+          "id": "u20-act-q18-18",
+          "number": 18,
+          "prompt": "What does the woman say the man will have to do?",
+          "options": [
+            {
+              "label": "A",
+              "text": "Wait a bit longer"
+            },
+            {
+              "label": "B",
+              "text": "Pay in advance"
+            },
+            {
+              "label": "C",
+              "text": "Move to a different seat"
+            },
+            {
+              "label": "D",
+              "text": "Fill out a form"
+            }
+          ],
+          "correctAnswer": "A"
+        },
+        {
+          "id": "u20-act-q19-19",
+          "number": 19,
+          "prompt": "What does the woman imply when she says “some of us in the department are going to see it tonight?",
+          "options": [
+            {
+              "label": "A",
+              "text": "She will not be available until tomorrow"
+            },
+            {
+              "label": "B",
+              "text": "She needs the man to do her favor"
+            },
+            {
+              "label": "C",
+              "text": "The man is invited to join a group"
+            },
+            {
+              "label": "D",
+              "text": "A film was highly recommended"
+            }
+          ],
+          "correctAnswer": "C",
+          "groupLabel": "Hội thoại 7"
+        },
+        {
+          "id": "u20-act-q20-20",
+          "number": 20,
+          "prompt": "Why is the man working late tonight?",
+          "options": [
+            {
+              "label": "A",
+              "text": "He is going on vacation soon"
+            },
+            {
+              "label": "B",
+              "text": "He wants to avoid rush hour traffic"
+            },
+            {
+              "label": "C",
+              "text": "He needs to complete a report"
+            },
+            {
+              "label": "D",
+              "text": "He is installing new software"
+            }
+          ],
+          "correctAnswer": "C"
+        },
+        {
+          "id": "u20-act-q21-21",
+          "number": 21,
+          "prompt": "What does the woman offer to do?",
+          "options": [
+            {
+              "label": "A",
+              "text": "Contact some workers"
+            },
+            {
+              "label": "B",
+              "text": "Locate a seating chart"
+            },
+            {
+              "label": "C",
+              "text": "Delay a presentation"
+            },
+            {
+              "label": "D",
+              "text": "Join a meeting"
+            }
+          ],
+          "correctAnswer": "A"
+        },
+        {
+          "id": "u20-act-q22-22",
+          "number": 22,
+          "prompt": "What is the man’s occupation?",
+          "options": [
+            {
+              "label": "A",
+              "text": "Hotel clerk"
+            },
+            {
+              "label": "B",
+              "text": "Travel agent"
+            },
+            {
+              "label": "C",
+              "text": "Postal worker"
+            },
+            {
+              "label": "D",
+              "text": "Messenger"
+            }
+          ],
+          "correctAnswer": "B",
+          "groupLabel": "Hội thoại 8"
+        },
+        {
+          "id": "u20-act-q23-23",
+          "number": 23,
+          "prompt": "Why does the woman call the man?",
+          "options": [
+            {
+              "label": "A",
+              "text": "She wants to request a refund"
+            },
+            {
+              "label": "B",
+              "text": "She plans to deliver a package"
+            },
+            {
+              "label": "C",
+              "text": "She has not received her ticket"
+            },
+            {
+              "label": "D",
+              "text": "She needs to make a reservation"
+            }
+          ],
+          "correctAnswer": "C"
+        },
+        {
+          "id": "u20-act-q24-24",
+          "number": 24,
+          "prompt": "Why is India not in the office?",
+          "options": [
+            {
+              "label": "A",
+              "text": "She is sick"
+            },
+            {
+              "label": "B",
+              "text": "She no longer works there"
+            },
+            {
+              "label": "C",
+              "text": "She is doing an errand"
+            },
+            {
+              "label": "D",
+              "text": "She is receiving an award"
+            }
+          ],
+          "correctAnswer": "B"
+        },
+        {
+          "id": "u20-act-q25-25",
+          "number": 25,
+          "prompt": "What problem does the woman mention?",
+          "options": [
+            {
+              "label": "A",
+              "text": "An item she purchased is defective"
+            },
+            {
+              "label": "B",
+              "text": "She cannot locate a product"
+            },
+            {
+              "label": "C",
+              "text": "A sale price seems incorrect"
+            },
+            {
+              "label": "D",
+              "text": "An expiration date has passed"
+            }
+          ],
+          "correctAnswer": "B",
+          "groupLabel": "Hội thoại 9"
+        },
+        {
+          "id": "u20-act-q26-26",
+          "number": 26,
+          "prompt": "What does the man say recently happened?",
+          "options": [
+            {
+              "label": "A",
+              "text": "Merchandise was rearranged"
+            },
+            {
+              "label": "B",
+              "text": "Flyers were distributed"
+            },
+            {
+              "label": "C",
+              "text": "An order was delayed"
+            },
+            {
+              "label": "D",
+              "text": "A service was discontinued"
+            }
+          ],
+          "correctAnswer": "A"
+        },
+        {
+          "id": "u20-act-q27-27",
+          "number": 27,
+          "prompt": "Look at the graphic. What discount will the woman most likely receive?",
+          "options": [
+            {
+              "label": "A",
+              "text": "$2"
+            },
+            {
+              "label": "B",
+              "text": "$5"
+            },
+            {
+              "label": "C",
+              "text": "$7"
+            },
+            {
+              "label": "D",
+              "text": "$10"
+            }
+          ],
+          "correctAnswer": "D"
+        },
+        {
+          "id": "u20-act-q28-28",
+          "number": 28,
+          "prompt": "Why does the woman call the man?",
+          "options": [
+            {
+              "label": "A",
+              "text": "To upgrade a seat"
+            },
+            {
+              "label": "B",
+              "text": "To register for a prize"
+            },
+            {
+              "label": "C",
+              "text": "To sign up for a program"
+            },
+            {
+              "label": "D",
+              "text": "To confirm a flight"
+            }
+          ],
+          "correctAnswer": "A",
+          "groupLabel": "Hội thoại 10"
+        },
+        {
+          "id": "u20-act-q29-29",
+          "number": 29,
+          "prompt": "Look at the graphic. How many mileage points will the woman use?",
+          "options": [
+            {
+              "label": "A",
+              "text": "70.000"
+            },
+            {
+              "label": "B",
+              "text": "80.000"
+            },
+            {
+              "label": "C",
+              "text": "90.000"
+            },
+            {
+              "label": "D",
+              "text": "100.000"
+            }
+          ],
+          "correctAnswer": "B"
+        },
+        {
+          "id": "u20-act-q30-30",
+          "number": 30,
+          "prompt": "What does the man suggest the woman do?",
+          "options": [
+            {
+              "label": "A",
+              "text": "Use her points on d different flight"
+            },
+            {
+              "label": "B",
+              "text": "Bring her membership card to the airport"
+            },
+            {
+              "label": "C",
+              "text": "Wait to submit a request"
+            },
+            {
+              "label": "D",
+              "text": "Change the time of her departure IV .BÀI TẬP VỀ NHÀ – NGHE ĐIỀN CÁC ĐOẠN VĂN TRÊN [1-3] W-Br: Excuse me, I bought ……………………… here last week, but when I got home, I realized that one of the ……………………………………. I’d like to exchange it for another one. [4-6] W-Br: Is there any way I can ……………………………………. to Los Angeles? My flight from New York didn’t …………………………………. so I missed my connection. Discount Coupon printer cartridge Black ink……. $5 Value Color ink……$10 Value Provident ink cartridges Expires 2/7 Airline Mileage Points Redemption To Southeast Asia……..70.000 To Southeast America....................80.000 To Europe ……………………..…90.000 To Oceania …………………....100.000 M-Au: I’m sorry about that. This jacket has been very ……………………… this season and, ………………………, we’re sold out of them right now. Can I ………………………some other jackets? W-Br: Actually, I really like jacket. Do you know if you’ll be getting more of them in ……………………… soon? W-Au: Yes, but let me …………………………….. to see when they’re arriving. I’d ……………………… put one aside for you once they come in M-Am: Let’s see, I don’t have ……………………………………, but if you’re ………………………….. in San Francisco, there is a flight leaving in twenty minutes. W-Br: As long as it takes me to Los Angeles, I’ll take it. My name’s Joan Martin M-Am: ……………………………….., Ms. Martin. Please hurry to gate ten. [7-9] M-Br: …………………………, Flora! How was Spain? W-Am: Wonderful, thanks. I went with a few friends – we ………………………... in Valencia for two weeks M-Br: Yeah, I really enjoyed Valencia when I ……………………………. last year. Did you do a lot of sightseeing? W-Am: Only a little, really. We were more interested in …………………………….. in front of the hotel every day. Once in a while, we did try out ……………………… though [10-12] M-Au: I can’t believe the Vancouver ………………………’s so soon! W-Am: I know. It should be great, with all those big-name speakers. Are we all set for ………………………? M-Cn: Uh -oh. I completely forgot to ……………………………………………! I’ve been so busy getting ……………………… ready! M-Cn: All right .. We’re only two days way from leaving – it might be ………………………………. now! W-Am: Let’s not stress out about it. I saw something about ……………………… to and from the hotel. Let’s talk to ………………………….. and see [13-15] [16-18] W-Am: Hi, ……………………………….? M-Cn: Yes, I’m ………………………the Esmar E2 – it’s …………………………… with a clip for attaching it to the bike W-Am: The Esmar E2 ... let’s see. This wall here has all our bike ………………………………….. M-Cn: Hmm. These are mostly small bags. I’m a bike messenger and I need something bigger for ……………………… W-Am: Wait, I see one in a box. How about this one ………………………? M-Cn: OK, there we go. Do you …………………………………? W-Am: Sure. I’ll ring it right up. It’ll be 72 dollars with tax. And please feel free to ……………………………………………., Biking World. It has lots of useful riding tips M-Cn: Great. I’ll take one. W-Br: Excuse me, sir. Did you request ……………………………. for this f light? We’re serving the special meal orders now W-Am: No, I didn’t. But I don’t mind having a vegetarian meal, if you don’t have any more of the ……………………… W-Br: Oh, for some reason, we have this seat number – 24A – down for a special meal request. Sorry about the mix-up. We have plenty of the regular ……………………………. meals, but you’ll have to wait just a little while for those to be served [19-21] W-Am: Steve, you ……………………… you wanted to see that new Janet Carmen film M-Au: Mhm W-Am: Well, some of us in ……………………… are going to see it tonight M-Au: That sounds great, but I probably won’t ………………………until around [22-24] W-Br: Hello, this is Annabelle Futuro. I haven’t ………………………………… yet for a flight I’ m leaving on tomorrow. Peter sent me a ticket a few weeks ago, but …………………………….. was on it. So called and spoke with India and she said that I would be re-ticketed M-Au: Thank you for calling. I’m afraid that Indira has …………………………….. seven. ……………………………………? W-Am: we were planning on going at six thirty. Sure you can’t come to that? M-Au: Yeah... I haven’t finished this month’s ………………………yet. Are there any later showings? W-Am: Well, there is another one at nine o’clock, but I don’t know if the others want to go that late. I’ll ……………………… and ……………………… rather suddenly, and P eter’s ………………………, but I’ll do my best to help you W-Br: The ticket was supposed to be here last week. I’m speaking at ……………………………….., and it’s very important that I be there tomorrow M-Au: Here, I found you in the computer. Well, the ticket was mailed just yesterday. I ………………………………………this inconvenience, Ms. Futuro. I’ll issue you another one and send it by messenger to ………………………before noon [25-27] W-Br: Excuse me, I need to ……………………………….. in my printer, but I see only black ink cartridges on the shelf. Do you have color cartridges? M-Au: Oh, we just ……………………… that part of the store. You’ll find the color ink on the other side of …………………. I’ll show you W-Br: OK, great. And I bought this ………………………with me. It’s valid for Hinton printer cartridges too, right? M-Au: Yes, we accept those coupons. Just make sure you give it to ………………… when you get to the checkout counter [28-30] W-Br: Hello. I’m going on ……………………… to South America next month, to Sao Paulo, Brazil, and I would like to use my frequent flyer mileage points to ………………………………… on that South America Flight M-Au: OK. Can I get your Beam Airways …………………………………………? W-Br: Sure. It’s EA555 M-Au: Let see . Ms. Silva. Oh, I regret to inform you that you don’t have enough miles W-Br: Oh, I was really hoping to get …………………………………… M-Au: But I see you’re flying to Geneva in two weeks. You’ll accumulate enough miles... actually, the exact number of miles you need from that flight. So, if you …………………………………………, you can upgrade your flight to South America when you return form Europe M-Br: Perfect! I’ll do that"
+            }
+          ],
+          "correctAnswer": "C"
+        }
+      ]
+    }
+  ],
+  "theoryCount": 1,
+  "exerciseSetCount": 3,
+  "totalQuestions": 45
+}

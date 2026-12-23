@@ -1,0 +1,1631 @@
+{
+  "id": "unit-05",
+  "lessonNumber": 5,
+  "title": "LESSON 5 – PART 2: WHO – WHEN",
+  "shortTitle": "Part 2: Câu hỏi Who & When",
+  "skill": "listening",
+  "part": "Part 2",
+  "pageRange": "68–75",
+  "description": "Chiến thuật nghe câu hỏi Who (Ai/Chức danh/Phòng ban) và When (Thời gian), từ vựng Track 13 & 16 cùng bộ bài tập nghe Track 14–22.",
+  "tracks": [
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22
+  ],
+  "theory": [
+    {
+      "id": "u05-th-1",
+      "title": "A. Câu hỏi WHO — Language Building (Track 13)",
+      "badge": "Từ vựng + Audio",
+      "blocks": [
+        {
+          "type": "tip",
+          "heading": "Chiến thuật câu hỏi WHO / WHOSE",
+          "items": [
+            "Đáp án đúng thường nêu: Tên riêng (Mr. Lee, Ms. Gomez), Chức danh (accountant, technician, supervisor), Phòng ban (HR department, sales team), hoặc Đại từ (I will, She did, It's your turn).",
+            "Loại ngay đáp án bắt đầu bằng Yes/No hoặc chỉ nơi chốn/thời gian không liên quan.",
+            "Lưu ý câu trả lời gián tiếp hay đúng: 'I'm not sure', 'It hasn't been decided yet'."
+          ]
+        },
+        {
+          "type": "vocab-track",
+          "heading": "Từ vựng chức danh & phòng ban hay gặp (Track 13)",
+          "track": 13,
+          "items": [
+            "Receptionist",
+            "Plumber",
+            "Accountant",
+            "Consultant",
+            "Mechanic",
+            "Technician",
+            "Architect",
+            "Assistant",
+            "Supervisor",
+            "Project manager",
+            "Director",
+            "The board of directors",
+            "Vice president",
+            "CEO",
+            "Human resources department",
+            "Accounting",
+            "Sale department",
+            "Marketing department",
+            "Customer service department",
+            "Shipping department",
+            "Maintenance department"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u05-th-2",
+      "title": "B. Câu hỏi WHEN — Language Building (Track 16)",
+      "badge": "Từ vựng + Audio",
+      "blocks": [
+        {
+          "type": "tip",
+          "heading": "Chiến thuật câu hỏi WHEN",
+          "items": [
+            "Chú ý thì của động từ trong câu hỏi (quá khứ: did/was -> đáp án ago/yesterday/last...; tương lai: will/going to -> next/tomorrow/in 2 days...).",
+            "Đáp án đúng có thể bắt đầu bằng mệnh đề thời gian: 'As soon as...', 'After the meeting', 'Not until Friday'."
+          ]
+        },
+        {
+          "type": "vocab-track",
+          "heading": "Cụm từ chỉ thời gian hay gặp (Track 16)",
+          "track": 16,
+          "items": [
+            "Yesterday",
+            "Last year",
+            "Three weeks ago",
+            "A couple of days ago",
+            "Since last spring",
+            "In the past",
+            "The day before yesterday",
+            "These days",
+            "Right now",
+            "Currently",
+            "Almost everyday",
+            "On a weekly basis",
+            "Sometimes",
+            "Quite recently",
+            "This afternoon",
+            "In 10 minutes",
+            "Not until next Monday",
+            "By the end of the week",
+            "Later today",
+            "Within a week",
+            "Sometime next month"
+          ]
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "id": "u05-exam-who-when",
+      "title": "I. Examination — Khởi động đọc chọn Who & When",
+      "subtitle": "8 câu khởi động có đáp án tự động",
+      "kind": "part2",
+      "instructions": "Đọc kỹ câu hỏi và chọn câu trả lời hợp lý nhất.",
+      "questions": [
+        {
+          "id": "u05-who-ex-q1-1",
+          "number": 1,
+          "prompt": "Who’s responsible for preparing breakfast this morning?",
+          "options": [
+            {
+              "label": "A",
+              "text": "In the living room"
+            },
+            {
+              "label": "B",
+              "text": "Before you get to work"
+            },
+            {
+              "label": "C",
+              "text": "It’s your turn"
+            }
+          ],
+          "correctAnswer": "C"
+        },
+        {
+          "id": "u05-who-ex-q2-2",
+          "number": 2,
+          "prompt": "Who sent you such a gorgeous dress?",
+          "options": [
+            {
+              "label": "A",
+              "text": "My mother did"
+            },
+            {
+              "label": "B",
+              "text": "You shouldn’t have said so"
+            },
+            {
+              "label": "C",
+              "text": "For her birthday"
+            }
+          ],
+          "correctAnswer": "A"
+        },
+        {
+          "id": "u05-who-ex-q3-3",
+          "number": 3,
+          "prompt": "Who was the man at the bar last night?",
+          "options": [
+            {
+              "label": "A",
+              "text": "Just a drink or two"
+            },
+            {
+              "label": "B",
+              "text": "That was a client from England"
+            },
+            {
+              "label": "C",
+              "text": "It’s my favorite bar"
+            }
+          ],
+          "correctAnswer": "B"
+        },
+        {
+          "id": "u05-who-ex-q4-4",
+          "number": 4,
+          "prompt": "Whose shopping bag is this on the table?",
+          "options": [
+            {
+              "label": "A",
+              "text": "Oh, you decided to go shopping"
+            },
+            {
+              "label": "B",
+              "text": "Yes, this is the table we reserved"
+            },
+            {
+              "label": "C",
+              "text": "That belongs to me"
+            }
+          ],
+          "correctAnswer": "C"
+        },
+        {
+          "id": "u05-when-ex-q1-1",
+          "number": 1,
+          "prompt": "When will the job training session begin?",
+          "options": [
+            {
+              "label": "A",
+              "text": "During the first week of June"
+            },
+            {
+              "label": "B",
+              "text": "The party room is upstairs"
+            },
+            {
+              "label": "C",
+              "text": "Yes. It will be held here in San Francisco"
+            }
+          ],
+          "correctAnswer": "B"
+        },
+        {
+          "id": "u05-when-ex-q2-2",
+          "number": 2,
+          "prompt": "When did you return from America?",
+          "options": [
+            {
+              "label": "A",
+              "text": "Next June"
+            },
+            {
+              "label": "B",
+              "text": "Yes. I have an exam this afternoon"
+            },
+            {
+              "label": "C",
+              "text": "Last December"
+            }
+          ],
+          "correctAnswer": "C"
+        },
+        {
+          "id": "u05-when-ex-q3-3",
+          "number": 3,
+          "prompt": "When is your assignment due?",
+          "options": [
+            {
+              "label": "A",
+              "text": "About a couple of pages long"
+            },
+            {
+              "label": "B",
+              "text": "Next month"
+            },
+            {
+              "label": "C",
+              "text": "On your survey"
+            }
+          ],
+          "correctAnswer": "A"
+        },
+        {
+          "id": "u05-when-ex-q4-4",
+          "number": 4,
+          "prompt": "When did you move to this city?",
+          "options": [
+            {
+              "label": "A",
+              "text": "It’s too boring"
+            },
+            {
+              "label": "B",
+              "text": "More than three months ago"
+            },
+            {
+              "label": "C",
+              "text": "Most weekend"
+            }
+          ],
+          "correctAnswer": "B"
+        }
+      ]
+    },
+    {
+      "id": "u05-who-tt",
+      "title": "WHO — Test Tactic (Track 14)",
+      "subtitle": "Track 14 · 8 câu nghe Part 2",
+      "kind": "part2",
+      "track": 14,
+      "instructions": "Nghe audio và chọn đáp án (A, B hoặc C).",
+      "questions": [
+        {
+          "id": "u05-who-tt-q1",
+          "number": 1,
+          "prompt": "",
+          "options": [
+            {
+              "label": "A",
+              "text": ""
+            },
+            {
+              "label": "B",
+              "text": ""
+            },
+            {
+              "label": "C",
+              "text": ""
+            }
+          ],
+          "correctAnswer": "",
+          "hideOptionsDuringTest": true
+        },
+        {
+          "id": "u05-who-tt-q2",
+          "number": 2,
+          "prompt": "",
+          "options": [
+            {
+              "label": "A",
+              "text": ""
+            },
+            {
+              "label": "B",
+              "text": ""
+            },
+            {
+              "label": "C",
+              "text": ""
+            }
+          ],
+          "correctAnswer": "",
+          "hideOptionsDuringTest": true
+        },
+        {
+          "id": "u05-who-tt-q3",
+          "number": 3,
+          "prompt": "",
+          "options": [
+            {
+              "label": "A",
+              "text": ""
+            },
+            {
+              "label": "B",
+              "text": ""
+            },
+            {
+              "label": "C",
+              "text": ""
+            }
+          ],
+          "correctAnswer": "",
+          "hideOptionsDuringTest": true
+        },
+        {
+          "id": "u05-who-tt-q4",
+          "number": 4,
+          "prompt": "",
+          "options": [
+            {
+              "label": "A",
+              "text": ""
+            },
+            {
+              "label": "B",
+              "text": ""
+            },
+            {
+              "label": "C",
+              "text": ""
+            }
+          ],
+          "correctAnswer": "",
+          "hideOptionsDuringTest": true
+        },
+        {
+          "id": "u05-who-tt-q5",
+          "number": 5,
+          "prompt": "",
+          "options": [
+            {
+              "label": "A",
+              "text": ""
+            },
+            {
+              "label": "B",
+              "text": ""
+            },
+            {
+              "label": "C",
+              "text": ""
+            }
+          ],
+          "correctAnswer": "",
+          "hideOptionsDuringTest": true
+        },
+        {
+          "id": "u05-who-tt-q6",
+          "number": 6,
+          "prompt": "",
+          "options": [
+            {
+              "label": "A",
+              "text": ""
+            },
+            {
+              "label": "B",
+              "text": ""
+            },
+            {
+              "label": "C",
+              "text": ""
+            }
+          ],
+          "correctAnswer": "",
+          "hideOptionsDuringTest": true
+        },
+        {
+          "id": "u05-who-tt-q7",
+          "number": 7,
+          "prompt": "",
+          "options": [
+            {
+              "label": "A",
+              "text": ""
+            },
+            {
+              "label": "B",
+              "text": ""
+            },
+            {
+              "label": "C",
+              "text": ""
+            }
+          ],
+          "correctAnswer": "",
+          "hideOptionsDuringTest": true
+        },
+        {
+          "id": "u05-who-tt-q8",
+          "number": 8,
+          "prompt": "",
+          "options": [
+            {
+              "label": "A",
+              "text": ""
+            },
+            {
+              "label": "B",
+              "text": ""
+            },
+            {
+              "label": "C",
+              "text": ""
+            }
+          ],
+          "correctAnswer": "",
+          "hideOptionsDuringTest": true
+        }
+      ]
+    },
+    {
+      "id": "u05-who-mt",
+      "title": "WHO — Mini Test (Track 15)",
+      "subtitle": "Track 15 · 8 câu nghe Part 2",
+      "kind": "part2",
+      "track": 15,
+      "instructions": "Nghe audio và chọn đáp án (A, B hoặc C).",
+      "questions": [
+        {
+          "id": "u05-who-mt-q1",
+          "number": 1,
+          "prompt": "",
+          "options": [
+            {
+              "label": "A",
+              "text": ""
+            },
+            {
+              "label": "B",
+              "text": ""
+            },
+            {
+              "label": "C",
+              "text": ""
+            }
+          ],
+          "correctAnswer": "",
+          "hideOptionsDuringTest": true
+        },
+        {
+          "id": "u05-who-mt-q2",
+          "number": 2,
+          "prompt": "",
+          "options": [
+            {
+              "label": "A",
+              "text": ""
+            },
+            {
+              "label": "B",
+              "text": ""
+            },
+            {
+              "label": "C",
+              "text": ""
+            }
+          ],
+          "correctAnswer": "",
+          "hideOptionsDuringTest": true
+        },
+        {
+          "id": "u05-who-mt-q3",
+          "number": 3,
+          "prompt": "",
+          "options": [
+            {
+              "label": "A",
+              "text": ""
+            },
+            {
+              "label": "B",
+              "text": ""
+            },
+            {
+              "label": "C",
+              "text": ""
+            }
+          ],
+          "correctAnswer": "",
+          "hideOptionsDuringTest": true
+        },
+        {
+          "id": "u05-who-mt-q4",
+          "number": 4,
+          "prompt": "",
+          "options": [
+            {
+              "label": "A",
+              "text": ""
+            },
+            {
+              "label": "B",
+              "text": ""
+            },
+            {
+              "label": "C",
+              "text": ""
+            }
+          ],
+          "correctAnswer": "",
+          "hideOptionsDuringTest": true
+        },
+        {
+          "id": "u05-who-mt-q5",
+          "number": 5,
+          "prompt": "",
+          "options": [
+            {
+              "label": "A",
+              "text": ""
+            },
+            {
+              "label": "B",
+              "text": ""
+            },
+            {
+              "label": "C",
+              "text": ""
+            }
+          ],
+          "correctAnswer": "",
+          "hideOptionsDuringTest": true
+        },
+        {
+          "id": "u05-who-mt-q6",
+          "number": 6,
+          "prompt": "",
+          "options": [
+            {
+              "label": "A",
+              "text": ""
+            },
+            {
+              "label": "B",
+              "text": ""
+            },
+            {
+              "label": "C",
+              "text": ""
+            }
+          ],
+          "correctAnswer": "",
+          "hideOptionsDuringTest": true
+        },
+        {
+          "id": "u05-who-mt-q7",
+          "number": 7,
+          "prompt": "",
+          "options": [
+            {
+              "label": "A",
+              "text": ""
+            },
+            {
+              "label": "B",
+              "text": ""
+            },
+            {
+              "label": "C",
+              "text": ""
+            }
+          ],
+          "correctAnswer": "",
+          "hideOptionsDuringTest": true
+        },
+        {
+          "id": "u05-who-mt-q8",
+          "number": 8,
+          "prompt": "",
+          "options": [
+            {
+              "label": "A",
+              "text": ""
+            },
+            {
+              "label": "B",
+              "text": ""
+            },
+            {
+              "label": "C",
+              "text": ""
+            }
+          ],
+          "correctAnswer": "",
+          "hideOptionsDuringTest": true
+        }
+      ]
+    },
+    {
+      "id": "u05-when-tt",
+      "title": "WHEN — Test Tactic (Track 17)",
+      "subtitle": "Track 17 · 8 câu nghe Part 2",
+      "kind": "part2",
+      "track": 17,
+      "instructions": "Nghe audio và chọn đáp án (A, B hoặc C).",
+      "questions": [
+        {
+          "id": "u05-when-tt-q1",
+          "number": 1,
+          "prompt": "",
+          "options": [
+            {
+              "label": "A",
+              "text": ""
+            },
+            {
+              "label": "B",
+              "text": ""
+            },
+            {
+              "label": "C",
+              "text": ""
+            }
+          ],
+          "correctAnswer": "",
+          "hideOptionsDuringTest": true
+        },
+        {
+          "id": "u05-when-tt-q2",
+          "number": 2,
+          "prompt": "",
+          "options": [
+            {
+              "label": "A",
+              "text": ""
+            },
+            {
+              "label": "B",
+              "text": ""
+            },
+            {
+              "label": "C",
+              "text": ""
+            }
+          ],
+          "correctAnswer": "",
+          "hideOptionsDuringTest": true
+        },
+        {
+          "id": "u05-when-tt-q3",
+          "number": 3,
+          "prompt": "",
+          "options": [
+            {
+              "label": "A",
+              "text": ""
+            },
+            {
+              "label": "B",
+              "text": ""
+            },
+            {
+              "label": "C",
+              "text": ""
+            }
+          ],
+          "correctAnswer": "",
+          "hideOptionsDuringTest": true
+        },
+        {
+          "id": "u05-when-tt-q4",
+          "number": 4,
+          "prompt": "",
+          "options": [
+            {
+              "label": "A",
+              "text": ""
+            },
+            {
+              "label": "B",
+              "text": ""
+            },
+            {
+              "label": "C",
+              "text": ""
+            }
+          ],
+          "correctAnswer": "",
+          "hideOptionsDuringTest": true
+        },
+        {
+          "id": "u05-when-tt-q5",
+          "number": 5,
+          "prompt": "",
+          "options": [
+            {
+              "label": "A",
+              "text": ""
+            },
+            {
+              "label": "B",
+              "text": ""
+            },
+            {
+              "label": "C",
+              "text": ""
+            }
+          ],
+          "correctAnswer": "",
+          "hideOptionsDuringTest": true
+        },
+        {
+          "id": "u05-when-tt-q6",
+          "number": 6,
+          "prompt": "",
+          "options": [
+            {
+              "label": "A",
+              "text": ""
+            },
+            {
+              "label": "B",
+              "text": ""
+            },
+            {
+              "label": "C",
+              "text": ""
+            }
+          ],
+          "correctAnswer": "",
+          "hideOptionsDuringTest": true
+        },
+        {
+          "id": "u05-when-tt-q7",
+          "number": 7,
+          "prompt": "",
+          "options": [
+            {
+              "label": "A",
+              "text": ""
+            },
+            {
+              "label": "B",
+              "text": ""
+            },
+            {
+              "label": "C",
+              "text": ""
+            }
+          ],
+          "correctAnswer": "",
+          "hideOptionsDuringTest": true
+        },
+        {
+          "id": "u05-when-tt-q8",
+          "number": 8,
+          "prompt": "",
+          "options": [
+            {
+              "label": "A",
+              "text": ""
+            },
+            {
+              "label": "B",
+              "text": ""
+            },
+            {
+              "label": "C",
+              "text": ""
+            }
+          ],
+          "correctAnswer": "",
+          "hideOptionsDuringTest": true
+        }
+      ]
+    },
+    {
+      "id": "u05-when-mt",
+      "title": "WHEN — Mini Test (Track 18)",
+      "subtitle": "Track 18 · 8 câu nghe Part 2",
+      "kind": "part2",
+      "track": 18,
+      "instructions": "Nghe audio và chọn đáp án (A, B hoặc C).",
+      "questions": [
+        {
+          "id": "u05-when-mt-q1",
+          "number": 1,
+          "prompt": "",
+          "options": [
+            {
+              "label": "A",
+              "text": ""
+            },
+            {
+              "label": "B",
+              "text": ""
+            },
+            {
+              "label": "C",
+              "text": ""
+            }
+          ],
+          "correctAnswer": "",
+          "hideOptionsDuringTest": true
+        },
+        {
+          "id": "u05-when-mt-q2",
+          "number": 2,
+          "prompt": "",
+          "options": [
+            {
+              "label": "A",
+              "text": ""
+            },
+            {
+              "label": "B",
+              "text": ""
+            },
+            {
+              "label": "C",
+              "text": ""
+            }
+          ],
+          "correctAnswer": "",
+          "hideOptionsDuringTest": true
+        },
+        {
+          "id": "u05-when-mt-q3",
+          "number": 3,
+          "prompt": "",
+          "options": [
+            {
+              "label": "A",
+              "text": ""
+            },
+            {
+              "label": "B",
+              "text": ""
+            },
+            {
+              "label": "C",
+              "text": ""
+            }
+          ],
+          "correctAnswer": "",
+          "hideOptionsDuringTest": true
+        },
+        {
+          "id": "u05-when-mt-q4",
+          "number": 4,
+          "prompt": "",
+          "options": [
+            {
+              "label": "A",
+              "text": ""
+            },
+            {
+              "label": "B",
+              "text": ""
+            },
+            {
+              "label": "C",
+              "text": ""
+            }
+          ],
+          "correctAnswer": "",
+          "hideOptionsDuringTest": true
+        },
+        {
+          "id": "u05-when-mt-q5",
+          "number": 5,
+          "prompt": "",
+          "options": [
+            {
+              "label": "A",
+              "text": ""
+            },
+            {
+              "label": "B",
+              "text": ""
+            },
+            {
+              "label": "C",
+              "text": ""
+            }
+          ],
+          "correctAnswer": "",
+          "hideOptionsDuringTest": true
+        },
+        {
+          "id": "u05-when-mt-q6",
+          "number": 6,
+          "prompt": "",
+          "options": [
+            {
+              "label": "A",
+              "text": ""
+            },
+            {
+              "label": "B",
+              "text": ""
+            },
+            {
+              "label": "C",
+              "text": ""
+            }
+          ],
+          "correctAnswer": "",
+          "hideOptionsDuringTest": true
+        },
+        {
+          "id": "u05-when-mt-q7",
+          "number": 7,
+          "prompt": "",
+          "options": [
+            {
+              "label": "A",
+              "text": ""
+            },
+            {
+              "label": "B",
+              "text": ""
+            },
+            {
+              "label": "C",
+              "text": ""
+            }
+          ],
+          "correctAnswer": "",
+          "hideOptionsDuringTest": true
+        },
+        {
+          "id": "u05-when-mt-q8",
+          "number": 8,
+          "prompt": "",
+          "options": [
+            {
+              "label": "A",
+              "text": ""
+            },
+            {
+              "label": "B",
+              "text": ""
+            },
+            {
+              "label": "C",
+              "text": ""
+            }
+          ],
+          "correctAnswer": "",
+          "hideOptionsDuringTest": true
+        }
+      ]
+    },
+    {
+      "id": "u05-btvn-who-tt",
+      "title": "BTVN: WHO — Test Tactic (Track 19)",
+      "subtitle": "4 câu · Đáp án chuẩn + Tapescript",
+      "kind": "part2",
+      "track": 19,
+      "instructions": "Nghe audio và chọn đáp án phản hồi phù hợp nhất (A, B hoặc C). Transcript sẽ hiện sau khi nộp bài.",
+      "questions": [
+        {
+          "id": "u05-btvn-who-tt-q1",
+          "number": 1,
+          "prompt": "Who wrote the financial summary?",
+          "options": [
+            {
+              "label": "A",
+              "text": "Yes, all summer"
+            },
+            {
+              "label": "B",
+              "text": "One of our accountants"
+            },
+            {
+              "label": "C",
+              "text": "On the front page of the brochure"
+            }
+          ],
+          "correctAnswer": "B",
+          "hideOptionsDuringTest": true,
+          "transcript": "Q: Who wrote the financial summary?\n(A) Yes, all summer\n(B) One of our accountants\n(C) On the front page of the brochure"
+        },
+        {
+          "id": "u05-btvn-who-tt-q2",
+          "number": 2,
+          "prompt": "Who is in this photo with you?",
+          "options": [
+            {
+              "label": "A",
+              "text": "Let’s take one together"
+            },
+            {
+              "label": "B",
+              "text": "My colleague, Ms.Vocasstro"
+            },
+            {
+              "label": "C",
+              "text": "Jefery said so"
+            }
+          ],
+          "correctAnswer": "B",
+          "hideOptionsDuringTest": true,
+          "transcript": "Q: Who is in this photo with you?\n(A) Let’s take one together\n(B) My colleague, Ms.Vocasstro\n(C) Jefery said so"
+        },
+        {
+          "id": "u05-btvn-who-tt-q3",
+          "number": 3,
+          "prompt": "Who is responsible for the packaging design?",
+          "options": [
+            {
+              "label": "A",
+              "text": "It was shipped over night"
+            },
+            {
+              "label": "B",
+              "text": "Just sign here"
+            },
+            {
+              "label": "C",
+              "text": "Martin’s team"
+            }
+          ],
+          "correctAnswer": "C",
+          "hideOptionsDuringTest": true,
+          "transcript": "Q: Who is responsible for the packaging design?\n(A) It was shipped over night\n(B) Just sign here\n(C) Martin’s team"
+        },
+        {
+          "id": "u05-btvn-who-tt-q4",
+          "number": 4,
+          "prompt": "Who gave the presentation on company benefits?",
+          "options": [
+            {
+              "label": "A",
+              "text": "Yes, we all went"
+            },
+            {
+              "label": "B",
+              "text": "They don’t fit"
+            },
+            {
+              "label": "C",
+              "text": "Someone in human resources"
+            }
+          ],
+          "correctAnswer": "C",
+          "hideOptionsDuringTest": true,
+          "transcript": "Q: Who gave the presentation on company benefits?\n(A) Yes, we all went\n(B) They don’t fit\n(C) Someone in human resources"
+        }
+      ]
+    },
+    {
+      "id": "u05-btvn-who-mt",
+      "title": "BTVN: WHO — Mini Test (Track 20)",
+      "subtitle": "10 câu · Đáp án chuẩn + Tapescript",
+      "kind": "part2",
+      "track": 20,
+      "instructions": "Nghe audio và chọn đáp án phản hồi phù hợp nhất (A, B hoặc C). Transcript sẽ hiện sau khi nộp bài.",
+      "questions": [
+        {
+          "id": "u05-btvn-who-mt-q1",
+          "number": 1,
+          "prompt": "Who’s going to repair the computer system?",
+          "options": [
+            {
+              "label": "A",
+              "text": "There are going to be two pairs."
+            },
+            {
+              "label": "B",
+              "text": "A technician will fix it tomorrow."
+            },
+            {
+              "label": "C",
+              "text": "No, I don’t know how."
+            }
+          ],
+          "correctAnswer": "B",
+          "hideOptionsDuringTest": true,
+          "transcript": "Q: Who’s going to repair the computer system?\n(A) There are going to be two pairs.\n(B) A technician will fix it tomorrow.\n(C) No, I don’t know how."
+        },
+        {
+          "id": "u05-btvn-who-mt-q2",
+          "number": 2,
+          "prompt": "Who should I tell if I need to leave early?",
+          "options": [
+            {
+              "label": "A",
+              "text": "Let your supervisor know."
+            },
+            {
+              "label": "B",
+              "text": "For a dentist appointment."
+            },
+            {
+              "label": "C",
+              "text": "About two o’clock."
+            }
+          ],
+          "correctAnswer": "A",
+          "hideOptionsDuringTest": true,
+          "transcript": "Q: Who should I tell if I need to leave early?\n(A) Let your supervisor know.\n(B) For a dentist appointment.\n(C) About two o’clock."
+        },
+        {
+          "id": "u05-btvn-who-mt-q3",
+          "number": 3,
+          "prompt": "Who will be the lead engineer for the project?",
+          "options": [
+            {
+              "label": "A",
+              "text": "The engine needs repairs."
+            },
+            {
+              "label": "B",
+              "text": "Dr. Ramirez, I believe."
+            },
+            {
+              "label": "C",
+              "text": "Near the station."
+            }
+          ],
+          "correctAnswer": "B",
+          "hideOptionsDuringTest": true,
+          "transcript": "Q: Who will be the lead engineer for the project?\n(A) The engine needs repairs.\n(B) Dr. Ramirez, I believe.\n(C) Near the station."
+        },
+        {
+          "id": "u05-btvn-who-mt-q4",
+          "number": 4,
+          "prompt": "Who’s going to take the director to the airport?",
+          "options": [
+            {
+              "label": "A",
+              "text": "Tomorrow morning."
+            },
+            {
+              "label": "B",
+              "text": "Her secretary will."
+            },
+            {
+              "label": "C",
+              "text": "Follow the map."
+            }
+          ],
+          "correctAnswer": "B",
+          "hideOptionsDuringTest": true,
+          "transcript": "Q: Who’s going to take the director to the airport?\n(A) Tomorrow morning.\n(B) Her secretary will.\n(C) Follow the map."
+        },
+        {
+          "id": "u05-btvn-who-mt-q5",
+          "number": 5,
+          "prompt": "Who is going to take charge when Mr. Giovani leaves?",
+          "options": [
+            {
+              "label": "A",
+              "text": "Yes, he certainly is."
+            },
+            {
+              "label": "B",
+              "text": "I’m going to charge the battery."
+            },
+            {
+              "label": "C",
+              "text": "We don’t know yet."
+            }
+          ],
+          "correctAnswer": "C",
+          "hideOptionsDuringTest": true,
+          "transcript": "Q: Who is going to take charge when Mr. Giovani leaves?\n(A) Yes, he certainly is.\n(B) I’m going to charge the battery.\n(C) We don’t know yet."
+        },
+        {
+          "id": "u05-btvn-who-mt-q6",
+          "number": 6,
+          "prompt": "Who explained this report to you?",
+          "options": [
+            {
+              "label": "A",
+              "text": "Sure, let’s meet this afternoon."
+            },
+            {
+              "label": "B",
+              "text": "Mr. Novak did, yesterday."
+            },
+            {
+              "label": "C",
+              "text": "The plane leaves at two."
+            }
+          ],
+          "correctAnswer": "B",
+          "hideOptionsDuringTest": true,
+          "transcript": "Q: Who explained this report to you?\n(A) Sure, let’s meet this afternoon.\n(B) Mr. Novak did, yesterday.\n(C) The plane leaves at two."
+        },
+        {
+          "id": "u05-btvn-who-mt-q7",
+          "number": 7,
+          "prompt": "Who’s responsible for sending the invitations?",
+          "options": [
+            {
+              "label": "A",
+              "text": "He got an e-mail."
+            },
+            {
+              "label": "B",
+              "text": "Mr. Santori handles that."
+            },
+            {
+              "label": "C",
+              "text": "No, she wasn’t invited."
+            }
+          ],
+          "correctAnswer": "B",
+          "hideOptionsDuringTest": true,
+          "transcript": "Q: Who’s responsible for sending the invitations?\n(A) He got an e-mail.\n(B) Mr. Santori handles that.\n(C) No, she wasn’t invited."
+        },
+        {
+          "id": "u05-btvn-who-mt-q8",
+          "number": 8,
+          "prompt": "Who’s going to be working on the design project?",
+          "options": [
+            {
+              "label": "A",
+              "text": "I read the sign."
+            },
+            {
+              "label": "B",
+              "text": "Just you and Tom, I think."
+            },
+            {
+              "label": "C",
+              "text": "A week from tomorrow."
+            }
+          ],
+          "correctAnswer": "B",
+          "hideOptionsDuringTest": true,
+          "transcript": "Q: Who’s going to be working on the design project?\n(A) I read the sign.\n(B) Just you and Tom, I think.\n(C) A week from tomorrow."
+        },
+        {
+          "id": "u05-btvn-who-mt-q9",
+          "number": 9,
+          "prompt": "Who’s the person in charge of payroll?",
+          "options": [
+            {
+              "label": "A",
+              "text": "We only take cash."
+            },
+            {
+              "label": "B",
+              "text": "That would be Mona Li."
+            },
+            {
+              "label": "C",
+              "text": "Payments are due today."
+            }
+          ],
+          "correctAnswer": "B",
+          "hideOptionsDuringTest": true,
+          "transcript": "Q: Who’s the person in charge of payroll?\n(A) We only take cash.\n(B) That would be Mona Li.\n(C) Payments are due today."
+        },
+        {
+          "id": "u05-btvn-who-mt-q10",
+          "number": 10,
+          "prompt": "Who’s the person in charge of payroll?",
+          "options": [
+            {
+              "label": "A",
+              "text": "We only take cash"
+            },
+            {
+              "label": "B",
+              "text": "That would be Mona Li."
+            },
+            {
+              "label": "C",
+              "text": "Payments are due today."
+            }
+          ],
+          "correctAnswer": "B",
+          "hideOptionsDuringTest": true,
+          "transcript": "Q: Who’s the person in charge of payroll?\n(A) We only take cash\n(B) That would be Mona Li.\n(C) Payments are due today."
+        }
+      ]
+    },
+    {
+      "id": "u05-btvn-when-tt",
+      "title": "BTVN: WHEN — Test Tactic (Track 21)",
+      "subtitle": "4 câu · Đáp án chuẩn + Tapescript",
+      "kind": "part2",
+      "track": 21,
+      "instructions": "Nghe audio và chọn đáp án phản hồi phù hợp nhất (A, B hoặc C). Transcript sẽ hiện sau khi nộp bài.",
+      "questions": [
+        {
+          "id": "u05-btvn-when-tt-q1",
+          "number": 1,
+          "prompt": "When is your appointment?",
+          "options": [
+            {
+              "label": "A",
+              "text": "Room 310"
+            },
+            {
+              "label": "B",
+              "text": "On Friday"
+            },
+            {
+              "label": "C",
+              "text": "That’s a good point"
+            }
+          ],
+          "correctAnswer": "B",
+          "hideOptionsDuringTest": true,
+          "transcript": "Q: When is your appointment?\n(A) Room 310\n(B) On Friday\n(C) That’s a good point"
+        },
+        {
+          "id": "u05-btvn-when-tt-q2",
+          "number": 2,
+          "prompt": "When did you join the company?",
+          "options": [
+            {
+              "label": "A",
+              "text": "Yes, I am enjoying it here"
+            },
+            {
+              "label": "B",
+              "text": "3 years ago"
+            },
+            {
+              "label": "C",
+              "text": "The Strouse company"
+            }
+          ],
+          "correctAnswer": "B",
+          "hideOptionsDuringTest": true,
+          "transcript": "Q: When did you join the company?\n(A) Yes, I am enjoying it here\n(B) 3 years ago\n(C) The Strouse company"
+        },
+        {
+          "id": "u05-btvn-when-tt-q3",
+          "number": 3,
+          "prompt": "When will the tour begin?",
+          "options": [
+            {
+              "label": "A",
+              "text": "history museum"
+            },
+            {
+              "label": "B",
+              "text": "He is a tour guide"
+            },
+            {
+              "label": "C",
+              "text": "In about 15 minutes"
+            }
+          ],
+          "correctAnswer": "C",
+          "hideOptionsDuringTest": true,
+          "transcript": "Q: When will the tour begin?\n(A) history museum\n(B) He is a tour guide\n(C) In about 15 minutes"
+        },
+        {
+          "id": "u05-btvn-when-tt-q4",
+          "number": 4,
+          "prompt": "When does the grocery store close?",
+          "options": [
+            {
+              "label": "A",
+              "text": "He bought fruit"
+            },
+            {
+              "label": "B",
+              "text": "Close the door please"
+            },
+            {
+              "label": "C",
+              "text": "Soon , I think"
+            }
+          ],
+          "correctAnswer": "C",
+          "hideOptionsDuringTest": true,
+          "transcript": "Q: When does the grocery store close?\n(A) He bought fruit\n(B) Close the door please\n(C) Soon , I think"
+        }
+      ]
+    },
+    {
+      "id": "u05-btvn-when-mt",
+      "title": "BTVN: WHEN — Mini Test (Track 22)",
+      "subtitle": "9 câu · Đáp án chuẩn + Tapescript",
+      "kind": "part2",
+      "track": 22,
+      "instructions": "Nghe audio và chọn đáp án phản hồi phù hợp nhất (A, B hoặc C). Transcript sẽ hiện sau khi nộp bài.",
+      "questions": [
+        {
+          "id": "u05-btvn-when-mt-q1",
+          "number": 1,
+          "prompt": "When is the final report due?",
+          "options": [
+            {
+              "label": "A",
+              "text": "Yes, it’s being repaired."
+            },
+            {
+              "label": "B",
+              "text": "He reports to the manager."
+            },
+            {
+              "label": "C",
+              "text": "Next Friday at nine."
+            }
+          ],
+          "correctAnswer": "C",
+          "hideOptionsDuringTest": true,
+          "transcript": "Q: When is the final report due?\n(A) Yes, it’s being repaired.\n(B) He reports to the manager.\n(C) Next Friday at nine."
+        },
+        {
+          "id": "u05-btvn-when-mt-q2",
+          "number": 2,
+          "prompt": "When will the plant begin production?",
+          "options": [
+            {
+              "label": "A",
+              "text": "In less than six months."
+            },
+            {
+              "label": "B",
+              "text": "We’ll plan them on the weekend."
+            },
+            {
+              "label": "C",
+              "text": "At the new factory."
+            }
+          ],
+          "correctAnswer": "A",
+          "hideOptionsDuringTest": true,
+          "transcript": "Q: When will the plant begin production?\n(A) In less than six months.\n(B) We’ll plan them on the weekend.\n(C) At the new factory."
+        },
+        {
+          "id": "u05-btvn-when-mt-q3",
+          "number": 3,
+          "prompt": "When were those report written?",
+          "options": [
+            {
+              "label": "A",
+              "text": "Before lunch yesterday."
+            },
+            {
+              "label": "B",
+              "text": "I taped the speech"
+            },
+            {
+              "label": "C",
+              "text": "Her report is too long."
+            }
+          ],
+          "correctAnswer": "A",
+          "hideOptionsDuringTest": true,
+          "transcript": "Q: When were those report written?\n(A) Before lunch yesterday.\n(B) I taped the speech\n(C) Her report is too long."
+        },
+        {
+          "id": "u05-btvn-when-mt-q4",
+          "number": 4,
+          "prompt": "When are the conference proposals due?",
+          "options": [
+            {
+              "label": "A",
+              "text": "On January twenty-seventh."
+            },
+            {
+              "label": "B",
+              "text": "For three days."
+            },
+            {
+              "label": "C",
+              "text": "He’ll do it."
+            }
+          ],
+          "correctAnswer": "A",
+          "hideOptionsDuringTest": true,
+          "transcript": "Q: When are the conference proposals due?\n(A) On January twenty-seventh.\n(B) For three days.\n(C) He’ll do it."
+        },
+        {
+          "id": "u05-btvn-when-mt-q5",
+          "number": 5,
+          "prompt": "When is the inspector supposed to arrive?",
+          "options": [
+            {
+              "label": "A",
+              "text": "At the airport."
+            },
+            {
+              "label": "B",
+              "text": "Around ten."
+            },
+            {
+              "label": "C",
+              "text": "It’s once a month."
+            }
+          ],
+          "correctAnswer": "B",
+          "hideOptionsDuringTest": true,
+          "transcript": "Q: When is the inspector supposed to arrive?\n(A) At the airport.\n(B) Around ten.\n(C) It’s once a month."
+        },
+        {
+          "id": "u05-btvn-when-mt-q6",
+          "number": 6,
+          "prompt": "When will Joseph be returning from his vacation?",
+          "options": [
+            {
+              "label": "A",
+              "text": "Sometime next week."
+            },
+            {
+              "label": "B",
+              "text": "To Paris"
+            },
+            {
+              "label": "C",
+              "text": "It starts at eleven."
+            }
+          ],
+          "correctAnswer": "A",
+          "hideOptionsDuringTest": true,
+          "transcript": "Q: When will Joseph be returning from his vacation?\n(A) Sometime next week.\n(B) To Paris\n(C) It starts at eleven."
+        },
+        {
+          "id": "u05-btvn-when-mt-q7",
+          "number": 7,
+          "prompt": "When is the race supposed to start?",
+          "options": [
+            {
+              "label": "A",
+              "text": "The ticket cost ten dollars."
+            },
+            {
+              "label": "B",
+              "text": "In ten minutes."
+            },
+            {
+              "label": "C",
+              "text": "We’ve just run out."
+            }
+          ],
+          "correctAnswer": "B",
+          "hideOptionsDuringTest": true,
+          "transcript": "Q: When is the race supposed to start?\n(A) The ticket cost ten dollars.\n(B) In ten minutes.\n(C) We’ve just run out."
+        },
+        {
+          "id": "u05-btvn-when-mt-q8",
+          "number": 8,
+          "prompt": "When does the grocery store close?",
+          "options": [
+            {
+              "label": "A",
+              "text": "He bought fruit."
+            },
+            {
+              "label": "B",
+              "text": "Close the door, please."
+            },
+            {
+              "label": "C",
+              "text": "Soon, I think."
+            }
+          ],
+          "correctAnswer": "C",
+          "hideOptionsDuringTest": true,
+          "transcript": "Q: When does the grocery store close?\n(A) He bought fruit.\n(B) Close the door, please.\n(C) Soon, I think."
+        },
+        {
+          "id": "u05-btvn-when-mt-q9",
+          "number": 9,
+          "prompt": "When can I get the results of my physical?",
+          "options": [
+            {
+              "label": "A",
+              "text": "Twenty dollars, I think."
+            },
+            {
+              "label": "B",
+              "text": "Within a week."
+            },
+            {
+              "label": "C",
+              "text": "Yes, you can."
+            }
+          ],
+          "correctAnswer": "B",
+          "hideOptionsDuringTest": true,
+          "transcript": "Q: When can I get the results of my physical?\n(A) Twenty dollars, I think.\n(B) Within a week.\n(C) Yes, you can."
+        }
+      ]
+    }
+  ],
+  "theoryCount": 2,
+  "exerciseSetCount": 9,
+  "totalQuestions": 67
+}
