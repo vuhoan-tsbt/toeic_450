@@ -21,6 +21,7 @@ import {
   getEffectiveAnswer
 } from '@/composables/useProgress'
 import AudioPlayer from './AudioPlayer.vue'
+import { resolveAssetUrl } from '@/utils/assets'
 
 const props = defineProps<{
   unitId: string
@@ -397,7 +398,7 @@ function formatPromptParts(prompt: string): { text: string; isBlank: boolean }[]
           <img
             v-for="(img, idx) in activePassage.images"
             :key="idx"
-            :src="img"
+            :src="resolveAssetUrl(img)"
             alt="Hình ảnh đoạn đọc"
             class="clickable-img"
             @click="lightboxImage = img"
@@ -462,7 +463,7 @@ function formatPromptParts(prompt: string): { text: string; isBlank: boolean }[]
           <div v-if="q.image || (q.images && q.images.length)" class="q-images">
             <img
               v-if="q.image"
-              :src="q.image"
+              :src="resolveAssetUrl(q.image)"
               :alt="`Hình câu ${q.number}`"
               class="q-img clickable-img"
               loading="lazy"
@@ -471,7 +472,7 @@ function formatPromptParts(prompt: string): { text: string; isBlank: boolean }[]
             <img
               v-for="(img, idx) in q.images || []"
               :key="idx"
-              :src="img"
+              :src="resolveAssetUrl(img)"
               :alt="`Hình câu ${q.number} (${idx + 1})`"
               class="q-img clickable-img"
               loading="lazy"
@@ -588,7 +589,7 @@ function formatPromptParts(prompt: string): { text: string; isBlank: boolean }[]
 
     <!-- Lightbox modal for zooming images -->
     <div v-if="lightboxImage" class="lightbox" @click="lightboxImage = null">
-      <img :src="lightboxImage" alt="Phóng to hình ảnh" />
+      <img :src="resolveAssetUrl(lightboxImage)" alt="Phóng to hình ảnh" />
       <span class="lightbox-hint">Nhấn ra ngoài để đóng</span>
     </div>
   </div>

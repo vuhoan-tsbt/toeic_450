@@ -1,6 +1,7 @@
 <script setup lang="ts">
 import { ref, watch, computed, onBeforeUnmount } from 'vue'
 import { Play, Pause, RotateCcw, RotateCw, Volume2, Repeat } from 'lucide-vue-next'
+import { resolveAssetUrl } from '@/utils/assets'
 
 const props = defineProps<{
   track: number
@@ -28,7 +29,7 @@ watch(
 
 const audioSrc = computed(() => {
   const padded = String(activeTrack.value).padStart(2, '0')
-  return `/audio/track-${padded}.mp3`
+  return resolveAssetUrl(`audio/track-${padded}.mp3`)
 })
 
 const speeds = [0.75, 0.9, 1, 1.15, 1.25]

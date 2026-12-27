@@ -2,6 +2,7 @@
 import { Lightbulb, BookMarked, Volume2, CheckCircle2, Circle, Image as ImageIcon } from 'lucide-vue-next'
 import type { TheorySection } from '@/types/toeic'
 import AudioPlayer from './AudioPlayer.vue'
+import { resolveAssetUrl } from '@/utils/assets'
 
 defineProps<{
   sections: TheorySection[]
@@ -114,7 +115,7 @@ const emit = defineEmits<{
               <ImageIcon :size="15" />
               <span>{{ blk.heading }}</span>
             </div>
-            <img :src="blk.image" :alt="blk.caption || blk.heading || 'Minh họa'" loading="lazy" />
+            <img :src="resolveAssetUrl(blk.image)" :alt="blk.caption || blk.heading || 'Minh họa'" loading="lazy" />
             <figcaption v-if="blk.caption">{{ blk.caption }}</figcaption>
           </figure>
         </template>
